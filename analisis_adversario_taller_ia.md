@@ -138,3 +138,58 @@ Revisión con la presentación renderizada, midiendo tamaño de letra, contraste
 1. **Rápidos y de alto impacto (texto):** R1, R2, R3, R4, R5, R6, R7 y V3. Unos 30 minutos.
 2. **Antes de dar el taller:** P1 (probar los casos y preparar variantes difíciles) y P2 (gancho práctico al inicio).
 3. **Rediseño:** V1 y V2 (menos texto, letra más grande), P3 y P5. Es la parte que más mejora la experiencia en sala y la que más trabajo exige.
+
+---
+
+# Tercera ronda: rediseño completo (24 nov 2026)
+
+La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas asertivo-evidenciales**: un título que afirma la idea, una evidencia visual y la explicación en las notas. Los números de diapositiva de las rondas anteriores corresponden a la versión de 17; los de esta sección, a la de 25.
+
+**Medición después del rediseño:** entre 17 y 64 palabras por diapositiva, con título y etiquetas incluidos (antes, entre 80 y 193). El anexo de herramientas tiene 103, porque es de consulta y no se presenta. El texto de cuerpo va de 20 a 26 pt (antes, de 11,5 a 14,5). Lo único por debajo de 18 pt son las etiquetas de sección (14 pt), los pies de gráfico y el anexo.
+
+## 11. Estado de todos los hallazgos
+
+| Hallazgo | Estado | Cómo quedó |
+| :-- | :-: | :-- |
+| C6, C7, C8 (lo que no consta, régimen legal, normas inventadas) | ✅ | Advertencias en el guion (21 a 23), en la guía y en las hojas 2 y 4. |
+| C9 (millones de perillas) | ✅ | El guion dice «millones o miles de millones». |
+| C10 (fórmulas pese a «sin jerga») | ✅ | Solo queda una fórmula, como pie de gráfico «para curiosos» (7). |
+| D2 (cuatro diapositivas de teoría seguidas) | ✅ | Neurona y red fusionadas (8); cada concepto en su propia diapositiva corta. |
+| D3 (las respuestas varían por modelo) | ✅ | Guion y guía: no buscar respuestas idénticas, buscar que se respeten las reglas. |
+| D6 (sin cuenta o sin Wi-Fi) | 🟡 | Plan B en la guía; falta verificar duck.ai cerca de la fecha. |
+| D7, D8 (datos sensibles, estación 4 apretada) | ✅ | Diapositiva 19 sobre privacidad; la estación 4 puede hacerse como demo. |
+| G1 (sin demo de alucinación) | ✅ | **Gancho en vivo** (2) que se retoma en la diapositiva 10. |
+| G2 (sin material para llevar) | ✅ | Hojas de trabajo con un resumen de una página. |
+| G3 (sin evaluación) | ✅ | Objetivos explícitos (3), comprobación en el cierre (24) y tres preguntas de retroalimentación en la hoja final. |
+| G4 (costos) | ✅ | Anexo (25) y mapa de herramientas. |
+| G5 (cómo desactivar el entrenamiento con tus chats) | 🟡 | Aviso en la diapositiva 12 y en el resumen. No hay capturas por herramienta porque cambian; hay que mostrarlo en vivo. |
+| G6 (instrucciones ocultas en documentos) | ✅ | Notas de la diapositiva 18, variante difícil de la hoja 2 y resumen para llevar. |
+| G7 (accesibilidad en sala) | 🟡 | Contraste corregido y letra grande; falta probar con el proyector real. |
+| R8 (encuadre de la Ley 1581) | ✅ | Diapositiva 19: política de la empresa y datos que identifican indirectamente. |
+| R9 («La arquitectura manda») | ✅ | Tarjeta eliminada; la 8 dice «Ninguna regla escrita a mano». |
+| R10 (cuello de botella inferido) | ✅ | Queda como pregunta abierta en la puesta en común de la estación 1. |
+| R11 (curva sin rótulo, «en cálculo») | ✅ | «Curva ilustrativa» y «descenso del gradiente» sin «en cálculo». |
+| P1 (ejercicios que dependen de que la IA falle) | 🟡 | Variantes difíciles en las cuatro hojas y el mensaje «sabes que acertó porque verificaste». **Falta probar los casos con las herramientas de la sala.** |
+| P2 (teoría antes de práctica) | ✅ | Gancho práctico en el minuto 3. |
+| P3 (diapositivas de teoría desconectadas) | ✅ | Fusión de neurona y red; el sesgo y el ajuste alimentan las 4 preguntas. |
+| P4 (búsqueda y archivos) | ✅ | Límite 4 (14). |
+| P5 (anexo en medio y sin Meta AI ni Copilot) | ✅ | Anexo al final (25), con Meta AI y Copilot. |
+| P6 (estación 2 demasiado fácil) | ✅ | Variante con contrato largo, multa calculada e instrucción oculta. |
+| P7 (sin objetivos explícitos) | ✅ | Diapositiva 3. |
+| V1, V2 (mucho texto, letra pequeña) | ✅ | Ver medición arriba. |
+| V4 (icono de espadas) | ✅ | Balanza. |
+| K1 (HTML antiguo) | ✅ | Movido a `archivo/`. |
+| K2 («9 min» frente a 1′ + 8′) | ✅ | La guía usa 1 leer, 8 hacer y 3 compartir. |
+| K3 (multimodalidad y límites del cálculo) | 🟡 | Se trata en la diapositiva 4 (notas) y en la estación 3; no tiene diapositiva propia. |
+| K4 («bienvenidos») | ✅ | «Les doy la bienvenida». |
+
+## 12. Riesgos nuevos que introduce el rediseño
+
+| # | Sev. | Riesgo | Mitigación |
+| :-: | :-: | :-- | :-- |
+| N1 | 🟠 | Más diapositivas (25) con varias de 2 minutos: riesgo de ir rápido y perder a la sala en los cuatro límites (11 a 14). | El guion indica recortar ahí si vas atrasado; cada una tiene una sola idea. |
+| N2 | 🟠 | El gancho depende de que haya conexión en el minuto 3 y de que la IA invente. Las IA actuales suelen responder «no tengo tu contrato». | El guion trae la respuesta para ese caso: pedirles que insistan y retomarlo en la diapositiva 10. |
+| N3 | 🟠 | Las estaciones ahora dependen de las hojas de trabajo: sin impresión o enlace, nadie tiene el caso. | La guía lo pone en la lista de antes del taller; el `.md` sirve como enlace de respaldo. |
+| N4 | ⚪ | El render se revisó en LibreOffice, que sustituye Calibri y Cambria por fuentes métricamente compatibles. | Revisar una vez en PowerPoint o Google Slides. |
+| N5 | ⚪ | Se perdieron dos visuales de la versión anterior: la barra de riesgo del 87 % y el ejemplo antifraude en pantalla. Ahora el ejemplo es oral. | Aceptable: la diapositiva 15 es interactiva y el grupo construye las respuestas. |
+| N6 | ⚪ | La partición «ban» + «co» de la diapositiva 9 es ilustrativa; cada modelo trocea distinto. | Solo dice «Porcentajes ilustrativos»; el guion lo presenta como ejemplo («puede ser»). |

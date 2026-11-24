@@ -3,13 +3,14 @@
 Materiales completos para un taller práctico de 2 horas sobre fundamentos de Inteligencia Artificial, pensamiento crítico y aplicaciones reales.
 
 ## Contenido del repositorio
-- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 17 diapositivas, editable en PowerPoint, Keynote o Google Slides. Incluye notas del presentador en cada diapositiva.
-- **`workshop_ia_entender_para_no_depender.html`**: Versión web previa de 16 diapositivas para abrir directamente en el navegador (material de referencia).
-- **`guia_instructor_taller_ia.md`**: Guion detallado para facilitar el taller, con tiempos, referencias exactas a cada diapositiva, protocolo de privacidad y kit de datos de prueba.
-- **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido está en las notas del .pptx).
-- **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación: errores de contenido, riesgos en sala, gaps y su estado.
+- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 25 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
+- **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
+- **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
+- **`guia_instructor_taller_ia.md`**: Logística, agenda, respuestas esperadas de las estaciones y sus variantes difíciles, diseño para distintos cerebros y preguntas difíciles del público.
+- **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación y el contenido: errores, riesgos en sala, gaps y su estado.
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
 - **`conversiones_ia_modalidades.md`**: Mapa de herramientas según formato de entrada y salida (Audio, Imagen, 3D y Texto).
+- **`archivo/`**: Versiones anteriores, que no deben proyectarse (la presentación web de 16 diapositivas).
 
 ## Cómo usar la presentación en Google Slides
 1. Sube `taller_ia_entender_para_no_depender.pptx` a Google Drive.
@@ -17,5 +18,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Bloque 1 (55 min + 5 de pausa):** qué tareas ya resuelve la IA, cómo aprende, neurona y red neuronal, Transformer y LLM, límites prácticos y las 4 preguntas para evaluar cualquier sistema.
-- **Bloque 2 (60 min):** método de 4 partes, privacidad, mapa de herramientas y 4 estaciones de práctica de 12 minutos (actas, contratos, facturas y reclamos).
+- **Bloque 1 (55 min, diapositivas 1–15):** gancho en vivo, objetivos, qué tareas ya resuelve la IA, cómo aprende (datos, sesgo, ajuste, neuronas), cómo predice un modelo de lenguaje y por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Pausa (5 min, diapositiva 16).**
+- **Bloque 2 (60 min, diapositivas 17–24):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 12 minutos con hojas de trabajo (actas, contratos, facturas y reclamos).
+- **Anexo (diapositiva 25):** herramientas por formato, para consulta.

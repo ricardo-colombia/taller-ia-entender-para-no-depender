@@ -38,3 +38,5 @@ Guía rápida y directa según lo que tienes de entrada y lo que buscas sacar.
 | **3D** $\rightarrow$ **Audio** | Exporta video corto de la escena antes de generar sonido. |
 | **Texto dentro de imágenes** | Usa **Ideogram** o **ChatGPT**; otras herramientas suelen deformar letras. |
 | **Cualquier archivo** $\rightarrow$ **Texto** | **ChatGPT**, **Gemini** y **Claude** resuelven casi todo en un solo lugar. |
+| **Lo que ya tienes a mano** | **Meta AI** dentro de WhatsApp y **Copilot** en Microsoft 365 del trabajo. Revisa la política de tu empresa antes de pegar documentos. |
+| **Costo** | Muchas tienen plan gratuito con límites; las versiones de empresa suelen dar más control sobre los datos. Verifica disponibilidad y precios antes de usarlas. |
