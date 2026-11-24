@@ -31,6 +31,19 @@ Paradigma **asertivo-evidencial** (Michael Alley) con los principios de aprendiz
 5. **Pregunta en la inscripción** si alguien necesita un ajuste: subtítulos, material previo, ubicación cerca de la pantalla.
 6. **Revisa la diapositiva 25** (anexo de herramientas): es la que más rápido envejece.
 
+## Cómo evitar que tus chats se usen para entrenar
+
+Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los menús pueden variar en español o cambiar con las actualizaciones: muéstralo en vivo con tu propia cuenta (diapositiva 12).
+
+| Herramienta | Dónde se apaga | Ojo |
+| :-- | :-- | :-- |
+| **ChatGPT** | Configuración → Controles de datos → «Mejorar el modelo para todos». | Si das pulgar arriba o abajo a una respuesta, esa conversación puede usarse para entrenar. Las cuentas Business, Enterprise y Edu no se usan para entrenar. |
+| **Gemini** | Configuración y ayuda → Actividad → Desactivar («Mantener actividad»), o en myactivity.google.com/product/gemini. | Aun apagado, guarda los chats hasta 72 horas. Lo que ya revisó una persona puede quedar hasta tres años. En cuentas de trabajo lo decide la empresa. |
+| **Copilot** (cuenta personal) | Perfil → Privacidad → «Entrenamiento con la actividad de conversación» y «Entrenamiento con conversaciones de voz». | Son dos interruptores distintos. Aplica solo a conversaciones futuras. Con cuenta de trabajo (Microsoft 365) no se usa para entrenar. |
+| **Claude** | Configuración → Privacidad → «Ayudar a mejorar nuestros modelos». | Aplica a chats nuevos. Los chats en modo incógnito no se usan para entrenar. |
+| **Meta AI** (WhatsApp) | No se encontró una opción para desactivarlo desde Colombia. | Meta dice que tus chats privados con personas no se usan, pero lo que le escribes a Meta AI sí puede usarse. Regla práctica: no le pegues nada sensible. |
+| **duck.ai** | No hace falta: indica que anonimiza los chats y que no se usan para entrenar. | Igual aplica la regla de anonimizar. |
+
 ## Reglas de oro en sala
 
 1. **Privacidad (Ley 1581):** nadie pega cédulas, cuentas, historias clínicas ni datos de clientes o empleados sin anonimizar. Ante la duda, casos de prueba.

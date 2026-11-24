@@ -162,9 +162,9 @@ La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas ase
 | G2 (sin material para llevar) | ✅ | Hojas de trabajo con un resumen de una página. |
 | G3 (sin evaluación) | ✅ | Objetivos explícitos (3), comprobación en el cierre (24) y tres preguntas de retroalimentación en la hoja final. |
 | G4 (costos) | ✅ | Anexo (25) y mapa de herramientas. |
-| G5 (cómo desactivar el entrenamiento con tus chats) | 🟡 | Aviso en la diapositiva 12 y en el resumen. No hay capturas por herramienta porque cambian; hay que mostrarlo en vivo. |
+| G5 (cómo desactivar el entrenamiento con tus chats) | ✅ | Tabla por herramienta (ChatGPT, Gemini, Copilot, Claude, Meta AI, duck.ai) en la guía, resumen en la última hoja y referencia en las notas de la diapositiva 12. Verificada el 24 nov 2026 en las páginas de ayuda oficiales; los menús pueden cambiar. |
 | G6 (instrucciones ocultas en documentos) | ✅ | Notas de la diapositiva 18, variante difícil de la hoja 2 y resumen para llevar. |
-| G7 (accesibilidad en sala) | 🟡 | Contraste corregido y letra grande; falta probar con el proyector real. |
+| G7 (accesibilidad en sala) | ✅ | Contraste corregido y letra grande. Simulación del 24 nov 2026: con daltonismo rojo-verde (deuteranopía y protanopía) los elementos se siguen distinguiendo por luminosidad, rótulos e iconos; ninguno depende solo del color. A tamaño reducido (como desde el fondo de la sala) se leen títulos y evidencias; las etiquetas de 14–16 pt no, y son secundarias. Conviene igual una prueba con el proyector real. |
 | R8 (encuadre de la Ley 1581) | ✅ | Diapositiva 19: política de la empresa y datos que identifican indirectamente. |
 | R9 («La arquitectura manda») | ✅ | Tarjeta eliminada; la 8 dice «Ninguna regla escrita a mano». |
 | R10 (cuello de botella inferido) | ✅ | Queda como pregunta abierta en la puesta en común de la estación 1. |

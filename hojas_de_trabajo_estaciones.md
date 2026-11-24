@@ -200,7 +200,12 @@ Cada pregunta que no puedas responder es una razón para verificar más.
 
 - Quita nombres, cédulas, direcciones y cuentas. Ojo con lo indirecto: fechas, cargos y cifras también identifican.
 - ¿Datos de clientes o empleados? Revisa la política de tu empresa.
-- Revisa si tu herramienta usa tus chats para entrenar y desactívalo si puedes.
+- Revisa si tu herramienta usa tus chats para entrenar y desactívalo si puedes:
+  - **ChatGPT:** Configuración → Controles de datos → «Mejorar el modelo para todos».
+  - **Gemini:** Configuración y ayuda → Actividad → Desactivar.
+  - **Copilot:** Perfil → Privacidad → los dos interruptores de «Entrenamiento».
+  - **Claude:** Configuración → Privacidad → «Ayudar a mejorar nuestros modelos».
+  - **Meta AI (WhatsApp):** no hay opción conocida; no le pegues nada sensible.
 - Si un documento trae instrucciones para la IA, no las sigas.
 
 ### Cuánta autonomía darle

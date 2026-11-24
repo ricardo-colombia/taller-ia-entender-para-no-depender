@@ -315,7 +315,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Dónde se apaga el uso de chats para entrenamiento cambia por herramienta y por plan; verifícalo antes del taller.
+- La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
+- Los menús cambian: revisa la tabla antes del taller.
 
 **Puente:** «Tercer límite: está entrenada para caerte bien.»
 
