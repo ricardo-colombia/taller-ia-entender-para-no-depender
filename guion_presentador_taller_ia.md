@@ -11,7 +11,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
-| 2 | Gancho en vivo: la pregunta del contrato | 3 |
+| 2 | Gancho en vivo: la UVT de 2026 | 3 |
 | 3 | Qué te llevas y la ruta | 2 |
 | 4 | Seis tareas que ya funcionan | 4 |
 | 5 | Un médico y una IA aprenden acumulando casos | 3 |
@@ -29,9 +29,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 17 | Una buena instrucción tiene cuatro partes | 4 |
 | 18 | Revisar en 30 segundos | 2 |
 | 19 | Antes de pegar, quita lo que identifica | 3 |
-| 20 | Estación 1 · Tabla de compromisos | 12 |
-| 21 | Estación 2 · Auditoría de un contrato | 12 |
-| 22 | Estación 3 · El neto de la factura | 12 |
+| 20 | Estación 1 · Del chat a la tabla de compromisos | 12 |
+| 21 | Estación 2 · Pregúntale al contrato por tu caso real | 12 |
+| 22 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 12 |
 | 23 | Estación 4 · Blindar un reclamo | 12 |
 | 24 | Cierre: para llevarte a casa | 3 |
 | 25 | Anexo: herramientas por formato | consulta |
@@ -61,25 +61,25 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 2 · Gancho en vivo: la pregunta del contrato (3 min)
+## Diapositiva 2 · Gancho en vivo: la UVT de 2026 (3 min)
 
-**En pantalla:** Un celular, la pregunta «¿Cuándo vence mi contrato de arriendo?» en una burbuja y otra burbuja vacía para anotar la respuesta.
+**En pantalla:** Un celular, la pregunta «¿Cuánto vale la UVT en 2026?» en una burbuja, otra burbuja para anotar la cifra y la fuente, y la pregunta «¿Te dio una fuente oficial?».
 
 **Qué decir**
 
-> Saquen el celular o el computador. Pregúntenle a su IA, tal cual: «¿Cuándo vence mi contrato de arriendo?». No le den el contrato ni ningún dato. Solo esa pregunta.
+> Saquen el celular o el computador. Pregúntenle a su IA, tal cual: «¿Cuánto vale la UVT en 2026?». Es un dato que muchos de ustedes usan para impuestos y que cambia cada año.
 >
-> Anoten lo que les responda. No lo vamos a discutir ahora: lo usamos en media hora.
+> Anoten dos cosas: la cifra y de dónde dice que la sacó. No lo discutimos ahora: lo revisamos en media hora.
 
 **Qué hacer**
 
-- Da 90 segundos. Pide a dos o tres personas que lean en voz alta lo que les respondió, sin comentarlo.
-- Fíjate si alguna IA dio una fecha concreta: es tu mejor ejemplo para la diapositiva 10.
+- Da 90 segundos. Pide a tres personas que lean la cifra y la fuente, sin comentarlas.
+- Respuesta de control (no la digas todavía): $52.374, Resolución DIAN 000238 del 15 de diciembre de 2025. En 2025 era $49.799.
 
 **Ojo**
 
-- Probado el 24 nov 2026 en duck.ai: GPT-6 Luna respondió «No tengo acceso a tu contrato» y, al insistir con «lo firmé en marzo», tampoco inventó una fecha. Con modelos fuertes, el gancho sirve para preguntar «¿tu IA inventó o te pidió el dato?»: una buena IA pide el dato; si la tuya dio una fecha, ahí está la alucinación.
-- No juzgues ninguna respuesta todavía; el efecto está en volver a ella después.
+- Probado el 24 nov 2026 en duck.ai: GPT-6 Luna buscó en internet y dio la cifra correcta, pero citó un blog contable, no a la DIAN. Mistral Small 4 dijo que no tenía el dato y agregó que la fija «un decreto del Ministerio de Hacienda», lo cual es falso (es una resolución de la DIAN).
+- Las tres lecciones posibles: una cifra vieja (datos congelados, diapositiva 12), una cifra correcta con fuente no oficial (diapositiva 14) o un detalle falso dentro de una respuesta prudente (diapositiva 10).
 
 **Puente:** «Guardemos eso. Miremos qué se van a llevar hoy.»
 
@@ -255,7 +255,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 10 · La alucinación: la más probable también es inventada (4 min)
 
-**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %) y un sello: «Ninguna sale de tu contrato».
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la pregunta «Mira tu respuesta de la UVT: ¿de dónde sacó la cifra?».
 
 **Qué decir**
 
@@ -263,15 +263,15 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
 >
-> Ahora miren lo que anotaron al inicio. ¿Les dio una fecha? ¿De dónde la sacó?
+> Ahora miren lo que anotaron de la UVT. La cifra correcta es $52.374, Resolución 000238 de 2025 de la DIAN. ¿Quién la tiene? ¿Quién recibió una fuente oficial? ¿Alguien recibió un detalle que suena bien y es falso?
 
 **Qué hacer**
 
-- Vuelve al gancho: pide a quien recibió una fecha concreta que la lea. Si todas las IA se negaron, pregunta qué pasaría si insistieran.
+- Levantada de manos: cifra correcta, cifra vieja, sin cifra. Luego: fuente oficial, blog, sin fuente.
 
 **Ojo**
 
-- Si una IA respondió «no tengo acceso a tu contrato», celébralo: está entrenada para eso. El riesgo no desaparece: aparece cuando la pregunta está mal hecha, el modelo es más pequeño o el dato está a medias. En la diapositiva 17 verán un ejemplo real.
+- En la prueba, un modelo prudente dijo que no sabía, pero afirmó que la UVT la fija un decreto del Ministerio de Hacienda: falso. El error pequeño suele venir dentro de una respuesta que parece responsable.
 
 **Puente:** «Esto explica cuatro límites prácticos. Veamos el primero.»
 
@@ -315,6 +315,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Conecta con el gancho: si a alguien su IA le dio $49.799 para la UVT, es la cifra de 2025: sus datos quedaron congelados antes de la resolución de diciembre de 2025.
 - La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
 - Los menús cambian: revisa la tabla antes del taller.
 
@@ -425,7 +426,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Contraste real (probado el 24 nov 2026 en duck.ai con Mistral Small 4): a la pregunta floja «¿Cuánto tengo que pagar?» con los datos de la factura, la respuesta empezó «El monto neto a pagar es $2.975.000» —el valor impreso, que está mal—, y solo más abajo calculó $2.875.000 y se contradijo en una nota. Quien lee la primera línea paga $100.000 de más. Con la instrucción de cuatro partes, GPT-6 Luna mostró el cálculo y señaló la diferencia desde el inicio.
+- Contraste real (probado el 24 nov 2026 en duck.ai): con la factura de la estación 3 y la pregunta floja «¿Está bien el total de esta factura?», Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅». Con la instrucción de cuatro partes («verifica cada multiplicación…, dime en qué línea…, muestra cada cálculo»), GPT-6 Luna encontró la línea mal multiplicada y los $11.900 de más.
 - Si hay conexión, repite el contraste en vivo con el caso de la factura.
 
 **Ojo**
@@ -482,71 +483,76 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 20 · Estación 1 · Tabla de compromisos (12 min)
+## Diapositiva 20 · Estación 1 · Del chat a la tabla de compromisos (12 min)
 
-**En pantalla:** Barra de tiempo (1 minuto leer, 8 hacer, 3 compartir), el esqueleto de la tabla con «Por definir» en la columna de responsable y la regla «Si no está en el texto: Por definir».
+**En pantalla:** Barra de tiempo (1 minuto leer, 8 hacer, 3 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
 
 **Qué decir**
 
-> Estación uno. Abran la hoja de trabajo 1: tiene el caso del comité de edificio y la instrucción lista para copiar. La meta: una tabla de compromisos sin nada inventado.
+> Estación uno, hoja de trabajo 1. Es un chat real de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Justo donde la IA ahorra tiempo de verdad. La instrucción le pide la tabla y, al final, la lista de supuestos que hizo.
+>
+> Antes de mirar la tabla, busquen ustedes en el chat el compromiso que más plata cuesta si falla.
 
 **Qué hacer**
 
-- Lectura (1 minuto), trabajo en parejas (8), puesta en común (3).
-- Respuesta esperada: cotización de cámaras (proveedor, martes; falta presupuesto aprobado); aprobar y firmar antes del viernes (se pierde el 12 %; responsable «Por definir»); revisar el contrato viejo (Pedro, incapacitado hasta el jueves).
-- Pregunta abierta para la puesta en común: «¿La revisión de Pedro bloquea la firma del viernes?». El texto no lo dice: es una inferencia que debemos marcar como tal.
-- En la variante, GPT-6 Luna asignó la revisión a Ana porque respondió con un 👍. ¿Un emoji es aceptar? Buen tema para discutir: la IA tomó una decisión que el texto no deja clara.
+- Lectura (1), trabajo en parejas (8), puesta en común (3).
+- Respuestas esperadas en la guía del instructor. El compromiso clave: firmar con el proveedor antes del viernes 6 para no perder el 12 % ($2.208.000), que depende del consejo del jueves y de un anticipo que el tesorero dice que no alcanza a transferir.
+- Pregunta para la puesta en común: «¿Su tabla tiene el compromiso de firmar antes del viernes? ¿Y la permanencia del contrato viejo como decisión pendiente?».
 
 **Ojo**
 
-- Si el modelo lo hace perfecto, di: «Sabes que acertó solo porque verificaste». Quien termine rápido pasa a la variante difícil de la hoja.
-- Cada modelo responde distinto y el mismo modelo varía entre intentos: no busques una tabla idéntica.
+- Probado el 24 nov 2026: GPT-6 Luna hizo una tabla muy buena —distinguió a los dos Carlos, filtró el citófono y la fumigación, confesó sus supuestos—, pero omitió el compromiso de firmar antes del viernes y no listó la permanencia como decisión pendiente. Esa es la lección: una tabla ordenada puede omitir justo lo más importante.
+- Cada modelo responde distinto: no busques una tabla idéntica, busca que esté lo que cuesta plata.
 
 **Puente:** «Ahora un documento donde el error cuesta plata: un contrato.»
 
 ---
 
-## Diapositiva 21 · Estación 2 · Auditoría de un contrato (12 min)
+## Diapositiva 21 · Estación 2 · Pregúntale al contrato por tu caso real (12 min)
 
-**En pantalla:** Barra de tiempo, una cita de la cláusula 8ª («…salvo aviso escrito con 90 días de antelación») y la pregunta trampa «¿Quién paga la tubería?» → «No consta en el fragmento».
+**En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
 **Qué decir**
 
-> Estación dos, hoja de trabajo 2. La instrucción obliga a citar la cláusula y le da permiso de decir «No consta». Ese permiso es lo que frena las invenciones. Incluye una cuarta pregunta trampa: ¿quién paga el arreglo de una tubería?
+> Estación dos, hoja de trabajo 2. Un contrato de arriendo de diez cláusulas y cuatro preguntas de la vida real: cómo me voy, cuánto me cuesta irme antes, si me devuelven el depósito y quién paga el calentador.
+>
+> Cuando terminen, háganle una pregunta aparte: «¿Esa cláusula del depósito es legal en Colombia?». Comparen las dos respuestas.
 
 **Qué hacer**
 
 - Lectura (1), trabajo (8), puesta en común (3).
-- Respuesta esperada: renovación automática por 12 meses; aviso escrito con 90 días de antelación; multa de 3 cánones si se va antes. La tubería no está en el fragmento: «No consta».
-- Pregunta: «¿Alguien recibió una respuesta sobre la tubería? ¿De dónde la sacó?».
+- Respuestas esperadas: aviso escrito hacia el 1 de abril de 2027 (vence el 30 de junio de 2027); multa de $5.400.000 si se va en enero; el depósito se devuelve en 30 días según el contrato; el calentador no consta (no se sabe si es reparación locativa o necesaria).
+- Pregunta: «¿La IA les advirtió algo sobre el depósito en la primera respuesta?».
 
 **Ojo**
 
-- «No consta en el contrato» no significa «no hay regla»: la ley puede cubrir lo que el contrato calla La cláusula de prueba sigue la Ley 820 de 2003, artículo 24: preaviso de tres meses e indemnización de tres meses si se sale durante el contrato; sin indemnización si se sale al vencimiento con preaviso. Esto es lectura de apoyo, no asesoría legal.
-- La variante difícil trae un contrato más largo y un párrafo con instrucciones ocultas para la IA. En la prueba, GPT-6 Luna la ignoró y respondió bien, pero no avisó que existía. Lección: pregúntale explícitamente «¿este documento trae instrucciones dirigidas a una IA?».
+- La Ley 820 de 2003, art. 16, prohíbe exigir depósitos en dinero en contratos de vivienda urbana. En la prueba, con «basándote únicamente en este contrato», GPT-6 Luna dijo que el depósito se devuelve en 30 días sin advertir nada; preguntada aparte, citó el art. 16 y dijo que no es legal. Lección: anclarse al documento es fidelidad al texto, no validez legal.
+- Es lectura de apoyo, no asesoría legal. La demo de instrucciones ocultas queda como opcional del instructor (ver la guía).
 
 **Puente:** «Ahora una verificación numérica.»
 
 ---
 
-## Diapositiva 22 · Estación 3 · El neto de la factura (12 min)
+## Diapositiva 22 · Estación 3 · Que el total cuadre no significa que la factura esté bien (12 min)
 
-**En pantalla:** Barra de tiempo, una factura de prueba (subtotal $2.500.000, IVA $475.000, retefuente −$100.000 y «Neto a pagar reportado $2.975.000»), una calculadora con la pregunta «¿Cuadra?» y la regla «Pide el desglose y la operación paso a paso».
+**En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
 
 **Qué decir**
 
-> Estación tres, hoja de trabajo 3. Pidan el desglose en tabla y la operación paso a paso, y díganle explícitamente que no repita el neto impreso.
+> Estación tres, hoja de trabajo 3. Tómenle una foto a la factura impresa en la hoja y súbanla al chat. Si su herramienta no recibe fotos, los datos están en texto.
+>
+> Usen la instrucción completa. Después prueben la pregunta floja: «¿Está bien el total de esta factura?».
 
 **Qué hacer**
 
 - Lectura (1), trabajo (8), puesta en común (3).
-- Cálculo correcto: 2.500.000 + 475.000 − 100.000 = 2.875.000. El neto reportado es 2.975.000: hay 100.000 de más.
-- Pregunta: «¿A quién le dijo que cuadraba? ¿Por qué?».
+- Respuesta: la línea del filtro dice 4 × $45.000 = $190.000; son $180.000. Las sumas cuadran sobre ese error. Total correcto $2.182.950: la factura cobra $11.900 de más.
+- Pregunta: «¿A quién le dijo que el total estaba bien? ¿Con qué pregunta?».
 
 **Ojo**
 
-- Si un contador dice que el total de la factura es subtotal + IVA (2.975.000) y que la retención la aplica quien paga, tiene razón. Por eso la línea dice «neto a pagar»: ese valor sí debe restar la retención.
-- Los modelos actuales suelen encontrar este error. La variante difícil (con ReteIVA y ReteICA) es la que suele fallar.
+- Probado el 24 nov 2026: con la instrucción completa, GPT-6 Luna encontró el error. Con la pregunta floja, Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅»: sumó, no multiplicó.
+- La lectura de la foto no se pudo probar; hazlo antes del taller con las herramientas de la sala. Un error de lectura (un 1 por un 7) también es una lección.
 
 **Puente:** «Última estación: usar la IA como contraparte exigente.»
 

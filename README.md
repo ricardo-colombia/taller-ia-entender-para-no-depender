@@ -10,6 +10,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación y el contenido: errores, riesgos en sala, gaps y su estado.
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
 - **`conversiones_ia_modalidades.md`**: Mapa de herramientas según formato de entrada y salida (Audio, Imagen, 3D y Texto).
+- **`ejemplos/`**: Material de los casos, como la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat.
 - **`archivo/`**: Versiones anteriores, que no deben proyectarse (la presentación web de 16 diapositivas).
 
 ## Cómo usar la presentación en Google Slides

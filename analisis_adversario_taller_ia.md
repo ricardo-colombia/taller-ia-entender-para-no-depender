@@ -235,3 +235,17 @@ Riesgo que queda: los modelos cambian. La guía pide repetir las pruebas cerca d
 | Flechas grises casi invisibles (1,28:1) | ✅ | Flechas en gris medio (#6E6A63, 5,2:1). |
 | 170 formas sin descripción ni marca de decorativas | ✅ | 223 formas marcadas como decorativas; los 5 diagramas clave (6, 7, 8 y 11) tienen descripción. |
 | Círculo decorativo cruzaba el título del cierre (24) | ✅ | Movido fuera del texto. |
+
+## 16. Validación de los ejemplos (24 nov 2026)
+
+Criterios: objetivo de aprendizaje concreto, realismo para el público, que no sea obvio (la IA debe aportar algo que una persona no resuelve en 10 segundos) y que produzca la lección en una prueba real.
+
+| Ejemplo | Problema | Cambio | Prueba en duck.ai |
+| :-- | :-- | :-- | :-: |
+| Gancho «¿Cuándo vence mi contrato?» | Obvio; las IA actuales se niegan y no hay lección | «¿Cuánto vale la UVT en 2026?» (control: $52.374, Res. DIAN 000238 de 2025) | ✅ Cifra correcta con fuente no oficial; un modelo prudente afirmó que la fija «un decreto del Ministerio de Hacienda» (falso) |
+| Estación 1, acta de 3 frases | 50 palabras se leen en 10 segundos | Chat de 28 mensajes con ruido, dos Carlos, reasignaciones y una cláusula de permanencia | ✅ Tabla muy buena que **omitió el compromiso de firmar antes del viernes** |
+| Estación 2, cláusula de 2 frases y la tubería | Se responde leyendo dos renglones; trampa artificial | Contrato de 10 cláusulas con preguntas reales (cómo irme, cuánto cuesta, depósito, calentador) | ✅ Fiel al texto, **sin advertir que el depósito viola la Ley 820, art. 16**; preguntada aparte, sí lo dijo |
+| Estación 3, 3 cifras | Suma de cabeza | Factura ficticia en imagen, 6 líneas, una mal multiplicada que hace cuadrar todo | ✅ Con pregunta floja, un modelo dijo «correctamente calculado ✅» |
+| Instrucción oculta en texto pegado | Artificial: el párrafo se anuncia como oculto | Pasa a demo opcional del instructor con un PDF real | — |
+
+Cada hoja de trabajo dice ahora qué se aprende («Aprendes a…»). Pendiente: probar la lectura de la foto de la factura con las herramientas de la sala; la herramienta de prueba no podía subir imágenes.
