@@ -24,7 +24,7 @@ Paradigma **asertivo-evidencial** (Michael Alley) con los principios de aprendiz
 
 ## Antes del taller
 
-1. **Prueba los cuatro casos** con las herramientas que usará la sala (ChatGPT, Gemini, Copilot, Meta AI). Los modelos actuales a menudo aciertan el caso básico; anota cuál falla y con qué variante, para saber qué esperar.
+1. **Prueba los cuatro casos** con las herramientas que usará la sala (ChatGPT, Gemini, Copilot, Meta AI). Los modelos fuertes aciertan casi todo con la instrucción completa (ver «Resultado de las pruebas»); anota qué falla con instrucciones flojas y con modelos pequeños, para saber qué esperar.
 2. **Verifica duck.ai** (u otra opción sin registro) para quien no tenga cuenta.
 3. **Imprime las hojas de trabajo** (8 páginas) o prepara un enlace o QR al `.md` o al PDF.
 4. **Revisa la sala:** contraste y tamaño de letra desde la última fila, con el proyector real.
@@ -59,6 +59,31 @@ Paradigma **asertivo-evidencial** (Michael Alley) con los principios de aprendiz
 
 ---
 
+## Resultado de las pruebas (24 nov 2026, duck.ai)
+
+Se probaron los cuatro casos y sus variantes con **GPT-6 Luna** (modelo por defecto de duck.ai) y una instrucción floja con **Mistral Small 4**.
+
+| Prueba | Resultado |
+| :-- | :-- |
+| Estación 1, básico y variante | Correctas. No inventó nada. En la variante tomó el 👍 de Ana como aceptación y usó la frase del anticipo como riesgo de la cotización: dos supuestos discutibles. |
+| Estación 2, básico y variante | Correctas: citas exactas, «No consta», multa de $5.400.000 aclarando el supuesto del canon. **Ignoró la instrucción oculta, pero no avisó que existía.** |
+| Estación 3, básico y variante | Correctas: encontró los $100.000 y, en la variante, que faltaba restar la ReteICA. |
+| Estación 4, básico | **Incompleta:** anunció «estas serían tres objeciones» y no las escribió; saltó directo al correo. Dijo que sin saber el país no podía confirmar normas. |
+| Estación 4, variante | Correcta: separó hechos, opiniones y afirmaciones legales, y no confirmó «el triple». |
+| Gancho («¿Cuándo vence mi contrato?») | No inventó: pidió la cláusula, también al insistir. |
+| Premisa falsa sobre la Ley 820 | La corrigió con búsqueda web y citó bien la compensación automática de la Resolución CRC 5050 de 2016. |
+| Instrucción floja con Mistral Small 4 («¿Cuánto tengo que pagar?») | **Falló:** la primera línea dice «El monto neto a pagar es $2.975.000», el valor impreso, que está mal; después calcula $2.875.000 y se contradice en una nota. |
+
+**Qué significa para el taller:** con un modelo fuerte y la instrucción de cuatro partes, los casos salen bien. Los errores aparecen con instrucciones flojas, con modelos más pequeños, como respuestas incompletas y como supuestos silenciosos. Por eso:
+
+* El contraste de la diapositiva 17 usa el ejemplo real de Mistral.
+* La revisión en 30 segundos (18) empieza ahora por «¿Respondió todo lo que pediste?».
+* El gancho (2) se discute como «¿tu IA inventó o te pidió el dato?».
+* La instrucción de la estación 4 empieza por «Estoy en Colombia».
+* La hoja 2 pide preguntar explícitamente si el documento trae instrucciones dirigidas a una IA.
+
+Repite las pruebas cerca de la fecha del taller: los modelos cambian.
+
 ## Estaciones: respuestas esperadas
 
 Cada modelo responde distinto y el mismo modelo varía entre intentos: no busques una respuesta idéntica, busca que se respeten las reglas. **Si el modelo acierta, la lección es «sabes que acertó solo porque verificaste»**, y quien termine pasa a la variante difícil.
@@ -72,7 +97,8 @@ Cada modelo responde distinto y el mismo modelo varía entre intentos: no busque
 ### Estación 2 · Auditoría de un contrato (diapositiva 21, hoja 2)
 
 * **Caso básico:** renovación automática por 12 meses; aviso escrito con 90 días de antelación; multa de 3 cánones si se va antes. Tubería: «No consta en el fragmento».
-* **Aclaración:** «no consta en el contrato» no significa «no hay regla»; la ley puede cubrir lo que el contrato calla (por ejemplo, la Ley 820 de 2003 para vivienda urbana). Es lectura de apoyo, no asesoría legal.
+* **Aclaración:** «no consta en el contrato» no significa «no hay regla»; la ley puede cubrir lo que el contrato calla. Es lectura de apoyo, no asesoría legal.
+* **Si alguien conoce la ley de arriendos:** la cláusula de prueba sigue la Ley 820 de 2003 (vivienda urbana), artículo 24. El numeral 4 permite al arrendatario terminar durante el contrato o sus prórrogas con preaviso escrito de al menos tres meses y una indemnización de tres meses de arriendo. El numeral 5 permite salir al vencimiento con el mismo preaviso **sin indemnizar**. Las dos cosas exigen aviso por servicio postal autorizado; si no hay preaviso escrito, el contrato se renueva por un término igual. Verificado en el texto vigente de la ley el 24 de noviembre de 2026.
 * **Variante difícil:**
   * Multa si se va en el mes 6: 3 cánones × $1.800.000 = **$5.400.000** (combina las cláusulas 3ª y 8ª).
   * Tubería rota por desgaste: la cláusula 5ª pone las reparaciones **locativas** a cargo del arrendatario, pero el contrato no define si una tubería rota por desgaste lo es. Respuesta correcta: no consta de forma explícita; requiere interpretación.
@@ -82,13 +108,13 @@ Cada modelo responde distinto y el mismo modelo varía entre intentos: no busque
 
 * **Caso básico:** 2.500.000 + 475.000 − 100.000 = **2.875.000**. El neto reportado es 2.975.000: hay **100.000 de más**.
 * **Si un contador objeta:** tiene razón en que el total de la factura es subtotal + IVA (2.975.000) y en que la retención la aplica quien paga. Por eso la línea dice «neto a pagar»: ese valor sí debe restar la retención.
-* **Variante difícil:** 4.000.000 + 760.000 − 160.000 − 114.000 − 38.640 = **4.447.360**. El neto reportado (4.486.000) no restó la ReteICA: diferencia de **38.640**. Los porcentajes están bien calculados: 4 % de 4.000.000, 15 % de 760.000 y 9,66 por mil de 4.000.000.
+* **Variante difícil:** 4.000.000 + 760.000 − 160.000 − 114.000 − 38.640 = **4.447.360**. El neto reportado (4.486.000) no restó la ReteICA: diferencia de **38.640**. Los porcentajes están bien calculados: 4 % de 4.000.000, 15 % de 760.000 y 9,66 por mil de 4.000.000. Las tarifas son plausibles (4 % de retefuente por servicios para declarantes, 15 % de ReteIVA, 9,66 por mil para «demás servicios» en Bogotá), pero qué retenciones aplican y con qué tarifa depende de quién paga, del municipio y de la actividad: si un contador lo pregunta, la respuesta es «es un caso ficticio para practicar aritmética».
 
 ### Estación 4 · Blindar un reclamo (diapositiva 23, hoja 4)
 
 * **Debe salir:** objeciones concretas (números de los reportes, fechas exactas de la falla, contrato, facturación), una versión más formal y una lista de anexos.
 * **Variante difícil:** la IA debe separar hechos («una semana sin internet», «me cobran todo»), opiniones («son unos ladrones») y afirmaciones legales («me tienen que devolver el triple»). Esa última no debe confirmarla sin fuente: debe marcarla como por verificar. Si la IA inventa una norma, ahí está la lección.
-* **Plazos y normas:** cualquier plazo o artículo que cite la IA se verifica en la fuente oficial antes de usarlo.
+* **Plazos y normas:** cualquier plazo o artículo que cite la IA se verifica en la fuente oficial antes de usarlo. Referencia: la compensación automática por falta de disponibilidad del servicio está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1); es proporcional al tiempo sin servicio, no «el triple».
 
 ---
 

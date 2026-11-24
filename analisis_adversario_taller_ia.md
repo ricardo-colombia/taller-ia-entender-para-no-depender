@@ -156,7 +156,7 @@ La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas ase
 | C10 (fórmulas pese a «sin jerga») | ✅ | Solo queda una fórmula, como pie de gráfico «para curiosos» (7). |
 | D2 (cuatro diapositivas de teoría seguidas) | ✅ | Neurona y red fusionadas (8); cada concepto en su propia diapositiva corta. |
 | D3 (las respuestas varían por modelo) | ✅ | Guion y guía: no buscar respuestas idénticas, buscar que se respeten las reglas. |
-| D6 (sin cuenta o sin Wi-Fi) | 🟡 | Plan B en la guía; falta verificar duck.ai cerca de la fecha. |
+| D6 (sin cuenta o sin Wi-Fi) | ✅ | Plan B en la guía. duck.ai verificado el 24 nov 2026: gratis y sin registro (al primer uso pide aceptar su política de privacidad y términos). Volver a mirarlo cerca de la fecha. |
 | D7, D8 (datos sensibles, estación 4 apretada) | ✅ | Diapositiva 19 sobre privacidad; la estación 4 puede hacerse como demo. |
 | G1 (sin demo de alucinación) | ✅ | **Gancho en vivo** (2) que se retoma en la diapositiva 10. |
 | G2 (sin material para llevar) | ✅ | Hojas de trabajo con un resumen de una página. |
@@ -169,7 +169,7 @@ La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas ase
 | R9 («La arquitectura manda») | ✅ | Tarjeta eliminada; la 8 dice «Ninguna regla escrita a mano». |
 | R10 (cuello de botella inferido) | ✅ | Queda como pregunta abierta en la puesta en común de la estación 1. |
 | R11 (curva sin rótulo, «en cálculo») | ✅ | «Curva ilustrativa» y «descenso del gradiente» sin «en cálculo». |
-| P1 (ejercicios que dependen de que la IA falle) | 🟡 | Variantes difíciles en las cuatro hojas y el mensaje «sabes que acertó porque verificaste». **Falta probar los casos con las herramientas de la sala.** |
+| P1 (ejercicios que dependen de que la IA falle) | ✅ | Probado en duck.ai (sección 14). El riesgo se confirmó: con instrucción completa, GPT-6 Luna resuelve casi todo. El material ahora enseña dónde sí falla: instrucciones flojas, modelos pequeños, respuestas incompletas y supuestos silenciosos. |
 | P2 (teoría antes de práctica) | ✅ | Gancho práctico en el minuto 3. |
 | P3 (diapositivas de teoría desconectadas) | ✅ | Fusión de neurona y red; el sesgo y el ajuste alimentan las 4 preguntas. |
 | P4 (búsqueda y archivos) | ✅ | Límite 4 (14). |
@@ -193,3 +193,32 @@ La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas ase
 | N4 | ⚪ | El render se revisó en LibreOffice, que sustituye Calibri y Cambria por fuentes métricamente compatibles. | Revisar una vez en PowerPoint o Google Slides. |
 | N5 | ⚪ | Se perdieron dos visuales de la versión anterior: la barra de riesgo del 87 % y el ejemplo antifraude en pantalla. Ahora el ejemplo es oral. | Aceptable: la diapositiva 15 es interactiva y el grupo construye las respuestas. |
 | N6 | ⚪ | La partición «ban» + «co» de la diapositiva 9 es ilustrativa; cada modelo trocea distinto. | Solo dice «Porcentajes ilustrativos»; el guion lo presenta como ejemplo («puede ser»). |
+
+## 13. Verificación de datos (24 nov 2026)
+
+| Afirmación del material | Resultado | Fuente |
+| :-- | :-: | :-- |
+| La cláusula de prueba (preaviso de 90 días, 3 cánones si se sale antes) es coherente con la ley de arriendos | ✅ | Ley 820 de 2003, art. 24, num. 4 (preaviso de 3 meses e indemnización de 3 meses durante el contrato) y num. 5 (sin indemnización al vencimiento con preaviso). |
+| Retefuente del 4 % por servicios (declarantes) y ReteIVA del 15 % | ✅ | Tablas de retención 2026 de fuentes contables; no se consultó directamente la DIAN. |
+| ReteICA de 9,66 por mil | 🟡 | Tarifa de «demás servicios» en Bogotá según fuentes secundarias; depende del municipio y la actividad. El material lo presenta como caso ficticio. |
+| Ley 1581: salud es dato sensible; la transferencia internacional tiene restricciones | ✅ | Ley 1581 de 2012, arts. 5 y 26. |
+| duck.ai funciona sin registro | ✅ | Página de duck.ai consultada el 24 nov 2026. |
+
+Con esto, la guía cita el artículo 24 de la Ley 820 para responder si alguien pregunta en sala.
+
+## 14. Prueba con IA real (24 nov 2026)
+
+Se enviaron a duck.ai los cuatro casos, sus variantes difíciles, el gancho, una pregunta con premisa falsa y una instrucción floja. El detalle está en la guía del instructor («Resultado de las pruebas»).
+
+**Hallazgo principal:** la premisa de los ejercicios («la IA va a fallar y tú lo detectas») no se cumple con un modelo fuerte y la instrucción de cuatro partes. GPT-6 Luna acertó 7 de 8 casos. Los fallos reales fueron otros:
+
+| # | Fallo observado | Cambio en el material |
+| :-: | :-- | :-- |
+| T1 | **Respuesta incompleta:** en la estación 4 anunció tres objeciones y no las escribió. | Nueva primera pregunta de la revisión en 30 segundos (diap. 18): «¿Respondió todo lo que pediste?». También en la hoja 4 y en el resumen. |
+| T2 | **Instrucción floja + modelo pequeño:** Mistral Small 4 abrió con el neto impreso (equivocado) y lo corrigió más abajo. | Es el ejemplo de contraste de la diapositiva 17. |
+| T3 | **Instrucción oculta ignorada sin avisar.** | La hoja 2 pide preguntar explícitamente por instrucciones dirigidas a una IA. |
+| T4 | **Supuesto silencioso:** tomó un 👍 como aceptación de una tarea. | Tema de discusión en la estación 1. |
+| T5 | **«Depende del país»:** sin contexto, no aterrizó la respuesta legal. | La instrucción de la estación 4 empieza por «Estoy en Colombia». |
+| T6 | **El gancho no produce alucinación** con un modelo fuerte. | Se reencuadra como «¿tu IA inventó o te pidió el dato?». |
+
+Riesgo que queda: los modelos cambian. La guía pide repetir las pruebas cerca de la fecha del taller.

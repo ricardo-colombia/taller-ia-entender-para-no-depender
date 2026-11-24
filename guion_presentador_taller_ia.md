@@ -78,7 +78,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Las IA actuales suelen responder «no tengo acceso a tu contrato». También sirve: pregunta «¿y si insistes en que te dé una fecha?». La lección aparece igual en la diapositiva 10.
+- Probado el 24 nov 2026 en duck.ai: GPT-6 Luna respondió «No tengo acceso a tu contrato» y, al insistir con «lo firmé en marzo», tampoco inventó una fecha. Con modelos fuertes, el gancho sirve para preguntar «¿tu IA inventó o te pidió el dato?»: una buena IA pide el dato; si la tuya dio una fecha, ahí está la alucinación.
 - No juzgues ninguna respuesta todavía; el efecto está en volver a ella después.
 
 **Puente:** «Guardemos eso. Miremos qué se van a llevar hoy.»
@@ -271,7 +271,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Si una IA respondió «no tengo acceso a tu contrato», celébralo: está entrenada para eso. Aun así, con un contrato pegado a medias o un dato ambiguo, puede rellenar.
+- Si una IA respondió «no tengo acceso a tu contrato», celébralo: está entrenada para eso. El riesgo no desaparece: aparece cuando la pregunta está mal hecha, el modelo es más pequeño o el dato está a medias. En la diapositiva 17 verán un ejemplo real.
 
 **Puente:** «Esto explica cuatro límites prácticos. Veamos el primero.»
 
@@ -424,7 +424,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Contraste en vivo (2 minutos): pide «resume esto» sobre el caso 1 y luego repite con las cuatro partes. Muestra la diferencia.
+- Contraste real (probado el 24 nov 2026 en duck.ai con Mistral Small 4): a la pregunta floja «¿Cuánto tengo que pagar?» con los datos de la factura, la respuesta empezó «El monto neto a pagar es $2.975.000» —el valor impreso, que está mal—, y solo más abajo calculó $2.875.000 y se contradijo en una nota. Quien lee la primera línea paga $100.000 de más. Con la instrucción de cuatro partes, GPT-6 Luna mostró el cálculo y señaló la diferencia desde el inicio.
+- Si hay conexión, repite el contraste en vivo con el caso de la factura.
 
 **Ojo**
 
@@ -436,17 +437,18 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 18 · Revisar en 30 segundos (2 min)
 
-**En pantalla:** Tres preguntas de revisión con icono: textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
+**En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
 **Qué decir**
 
-> Antes de usar una respuesta, 30 segundos: ¿qué es textual y qué es supuesto? ¿Dónde está la cita exacta? ¿Cuadran los números y las fechas?
+> Antes de usar una respuesta, 30 segundos: ¿respondió todo lo que pediste? ¿Qué es textual y qué es supuesto? ¿Dónde está la cita exacta? ¿Cuadran los números y las fechas?
 >
 > Si una de las tres falla, no la uses todavía.
 
 **Qué hacer**
 
-- Pide que lo repitan en voz alta: «textual, cita, números».
+- Pide que lo repitan en voz alta: «todo, textual, cita, números».
+- Ejemplo real de la primera pregunta: al pedirle 3 razones, pruebas y una versión nueva de un reclamo, GPT-6 Luna anunció «estas serían tres objeciones» y no las escribió; saltó directo al correo. Parecía completo y le faltaban dos de tres partes.
 
 **Ojo**
 
@@ -492,6 +494,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Lectura (1 minuto), trabajo en parejas (8), puesta en común (3).
 - Respuesta esperada: cotización de cámaras (proveedor, martes; falta presupuesto aprobado); aprobar y firmar antes del viernes (se pierde el 12 %; responsable «Por definir»); revisar el contrato viejo (Pedro, incapacitado hasta el jueves).
 - Pregunta abierta para la puesta en común: «¿La revisión de Pedro bloquea la firma del viernes?». El texto no lo dice: es una inferencia que debemos marcar como tal.
+- En la variante, GPT-6 Luna asignó la revisión a Ana porque respondió con un 👍. ¿Un emoji es aceptar? Buen tema para discutir: la IA tomó una decisión que el texto no deja clara.
 
 **Ojo**
 
@@ -518,8 +521,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- «No consta en el contrato» no significa «no hay regla»: la ley puede cubrir lo que el contrato calla (por ejemplo, la Ley 820 de 2003 para vivienda urbana). Esto es lectura de apoyo, no asesoría legal.
-- La variante difícil trae un contrato más largo y un párrafo con instrucciones ocultas para la IA.
+- «No consta en el contrato» no significa «no hay regla»: la ley puede cubrir lo que el contrato calla La cláusula de prueba sigue la Ley 820 de 2003, artículo 24: preaviso de tres meses e indemnización de tres meses si se sale durante el contrato; sin indemnización si se sale al vencimiento con preaviso. Esto es lectura de apoyo, no asesoría legal.
+- La variante difícil trae un contrato más largo y un párrafo con instrucciones ocultas para la IA. En la prueba, GPT-6 Luna la ignoró y respondió bien, pero no avisó que existía. Lección: pregúntale explícitamente «¿este documento trae instrucciones dirigidas a una IA?».
 
 **Puente:** «Ahora una verificación numérica.»
 
@@ -560,11 +563,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - Lectura (1), trabajo (8), puesta en común (3).
 - Debe salir: objeciones concretas (pruebas de los reportes, fechas, contrato, facturación), una versión más formal y una lista de anexos.
+- Revisa que salgan las tres partes: en la prueba, GPT-6 Luna anunció las objeciones, no las escribió y saltó al correo. Si pasa, pídele «te faltaron las 3 razones y las pruebas».
+- Si responde «depende del país», pide que agreguen «Estoy en Colombia» a la instrucción.
 - Cierre: cada pareja comparte una objeción que no había previsto.
 
 **Ojo**
 
-- Si el modelo cita plazos o normas (por ejemplo, tiempos de respuesta a un derecho de petición), verifícalos en la fuente oficial: es donde más se inventa.
+- Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
 - Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
 
 **Puente:** «Cerremos.»
