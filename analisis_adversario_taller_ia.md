@@ -203,6 +203,7 @@ La presentación pasó de 17 diapositivas tipo documento a **25 diapositivas ase
 | ReteICA de 9,66 por mil | 🟡 | Tarifa de «demás servicios» en Bogotá según fuentes secundarias; depende del municipio y la actividad. El material lo presenta como caso ficticio. |
 | Ley 1581: salud es dato sensible; la transferencia internacional tiene restricciones | ✅ | Ley 1581 de 2012, arts. 5 y 26. |
 | duck.ai funciona sin registro | ✅ | Página de duck.ai consultada el 24 nov 2026. |
+| Herramientas del anexo vigentes | 🟡 | Luma Genie se retiró el 1 de enero de 2026 y Udio tiene un futuro incierto: se quitaron de la diapositiva 25 y del mapa de herramientas. El resto no se verificó una por una. |
 
 Con esto, la guía cita el artículo 24 de la Ley 820 para responder si alguien pregunta en sala.
 

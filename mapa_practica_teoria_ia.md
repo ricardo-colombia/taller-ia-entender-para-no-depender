@@ -58,8 +58,9 @@ Para pasar de "pedir cosas al azar" a **usar la IA con criterio y control**, con
 4. **Formato de salida:** Tabla, viñetas, pasos o borrador breve.
 
 ### Rutina de auditoría en 30 segundos
+* **Revisa que esté completa:** ¿Respondió todo lo que pediste? A veces anuncia una parte y no la escribe.
 * **Separa dato vs. suposición:** Pide qué viene textual del documento y qué es inferencia.
-* **Exige trazabilidad:** Pide citar cláusula, sección, fila o párrafo.
+* **Exige trazabilidad:** Pide citar cláusula, sección, fila o párrafo. Si la IA buscó en internet, abre la fuente y comprueba que dice exactamente eso.
 * **Revisa lo crítico:** Verifica números, fechas, montos y normas vigentes antes de enviar o decidir.
 
 ---
