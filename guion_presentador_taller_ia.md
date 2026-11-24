@@ -531,7 +531,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 22 · Estación 3 · El neto de la factura (12 min)
 
-**En pantalla:** Barra de tiempo y una factura de prueba: subtotal $2.500.000, IVA $475.000, retefuente −$100.000 y «Neto a pagar reportado $2.975.000», con la pregunta «¿Cuadra?».
+**En pantalla:** Barra de tiempo, una factura de prueba (subtotal $2.500.000, IVA $475.000, retefuente −$100.000 y «Neto a pagar reportado $2.975.000»), una calculadora con la pregunta «¿Cuadra?» y la regla «Pide el desglose y la operación paso a paso».
 
 **Qué decir**
 
@@ -554,7 +554,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 23 · Estación 4 · Blindar un reclamo (12 min)
 
-**En pantalla:** Barra de tiempo, la instrucción «No me des la razón. Actúa como el operador.» y lo que debe salir: tres razones para negarlo, pruebas que faltan y una versión más firme.
+**En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte exigente, no una porrista».
 
 **Qué decir**
 

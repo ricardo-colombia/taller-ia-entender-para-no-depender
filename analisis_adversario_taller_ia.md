@@ -223,3 +223,15 @@ Se enviaron a duck.ai los cuatro casos, sus variantes difíciles, el gancho, una
 | T6 | **El gancho no produce alucinación** con un modelo fuerte. | Se reencuadra como «¿tu IA inventó o te pidió el dato?». |
 
 Riesgo que queda: los modelos cambian. La guía pide repetir las pruebas cerca de la fecha del taller.
+
+## 15. Crítica de diseño y correcciones (24 nov 2026)
+
+| Hallazgo | Estado | Cambio |
+| :-- | :-: | :-- |
+| Sin títulos reales: lectores de pantalla, panel de navegación y verificador de accesibilidad veían 25 diapositivas sin título | ✅ | Cada diapositiva usa el diseño «Solo título»; el título va en su marcador y es lo primero en el orden de lectura. |
+| Estación 4 (diap. 23) se leía en zigzag | ✅ | Dos columnas unidas por una flecha: «Tu instrucción» y «Lo que debe salir», con la regla al pie. |
+| Nueve títulos dejaban una palabra sola en la segunda línea | ✅ | Saltos de línea manuales en puntos equilibrados (12 títulos). |
+| Color de la etiqueta superior sin regla; pies a tres alturas; contenido cargado arriba | ✅ | Naranja solo para riesgos (6, 10, 13, 19); pie siempre a 6,05″; contenido bajado en las diapositivas 2, 14, 19 y en las estaciones. |
+| Flechas grises casi invisibles (1,28:1) | ✅ | Flechas en gris medio (#6E6A63, 5,2:1). |
+| 170 formas sin descripción ni marca de decorativas | ✅ | 223 formas marcadas como decorativas; los 5 diagramas clave (6, 7, 8 y 11) tienen descripción. |
+| Círculo decorativo cruzaba el título del cierre (24) | ✅ | Movido fuera del texto. |
