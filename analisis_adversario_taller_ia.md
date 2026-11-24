@@ -76,3 +76,65 @@ Cada gráfico explica la idea de su diapositiva y está descrito en voz alta en 
 | 13 | Esqueleto de la tabla con «Por definir» | Formato esperado sin dar la respuesta. |
 
 No se agregó nada en la diap. 15 para no delatar el error de la factura. El render se hizo con LibreOffice, que sustituye Calibri y Cambria por fuentes métricamente compatibles; en PowerPoint o Google Slides puede variar ligeramente.
+
+---
+
+# Segunda ronda (24 nov 2026)
+
+Revisión con la presentación renderizada, midiendo tamaño de letra, contraste y palabras por diapositiva, y leyendo cada afirmación como lo haría un contador, un abogado, un ingeniero de IA y un participante sin conocimientos técnicos.
+
+**Corregido (grupo 1):** R1, R2, R3, R4, R5, R6, R7 y V3, en la presentación, las notas, el guion y la guía. El resto sigue pendiente.
+
+**Severidad:** 🔴 alta (enseña algo falso, se contradice o puede desarmar el taller en sala) · 🟠 media · ⚪ baja.
+
+## 6. Errores de contenido y lógica
+
+| # | Sev. | Diap. | Ataque | Propuesta |
+| :-: | :-: | :-: | :-- | :-- |
+| R1 ✅ | 🔴 | 10 | **La regla final se vuelve contra el taller.** «Si no puedes responder una de las cuatro, todavía no confíes en esa IA». Para ChatGPT, Gemini o Claude nadie en la sala puede responder «¿con qué datos aprendió?», porque las empresas no lo publican en detalle. Aplicada al pie de la letra, la regla prohíbe las herramientas que usamos en el bloque 2. | Cambiarla por: «Cada pregunta que no puedas responder es una razón para verificar más». |
+| R2 ✅ | 🔴 | 8 | **Solo «2029» aparece como inventado.** Sin el contrato, «30 días» (74 %) y «diciembre» (19 %) también son inventados. La etiqueta enseña que la alucinación es la opción improbable, cuando el peligro real es que la más probable también es inventada y suena segura. | Quitar «(inventado)» y rotular las tres: «Ninguna sale de tu contrato». |
+| R3 ✅ | 🔴 | 15 | **Un contador puede objetar el «error».** En una factura colombiana el total suele ser subtotal + IVA (2.975.000). La retención la aplica quien paga, y el neto a pagar es 2.875.000. Así, «Total reportado: 2.975.000» puede ser correcto, y el ejercicio se cae en sala. | Renombrar la línea a «Neto a pagar reportado» o «Valor a pagar después de retenciones». El error queda inequívoco. |
+| R4 ✅ | 🟠 | 8 | «Calcula… la continuación más verosímil» supone que siempre elige la más probable. En la práctica muestrea con algo de azar, y el guion mismo usa ese azar para explicar por qué dos personas reciben respuestas distintas. | «Elige entre las continuaciones más probables». |
+| R5 ✅ | 🟠 | 9 | «Tres cosas que explican **la mitad** de los errores» es una cifra sin fuente, en un taller que enseña a desconfiar de cifras seguras. | «Tres cosas que explican muchos de los errores». |
+| R6 ✅ | 🟠 | 3 vs 15 | La diapositiva 3 dice que ya funciona «revisar sumas y retenciones», y la 15 dice que la IA puede repetir el total impreso sin calcular. | En la 3: «extraer cifras y pedir que muestre el cálculo». |
+| R7 ✅ | 🟠 | 1 y guion | **Promesa imposible:** «Datos protegidos» y «les prometo… sus datos protegidos». El taller no controla lo que hacen los proveedores con lo que se pega. | «Cuidamos tus datos» o «Cómo proteger tus datos». |
+| R8 | 🟠 | 2 y 11 | **Ley 1581 mal encuadrada.** La ley regula a quien trata datos de terceros, como una empresa con los de sus clientes. Pegarlos en una IA externa puede ser una transmisión o transferencia internacional que exige autorización, y muchas empresas lo prohíben por política interna. Además, cambiar el nombre por [NOMBRE] es seudonimizar: con dirección, fechas y cifras la persona puede seguir siendo identificable. | Dos frases: «Si son datos de otros (clientes, empleados), revisa la política de tu empresa» y «Quita también lo que identifica indirectamente». |
+| R9 | 🟠 | 7 | La tarjeta «La arquitectura manda» choca con «No hay reglas escritas a mano: lo que sabe está en los pesos». Las dos juntas confunden qué «manda». | «Capas que construyen ideas». |
+| R10 | ⚪ | 13 | El «cuello de botella» entre Pedro y el viernes es una inferencia: el texto no dice que la revisión del contrato sea requisito para firmar. El ejercicio pide no inferir y la diapositiva infiere. | «Pregunta: ¿la revisión de Pedro bloquea la firma? El texto no lo dice». |
+| R11 | ⚪ | 5 | La curva de error no dice que es ilustrativa, y «En cálculo se llama descenso del gradiente» mezcla cálculo con optimización. | «(ilustrativo)» y «Se llama descenso del gradiente». |
+
+## 7. Diseño pedagógico
+
+| # | Sev. | Ataque | Propuesta |
+| :-: | :-: | :-- | :-- |
+| P1 | 🔴 | **Los ejercicios dependen de que la IA falle, y los modelos actuales a menudo no fallan.** Si el modelo encuentra el error de la factura, respeta «Por definir» y responde «No consta», la lección que queda es «la IA no se equivoca», lo contrario de lo que se quiere enseñar. | Probar cada caso antes del taller con las herramientas de la sala. Preparar una **variante difícil** por estación: un contrato de 3 páginas con la cláusula enterrada, una factura con ReteIVA y ReteICA, un acta más larga. Y un mensaje para cuando acierta: «Sabes que acertó solo porque verificaste». |
+| P2 | 🔴 | **La diapositiva 2 promete «de la práctica a la teoría», pero el taller hace lo contrario:** 50 minutos de teoría (diapositivas 4 a 10) antes de que nadie toque una herramienta. Para adultos es el tramo de mayor abandono de atención. | Un gancho práctico de 3 minutos al inicio: todos preguntan al chat «¿cuándo vence mi contrato de arriendo?» sin darle el contrato. La alucinación aparece en vivo y las diapositivas 8 y 9 la explican después. |
+| P3 | 🟠 | Las diapositivas 5 a 7 (gradiente, neurona, red) no alimentan ninguna estación ni ninguna de las 4 preguntas. Son 17 minutos con la mayor carga de jerga («Transformer», «autoatención», «deep learning», «descenso del gradiente») en un taller que promete «sin jerga». | Fusionar 6 y 7 en una sola diapositiva y usar los 5 minutos que se liberan en P2. |
+| P4 | 🟠 | Falta un concepto clave de los asistentes actuales: **búsqueda web, archivos y herramientas** (ejecutar código, leer PDF). Cambia el perfil de error: las citas existen pero pueden estar mal leídas. El mapa de teoría lo menciona; la presentación no. | Una línea en la diapositiva 9 o un cuarto límite: «Si busca en internet, verifica la fuente que cita». |
+| P5 | 🟠 | La diapositiva 12 (anexo con 30 herramientas) queda en medio del bloque práctico, entre el método y la estación 1, y corta el impulso justo antes de practicar. Además omite las IA que más usa el público colombiano: **Meta AI dentro de WhatsApp** y **Copilot** en Microsoft 365 del trabajo. | Moverla después de la 17 como anexo y nombrar Meta AI y Copilot. |
+| P6 | 🟠 | La estación 2 usa una sola cláusula de 3 líneas: es demasiado fácil y no pone a prueba la ventana de contexto que se explicó en la 9. | Ver variante difícil en P1. |
+| P7 | ⚪ | No hay objetivos de aprendizaje explícitos ni forma de saber si se lograron (gap G3 abierto). | Tres objetivos en la diapositiva 2 y una pregunta de salida medible. |
+
+## 8. Diseño visual y accesibilidad (medido)
+
+| # | Sev. | Hallazgo | Propuesta |
+| :-: | :-: | :-- | :-- |
+| V1 | 🔴 | **Demasiado texto para proyectar.** Entre 80 y 193 palabras por diapositiva (la 13 tiene 193; la 9, 184). Es un documento para leer, no una presentación: mientras el público lee, no escucha. Referencia habitual: menos de 50 palabras por diapositiva. | Pasar el detalle a las notas o a un handout y dejar en pantalla títulos, gráficos y frases clave. Es el cambio de mayor impacto y de mayor esfuerzo. |
+| V2 | 🔴 | **Letra pequeña.** El cuerpo de texto va de 11,5 a 14,5 pt; los rótulos del gráfico de neurona (diap. 6), a 9 pt. Desde la última fila de una sala, menos de 18 pt no se lee bien. | Cuerpo de al menos 18 pt, lo que obliga a V1. |
+| V3 ✅ | 🟠 | **Contraste insuficiente del naranja.** El naranja #C96F40 sobre blanco da 3,6:1 y sobre el fondo crema 3,45:1; el texto pequeño necesita 4,5:1 (WCAG AA). Se usa en los encabezados de las estaciones, en las etiquetas que agregué en las diapositivas 4, 9 y 13 y en el texto blanco sobre naranja (barra de tiempo y círculos numerados). El naranja oscuro #A95024 da 5,4:1 y ya está en la paleta. | Usar #A95024 para todo el texto naranja menor de 18 pt. |
+| V4 | ⚪ | El icono de espadas para «Probar tus argumentos» connota pelea más que contraste de ideas. | Cambiarlo por una balanza o un signo de interrogación. |
+
+## 9. Consistencia entre documentos
+
+| # | Sev. | Hallazgo |
+| :-: | :-: | :-- |
+| K1 | 🟠 | `workshop_ia_entender_para_no_depender.html` (16 diapositivas) es una versión anterior con contenido distinto. Alguien puede proyectarla por error. Conviene borrarla o moverla a una carpeta `archivo/`. |
+| K2 | ⚪ | La guía dice «Qué hacer (9 min)» en cada estación y la barra de tiempo dice 1′ leer + 8′ hacer. |
+| K3 | ⚪ | El mapa de teoría tiene 6 principios; la presentación no trata «Multimodalidad y límites del cálculo» como concepto, solo lo muestra en la estación 3. |
+| K4 | ⚪ | Lenguaje: el guion dice «bienvenidos»; «les doy la bienvenida» incluye a todo el público. |
+
+## 10. Prioridad sugerida
+
+1. **Rápidos y de alto impacto (texto):** R1, R2, R3, R4, R5, R6, R7 y V3. Unos 30 minutos.
+2. **Antes de dar el taller:** P1 (probar los casos y preparar variantes difíciles) y P2 (gancho práctico al inicio).
+3. **Rediseño:** V1 y V2 (menos texto, letra más grande), P3 y P5. Es la parte que más mejora la experiencia en sala y la que más trabajo exige.

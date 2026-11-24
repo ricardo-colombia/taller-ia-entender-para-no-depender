@@ -16,7 +16,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 6 | Neurona biológica y neurona virtual | 5 |
 | 7 | Red neuronal en capas | 5 |
 | 8 | Por dentro de un modelo de lenguaje | 7 |
-| 9 | Tres límites que explican la mitad de los errores | 5 |
+| 9 | Tres límites que explican muchos de los errores | 5 |
 | 10 | Cómo desbaratar cualquier IA en 4 preguntas | 8 |
 | 11 | Cómo pedir bien, revisar rápido y cuidar tus datos | 7 |
 | 12 | Herramientas por modalidad (consulta) | 2 |
@@ -35,9 +35,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué decir**
 
-> Buenas, bienvenidos. Hoy vamos a abrir el capó de la inteligencia artificial. No hace falta ser mecánico para saber qué necesita un carro para andar; basta con conocer las piezas básicas para que nadie nos eche cuento y para saber usarla con criterio.
+> Buenas, les doy la bienvenida. Hoy vamos a abrir el capó de la inteligencia artificial. No hace falta ser mecánico para saber qué necesita un carro para andar; basta con conocer las piezas básicas para que nadie nos eche cuento y para saber usarla con criterio.
 >
-> Les prometo tres cosas: sin jerga innecesaria, con casos reales de la vida de oficina, y con sus datos protegidos. No les prometo magia; les prometo criterio.
+> Les prometo tres cosas: sin jerga innecesaria, con casos reales de la vida de oficina, y con reglas claras para cuidar sus datos. No les prometo magia; les prometo criterio.
 
 **Qué hacer**
 
@@ -208,7 +208,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Gracias a esa atención distingue «voy al banco a pagar la cuota del crédito» de «el banco del río». Mismo token, otro sentido, porque cambia el contexto.
 >
-> Y ahora el punto clave. Si yo escribo «el contrato vence en…», el modelo reparte probabilidades: 30 días, diciembre, una fecha inventada. Elige la continuación más verosímil, no la verdadera. Estos porcentajes son ilustrativos, pero el mecanismo es real. Así nace una alucinación: sin el contrato real, una fecha creíble sale con tono seguro.
+> Y ahora el punto clave. Si yo escribo «el contrato vence en…», el modelo reparte probabilidades: 30 días, diciembre, 2029. Elige entre las continuaciones más probables, no la verdadera. Y fíjense: ninguna de las tres sale de un contrato, porque no le di ninguno. La más probable, «30 días», es tan inventada como las otras, solo que suena más segura. Así nace una alucinación. Estos porcentajes son ilustrativos, pero el mecanismo es real.
 
 **Qué hacer**
 
@@ -219,11 +219,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Precisión conceptual: no digas «no entiende» a secas ni «piensa». Di: no comprende como una persona; calcula probabilidades token por token.
 - Técnicamente, al generar, cada token se apoya en lo anterior; no entres en ese detalle salvo que lo pidan.
 
-**Puente:** «Con esto ya se explican tres límites que causan la mitad de los errores.»
+**Puente:** «Con esto ya se explican tres límites que causan muchos de los errores.»
 
 ---
 
-## Diapositiva 9 · Tres límites que explican la mitad de los errores (5 min)
+## Diapositiva 9 · Tres límites que explican muchos de los errores (5 min)
 
 **En pantalla:** Tres columnas: ventana de contexto, pesos fijos vs. memoria de la app, entrenada para ser amable.
 
@@ -263,7 +263,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - Tapa las respuestas y deja que el grupo conteste cada pregunta (1–2 min por pregunta). Luego revela: pagos legítimos y robos reportados; compara con tu rutina; entrega un puntaje de riesgo, no una certeza; falla cuando viajas o compras algo atípico y el costo es una tarjeta bloqueada.
 - Señala la barra naranja de la tarjeta 3: «Esto es lo que entrega, un 87 % de riesgo; no un sí o un no».
-- Cierra con la regla: «Si no puedes responder una de las cuatro, todavía no confíes en esa IA».
+- Cierra con la regla: «Cada pregunta que no puedas responder es una razón para verificar más». De ChatGPT o Gemini casi nadie puede responder la primera: por eso en el bloque 2 verificamos todo lo que importa.
 - Anuncia la pausa de 5 minutos. Pide que vuelvan con un documento propio anonimizado o se quedarán con los casos de prueba.
 
 **Ojo**
@@ -388,11 +388,12 @@ Pide que vuelvan puntuales y con un documento propio anonimizado, o usarán los 
 **Qué hacer**
 
 - Lectura (1 min), trabajo (8–9 min), puesta en común (3 min).
-- Cálculo correcto: 2.500.000 + 475.000 − 100.000 = 2.875.000. La tirilla dice 2.975.000: hay 100.000 de más.
+- Cálculo correcto: 2.500.000 + 475.000 − 100.000 = 2.875.000. El neto a pagar reportado es 2.975.000: hay 100.000 de más.
 - Pregunta: «¿Quién dio 2.975.000 como correcto? ¿Por qué?». Muestra cómo el modelo puede repetir el total impreso.
 
 **Ojo**
 
+- Si un contador dice que el total de una factura es subtotal + IVA (2.975.000) y que la retención la aplica quien paga, tiene razón. Por eso la línea dice «neto a pagar»: ese valor sí debe restar la retención.
 - Si alguien sube una foto real, recuerda tapar NIT, cuentas y direcciones.
 - Para cuentas grandes pide cálculo con código u hoja de cálculo y verifica con una calculadora.
 

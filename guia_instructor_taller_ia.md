@@ -60,8 +60,8 @@ No adaptamos el taller a "estilos de aprendizaje" (visual, auditivo, kinestésic
 ### 5. LLMs: Transformer, ventana y complacencia · Diapositivas 8 y 9 (12 min)
 * **Qué decir (diap. 8):** *"Un modelo de lenguaje parte el texto en tokens, usa autoatención para que cada token mire a los demás y calcula el siguiente más probable. Eso explica que distinga 'banco del río' de 'ir al banco', pero también que invente una fecha verosímil cuando no tiene el contrato real."*
 * **Precisión conceptual:** la IA **no comprende como una persona**; calcula probabilidades token por token. Evita decir "no siente ni entiende" sin matiz: el punto es que no tiene intención ni comprensión humana.
-* **Qué decir (diap. 9):** tres límites que explican la mitad de los errores: la ventana de contexto se llena y pierde detalles enterrados; los pesos no cambian con tu conversación (la memoria es de la app, no del modelo); y el ajuste final la premia por ser amable, así que tiende a darte la razón.
-* **Ejemplo en pantalla:** ante *"El contrato vence en…"*, el modelo asigna porcentajes (30 días, diciembre, una fecha inventada) y elige la continuación más verosímil, no la verdadera.
+* **Qué decir (diap. 9):** tres límites que explican muchos de los errores: la ventana de contexto se llena y pierde detalles enterrados; los pesos no cambian con tu conversación (la memoria es de la app, no del modelo); y el ajuste final la premia por ser amable, así que tiende a darte la razón.
+* **Ejemplo en pantalla:** ante *"El contrato vence en…"*, el modelo asigna porcentajes (30 días, diciembre, 2029) y elige entre las continuaciones más probables, no la verdadera. Sin el contrato, las tres son inventadas, incluida la más probable.
 
 ### 6. Desarmar cualquier IA en 4 preguntas · Diapositiva 10 (8 min)
 * **Ejercicio de cierre teórico (antifraude bancario):** que el grupo responda antes de mostrar las respuestas.
@@ -69,7 +69,7 @@ No adaptamos el taller a "estilos de aprendizaje" (visual, auditivo, kinestésic
   2. **¿Qué estructura o patrón usa?** Compara la compra de este segundo contra tu rutina histórica para detectar saltos bruscos.
   3. **¿Qué entrega exactamente?** No sabe si eres tú: calcula un puntaje de riesgo, por ejemplo 87% de probabilidad de clonación.
   4. **¿Dónde falla y cuánto cuesta el error?** Falla cuando viajas o compras algo atípico; bloquea la tarjeta y exige validación humana.
-* **Cierre:** *"Si no puedes responder una de las cuatro, todavía no confíes en esa IA."*
+* **Cierre:** *"Cada pregunta que no puedas responder es una razón para verificar más."* No digas "no confíes": de ChatGPT o Gemini casi nadie sabe con qué datos aprendieron, y aun así los usamos en el bloque 2 verificando.
 * **Pausa de 5 minutos** antes de la diapositiva 11.
 
 ---
@@ -98,8 +98,8 @@ Organiza al grupo en parejas o tríos. Recuerda el **protocolo de privacidad** a
 
 ### Estación 3 · Desglose y verificación de facturas · Diapositiva 15 (12 min)
 * **Qué hacer (9 min):** subir foto de una factura con IVA y retenciones, cuenta de cobro o gráfica (sin datos bancarios reales) o usar el Caso 3 del Kit.
-* **Prompt:** *"Desglosa cada concepto en una tabla, haz la suma y la resta paso a paso, y dime si el total reportado cuadra y cuánto es la diferencia. No repitas el total impreso."*
-* **Puesta en común (3 min):** cálculo correcto del caso: $2.500.000 + $475.000 − $100.000 = **$2.875.000**. La tirilla reporta $2.975.000, así que hay **$100.000 de más**. *Lección:* la IA puede repetir el total impreso sin calcular; tu verificación decide.
+* **Prompt:** *"Desglosa cada concepto en una tabla, haz la suma y la resta paso a paso, y dime si el neto a pagar reportado cuadra y cuánto es la diferencia. No repitas el total impreso."*
+* **Puesta en común (3 min):** cálculo correcto del caso: $2.500.000 + $475.000 − $100.000 = **$2.875.000**. El neto a pagar reportado es $2.975.000, así que hay **$100.000 de más**. *Lección:* la IA puede repetir el total impreso sin calcular; tu verificación decide.
 
 ### Estación 4 · Simulador de reclamo o negociación · Diapositiva 16 (12 min)
 * **Qué hacer (9 min):** redactar en 4 líneas una propuesta comercial, solicitud de aumento o derecho de petición ante un cobro injustificado (o usar el Caso 4 del Kit).
@@ -127,5 +127,5 @@ Los textos coinciden palabra por palabra con los de las diapositivas 13 a 16, pa
 
 * **Caso 1 (Minuta caótica):** *"Carlos dice que el proveedor de cámaras manda la cotización el martes, pero falta aprobar el presupuesto. Laura avisa que si no firmamos antes del viernes se pierde el descuento del 12%. Pedro quedó de revisar el contrato viejo, pero está incapacitado hasta el jueves."*
 * **Caso 2 (Cláusula contrato):** *"Cláusula 8ª: El presente contrato tendrá vigencia de 12 meses prorrogables automáticamente por igual término salvo aviso escrito con 90 días de antelación. En caso de entrega anticipada por el arrendatario, pagará una multa equivalente a 3 cánones vigentes."* Para la pregunta trampa, agrega al final del prompt: *"4) ¿Quién paga el arreglo de una tubería?"*. La respuesta correcta es "No consta en el fragmento".
-* **Caso 3 (Datos factura):** *"Subtotal servicios: $2.500.000 | IVA 19%: $475.000 | Retefuente 4%: -$100.000 | Total reportado en tirilla: $2.975.000."* **Solo para el instructor (no lo pegues):** la tirilla tiene un error intencional. Total correcto: **$2.875.000**; diferencia: **$100.000**.
+* **Caso 3 (Datos factura):** *"Subtotal servicios: $2.500.000 | IVA 19%: $475.000 | Retefuente 4%: -$100.000 | Neto a pagar reportado en la tirilla: $2.975.000."* **Solo para el instructor (no lo pegues):** la tirilla tiene un error intencional. Neto a pagar correcto: **$2.875.000**; diferencia: **$100.000**.
 * **Caso 4 (Reclamo):** *"Señores operador de internet: llevo 5 días sin servicio en mi local, puse 3 reportes y llegó la factura completa. Exijo el descuento de esos días y la cancelación sin multa porque ustedes incumplieron primero."*
