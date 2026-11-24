@@ -26,7 +26,7 @@ Para pasar de "pedir cosas al azar" a **usar la IA con criterio y control**, con
 * **Para qué sirve en la práctica:** Explica por qué **pegar el texto o fragmento clave** mejora drásticamente las respuestas y por qué conviene dividir documentos enormes, pedir citas literales o resumir por secciones en vez de pegar cientos de páginas de golpe.
 
 ### 2. Predicción Probabilística vs. Verdad (Por qué alucina)
-* **Qué es *high-level*:** Un modelo de lenguaje no consulta una enciclopedia de verdades ni "entiende" hechos; calcula qué fragmento de texto es más probable a continuación según los patrones estadísticos aprendidos.
+* **Qué es *high-level*:** Un modelo de lenguaje no consulta una enciclopedia de verdades ni comprende como una persona: calcula qué fragmento de texto es más probable a continuación según los patrones estadísticos aprendidos.
 * **Para qué sirve en la práctica:** Explica por qué puede inventar normas, fechas o cifras con tono seguro si le falta información, y establece la regla de **anclar la respuesta a tu fuente (*grounding*)** exigiendo que distinga lo explícito en el texto de lo que infiere o no aparece.
 
 ### 3. Pesos Congelados vs. Memoria y Contexto de la App
