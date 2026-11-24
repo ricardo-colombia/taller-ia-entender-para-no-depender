@@ -4,6 +4,8 @@
 * **Tono:** Cercano, conversacional y aterrizado al contexto colombiano, con rigor conceptual sin tecnicismos innecesarios.
 * **Meta:** Que cada participante pueda desarmar cualquier sistema de IA en sus partes y aplicarlo hoy mismo, protegiendo sus datos y su criterio.
 * **Presentación:** `taller_ia_entender_para_no_depender.pptx` (17 diapositivas). Cada bloque de esta guía indica la diapositiva exacta y los minutos asignados.
+* **Guion completo:** `guion_presentador_taller_ia.md` (también en las notas del presentador). Los riesgos y gaps de la presentación están en `analisis_adversario_taller_ia.md`.
+* **Pausa:** 5 minutos tras la diapositiva 10. Por eso el Bloque 1 dura 55 minutos efectivos.
 
 ---
 
@@ -15,18 +17,18 @@
 
 ---
 
-## BLOQUE 1: LA BASE FUNDAMENTAL (60 min)
+## BLOQUE 1: LA BASE FUNDAMENTAL (55 min + 5 de pausa)
 
-### 1. Apertura y mapa del taller · Diapositivas 1 y 2 (8 min)
+### 1. Apertura y mapa del taller · Diapositivas 1 y 2 (6 min)
 * **Qué decir:** *"Hoy abrimos el capó de la IA. No hace falta ser mecánico para saber qué necesita un carro para andar; hoy veremos las piezas básicas para que nadie nos eche cuento y sepamos usarla con criterio."*
 * **Interacción:** *"Levanten la mano: ¿quién usó ChatGPT o Gemini esta semana para un correo, una duda o un trabajo?"* Conecta sus ejemplos con los dos bloques: una hora para entender el motor y una hora para practicar en cuatro estaciones de 12 minutos.
 * **Enfatiza:** la regla de privacidad de la diapositiva 2 antes de cualquier ejercicio.
 
-### 2. Las seis tareas que ya funcionan · Diapositiva 3 (7 min)
+### 2. Las seis tareas que ya funcionan · Diapositiva 3 (6 min)
 * **Qué decir:** *"No hace falta programar. La ventaja está en reconocer qué tipo de tarea tienes entre manos y pedirla bien."*
 * **Dinámica:** pide tres ejemplos del grupo y ubícalos en una de las seis familias: ordenar el caos, revisar documentos, leer fotos y facturas, redactar con el tono justo, probar argumentos y armar plantillas o fórmulas.
 
-### 3. Cerebro, datos y matemática · Diapositivas 4 y 5 (15 min)
+### 3. Cerebro, datos y matemática · Diapositivas 4 y 5 (13 min)
 * **Qué decir (diap. 4):** *"Aprender en nuestro cerebro es estructurar experiencias previas para decidir rápido. Un médico veterano cruza síntomas, exámenes y miles de historias clínicas para dar un diagnóstico. Sin datos no hay aprendizaje, y si los datos tienen sesgos, la decisión falla."*
 * **Pregunta dinamizadora:** *"¿Qué pasa si un banco en Colombia entrena su sistema de crédito solo con empleados de nómina fija y evalúa a un trabajador independiente?"* Cierre: lo rechaza injustamente porque su realidad no está representada en los datos.
 * **Qué decir (diap. 5):** *"La máquina convierte el mundo en números y entrena por ensayo y error. Como en una curva de tostión de café: mides temperatura y tiempo, pruebas el resultado, ajustas las perillas y repites hasta reducir el error."*
@@ -49,6 +51,7 @@
   3. **¿Qué entrega exactamente?** No sabe si eres tú: calcula un puntaje de riesgo, por ejemplo 87% de probabilidad de clonación.
   4. **¿Dónde falla y cuánto cuesta el error?** Falla cuando viajas o compras algo atípico; bloquea la tarjeta y exige validación humana.
 * **Cierre:** *"Si no puedes responder una de las cuatro, todavía no confíes en esa IA."*
+* **Pausa de 5 minutos** antes de la diapositiva 11.
 
 ---
 
@@ -66,7 +69,7 @@ Organiza al grupo en parejas o tríos. Recuerda el **protocolo de privacidad** a
 
 ### Estación 1 · Matriz de compromisos y riesgos · Diapositiva 13 (12 min)
 * **Qué hacer (9 min):** pegar una minuta larga, acta de copropiedad o cadena de correos de proyecto (o usar el Caso 1 del Kit).
-* **Prompt:** *"Lee este texto y arma una tabla con 4 columnas: 1) Tarea o acuerdo, 2) Responsable, 3) Fecha límite, 4) Riesgo si se atrasa. Si un dato no aparece explícito, escribe 'Por definir' sin inventar nada."*
+* **Prompt:** *"Lee este texto y arma una tabla con 4 columnas: 1) Tarea o acuerdo, 2) Responsable, 3) Fecha límite, 4) Riesgo si se atrasa (cita la frase del texto que lo respalda). Si un dato no aparece explícito, escribe 'Por definir' sin inventar nada."*
 * **Puesta en común (3 min):** validar qué acuerdos implícitos detectó y qué dato quedó "Por definir". El cuello de botella del caso está entre la incapacidad de Pedro y el vencimiento del viernes.
 
 ### Estación 2 · Auditoría de contratos o pólizas · Diapositiva 14 (12 min)
