@@ -2,6 +2,8 @@
 
 Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido que viene en las notas del presentador de `taller_ia_entender_para_no_depender.pptx`. Los párrafos de **Qué decir** están escritos para hablarse; adáptalos a tu voz.
 
+**Describe cada gráfico en voz alta.** Así llega también a quien ve mal la pantalla o está lejos, y refuerza la idea con palabras e imagen a la vez.
+
 **Tiempos (120 min):** Bloque 1 = 55 min (diapositivas 1 a 10) · Pausa = 5 min · Bloque 2 = 60 min (diapositivas 11 a 17).
 
 | Diap. | Tema | Min |
@@ -87,6 +89,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
+- Cada tarjeta tiene un icono (tabla, documento con lupa, texto escaneado, lápiz, espadas, hoja de cálculo): úsalo para nombrar la tarea en voz alta.
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos en una de las seis tarjetas, señalándola en pantalla.
 - Si alguien propone algo que no cabe (p. ej., «que decida por mí»), anótalo: lo retomas en la diapositiva 10.
 
@@ -110,6 +113,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
+- Describe el gráfico izquierdo en voz alta: «muchos pacientes anteriores entran, sale un patrón». Y el derecho: «los puntos verdes son los casos con los que aprendió; el naranja, el independiente, queda por fuera de la nube».
 - Haz la pregunta antes de mostrar la tarjeta derecha: «¿Qué pasa si un banco en Colombia entrena su sistema de crédito solo con empleados de nómina fija y le llega un comerciante independiente con buenos ingresos?». Espera dos o tres respuestas.
 - Cierra: lo rechaza injustamente porque su realidad no está en los datos. No es maldad del algoritmo; es el material con el que aprendió.
 
@@ -233,6 +237,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
+- Describe los tres gráficos: las barras en U muestran que el inicio y el final reciben más atención que la mitad; el candado son los pesos fijos y la libreta es la memoria que añade la app; el pulgar arriba es la respuesta complaciente.
 - Demo opcional de 1 minuto: pide al grupo una idea y haz dos preguntas seguidas, «¿está buena?» y «encuentra 3 fallos graves». Compara el tono.
 
 **Ojo**
@@ -257,6 +262,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Tapa las respuestas y deja que el grupo conteste cada pregunta (1–2 min por pregunta). Luego revela: pagos legítimos y robos reportados; compara con tu rutina; entrega un puntaje de riesgo, no una certeza; falla cuando viajas o compras algo atípico y el costo es una tarjeta bloqueada.
+- Señala la barra naranja de la tarjeta 3: «Esto es lo que entrega, un 87 % de riesgo; no un sí o un no».
 - Cierra con la regla: «Si no puedes responder una de las cuatro, todavía no confíes en esa IA».
 - Anuncia la pausa de 5 minutos. Pide que vuelvan con un documento propio anonimizado o se quedarán con los casos de prueba.
 
@@ -289,6 +295,7 @@ Pide que vuelvan puntuales y con un documento propio anonimizado, o usarán los 
 
 **Qué hacer**
 
+- Señala el ejemplo de anonimizar: «Juan Pérez, CC 1.020.345» pasa a «[NOMBRE], CC [XXX]». Así de simple.
 - Contraste en vivo (2 min): escribe «resume esto» sobre el caso 1 y luego repite con las cuatro partes. Muestra la diferencia.
 - Forma parejas o tríos: uno pide, el otro audita; rotan en cada estación.
 
@@ -333,7 +340,8 @@ Pide que vuelvan puntuales y con un documento propio anonimizado, o usarán los 
 
 **Qué hacer**
 
-- Lee el caso en voz alta (1 min). Trabajo en parejas (8–9 min). Puesta en común (3 min).
+- Señala la barra de tiempo (1 min leer, 8 hacer, 3 compartir); es igual en las cuatro estaciones. Lee el caso en voz alta.
+- Señala el esqueleto de tabla: es el formato esperado, no la respuesta; la celda «Por definir» recuerda que no se inventa.
 - Respuesta esperada: cotización de cámaras (proveedor, martes; falta presupuesto aprobado); aprobar y firmar antes del viernes (se pierde el 12 %; responsable «por definir»); revisar el contrato viejo (Pedro, incapacitado hasta el jueves).
 - Cuello de botella: la revisión del contrato de Pedro llega el jueves, un día antes del límite del viernes.
 

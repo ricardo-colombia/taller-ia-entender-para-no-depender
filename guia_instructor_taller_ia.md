@@ -1,6 +1,6 @@
 # Guía del Instructor: IA — Entender para no depender
 
-* **Duración total:** 120 minutos (60 de fundamentos + 60 de práctica con casos reales).
+* **Duración total:** 120 minutos (55 de fundamentos + 5 de pausa + 60 de práctica con casos reales).
 * **Tono:** Cercano, conversacional y aterrizado al contexto colombiano, con rigor conceptual sin tecnicismos innecesarios.
 * **Meta:** Que cada participante pueda desarmar cualquier sistema de IA en sus partes y aplicarlo hoy mismo, protegiendo sus datos y su criterio.
 * **Presentación:** `taller_ia_entender_para_no_depender.pptx` (17 diapositivas). Cada bloque de esta guía indica la diapositiva exacta y los minutos asignados.
@@ -14,6 +14,25 @@
 1. **Protocolo de privacidad en 30 segundos (Ley 1581 / Habeas Data):** Antes del Bloque 2, advierte que **nadie suba cédulas, números de cuenta, historias clínicas ni contratos confidenciales sin tapar nombres y datos sensibles**, o que usen el *Kit de Emergencia* del final.
 2. **Plan B sin cuenta o sin Wi-Fi:** Quien no tenga cuenta creada puede entrar a **duck.ai** (sin registro) o trabajar en parejas. Si falla internet, proyecta los ejercicios desde tu equipo como demo guiada.
 3. **Control de niveles en sala:** Si un perfil técnico pregunta por fórmulas, invítalo a revisar la ecuación de la diapositiva 5 y el esquema de la neurona de la 6 sin frenar el ritmo del grupo.
+
+---
+
+## Diseño para distintos cerebros
+
+No adaptamos el taller a "estilos de aprendizaje" (visual, auditivo, kinestésico): la evidencia no respalda que enseñar en el estilo preferido de cada persona mejore lo que aprende. Lo que sí funciona para todos es presentar cada idea **con palabras e imagen a la vez**, dar **estructura y tiempos visibles**, y ofrecer **varias formas de participar**. Es el enfoque del Diseño Universal para el Aprendizaje (DUA).
+
+| Principio | Cómo se aplica en el taller |
+| :-- | :-- |
+| **Palabra + imagen** | Diagramas en las diapositivas 4 (casos → patrón; datos que dejan por fuera al independiente), 5 a 8 (error, neurona, red, Transformer), 9 (atención en U, candado y libreta, pulgar arriba), 10 (barra de riesgo 87 %) y 11 (antes y después de anonimizar). |
+| **Describe en voz alta** | Cada gráfico tiene en el guion una frase para describirlo. Así llega a quien ve mal o está lejos de la pantalla. |
+| **Estructura visible** | Los iconos repiten la idea de cada tarjeta. La barra de tiempo de las estaciones (1′ leer, 8′ hacer, 3′ compartir) es idéntica en las cuatro, para quien necesita saber qué viene y cuánto dura. |
+| **Modelo de salida** | La estación 1 muestra el esqueleto de la tabla esperada: ayuda a quien se bloquea frente a una instrucción abierta, sin dar la respuesta. |
+| **Varias formas de participar** | Hablar en voz alta, escribir en el chat o en un papel, o ser quien audita en la pareja. Nadie está obligado a exponer en público. |
+| **Carga y ritmo** | Pausa de 5 minutos, bloques cortos y movimiento entre estaciones. Si alguien necesita levantarse o salir, que lo haga sin pedir permiso. |
+| **Elección** | Documento propio anonimizado o caso de prueba; IA con cuenta, duck.ai o en pareja. |
+| **Texto para llevar** | Comparte el guion o las diapositivas antes o después: quien procesa mejor leyendo, o tiene dislexia, puede ir a su ritmo. |
+
+**Antes del taller:** prueba la sala con el proyector real (contraste y tamaño de letra desde la última fila), y pregunta en la inscripción si alguien necesita un ajuste (subtítulos, material previo, ubicación cerca de la pantalla).
 
 ---
 

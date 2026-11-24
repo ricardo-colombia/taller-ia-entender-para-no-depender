@@ -44,8 +44,10 @@ Ejercicio de revisión crítica: se asume un asistente escéptico que busca dón
 | G4 | No se aborda el costo ni los planes gratuitos frente a pagos. | Una frase en la diap. 12. | 🔴 |
 | G5 | No se muestra cómo desactivar el uso de chats para entrenamiento (cambia por herramienta). | Capturas por herramienta, verificadas el día del taller. | 🔴 |
 | G6 | No se cubren riesgos de documentos con instrucciones ocultas (inyección de instrucciones) al auditar archivos de terceros. | Una advertencia breve en la diap. 11. | 🔴 |
-| G7 | No se revisó accesibilidad (contraste, tamaño de letra, daltonismo) ni hay versión impresa. | Revisar en sala con proyector real. | 🔴 |
-| G8 | No se ha visto la presentación renderizada. | Abrir el .pptx y revisar diapositivas 5, 8, 9, 10 y 13. | 🔴 |
+| G7 | No se revisó accesibilidad en sala (contraste, tamaño de letra desde la última fila) ni hay versión impresa. | Revisar con el proyector real. | 🟡 Checklist en la guía («Diseño para distintos cerebros»); falta la prueba en sala. |
+| G8 | No se había visto la presentación renderizada. | Renderizar y revisar. | ✅ Renderizada con LibreOffice; se corrigieron títulos que invadían las tarjetas (diap. 4, 7 y 12) y un «(EJEMPLO)» duplicado en la diap. 8. |
+| G9 | **Casi sin gráficos:** 11 de 17 diapositivas eran solo tarjetas de texto. Quien procesa mejor con imágenes, o se distrae con bloques de texto, pierde el hilo. | Un visual que explique la idea (no decoración) en cada diapositiva de texto. | ✅ Ver sección 5. |
+| G10 | No se explicaba cómo se atiende a perfiles distintos (TDAH, dislexia, baja visión, perfil técnico frente a no técnico). | Aplicar Diseño Universal para el Aprendizaje. | ✅ Sección nueva en la guía; descripciones en voz alta en el guion. |
 
 ## 4. Cambios aplicados a la presentación
 
@@ -55,4 +57,22 @@ Ejercicio de revisión crítica: se asume un asistente escéptico que busca dón
 - Diap. 13: columna de riesgo con cita textual.
 - Notas del presentador de las 17 diapositivas reemplazadas por el guion completo (qué decir, qué hacer, ojo, puente).
 
-No se agregaron ni quitaron diapositivas. Las ediciones de texto no son más largas que lo que cabe en cada recuadro según una estimación por tamaño de fuente, pero **no se pudo renderizar la presentación** en este entorno; conviene abrirla y revisarla.
+No se agregaron ni quitaron diapositivas.
+
+## 5. Gráficos agregados (palabra + imagen)
+
+Cada gráfico explica la idea de su diapositiva y está descrito en voz alta en el guion. Todos son formas nativas editables o iconos PNG (Lucide, licencia ISC) con texto alternativo.
+
+| Diap. | Gráfico | Qué enseña |
+| :-: | :-- | :-- |
+| 2 | Engranaje y matraz | Primera hora = entender; segunda = probar. |
+| 3 | Un icono por tarea | Ancla visual de cada familia de tareas. |
+| 4 | Fila de pacientes → estetoscopio; nube de puntos verdes con un punto naranja por fuera | Aprender es acumular casos; el sesgo es quedar fuera de los datos. |
+| 9 | Barras en U; candado + libreta; pulgar arriba | Se pierde la mitad del texto; pesos fijos frente a memoria de la app; complacencia. |
+| 10 | Icono por pregunta y barra de riesgo al 87 % | La IA entrega una probabilidad, no un sí o un no. |
+| 11 | «Juan Pérez · CC…» → «[NOMBRE] · CC [XXX]» y escudo | Qué significa anonimizar, en un ejemplo. |
+| 12 | Icono por modalidad (audio, imagen, 3D, texto) | Encontrar rápido el bloque de consulta. |
+| 13–16 | Barra de tiempo 1′ · 8′ · 3′ | Estructura idéntica y visible en las cuatro estaciones. |
+| 13 | Esqueleto de la tabla con «Por definir» | Formato esperado sin dar la respuesta. |
+
+No se agregó nada en la diap. 15 para no delatar el error de la factura. El render se hizo con LibreOffice, que sustituye Calibri y Cambria por fuentes métricamente compatibles; en PowerPoint o Google Slides puede variar ligeramente.
