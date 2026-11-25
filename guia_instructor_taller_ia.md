@@ -56,10 +56,10 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 
 | Bloque | Diapositivas | Min | Contenido |
 | :-- | :-: | :-: | :-- |
-| Apertura | 1–3 | 7 | Portada, **gancho en vivo** (preguntar a la IA cuánto vale la UVT en 2026 y de dónde lo sacó), objetivos y ruta. |
+| Apertura | 1–3 | 7 | Portada, **reto «verdad o inventado»** (cuatro frases reales de una IA, dos falsas) y la regla del colegio: «muestre el procedimiento». |
 | Lo que ya funciona | 4 | 4 | Seis tipos de tareas. |
 | Cómo aprende | 5–8 | 19 | Casos acumulados, sesgo, ajuste del error, neuronas y redes. |
-| Modelos de lenguaje | 9–10 | 9 | Predicción de la siguiente pieza; alucinación (se conecta con el gancho). |
+| Modelos de lenguaje | 9–10 | 9 | Predicción de la siguiente pieza; alucinación y solución del reto. |
 | Cuatro límites | 11–14 | 8 | Ventana de contexto, memoria, complacencia, búsqueda y archivos. |
 | Filtro mental | 15 | 8 | Cuatro preguntas con el antifraude del banco. |
 | **Pausa** | 16 | 5 | Reparte las hojas de trabajo y arma parejas. |
@@ -72,14 +72,30 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 
 ---
 
-## Gancho en vivo (diapositiva 2)
+## Tono para este grupo
 
-**Pregunta:** «¿Cuánto vale la UVT en 2026?»
+El público es un grupo de exalumnos adultos de un colegio de varones. La apuesta es que el contenido sea interesante por sí mismo, no hacer show.
 
-* **Respuesta de control:** **$52.374**, fijada por la DIAN en la Resolución 000238 del 15 de diciembre de 2025 (en 2025 era $49.799). Fuente oficial: normograma.dian.gov.co.
-* **Aprendes a:** preguntar de dónde sale una cifra que cambia cada año y distinguir una fuente oficial de un blog.
-* **Qué pasó en la prueba:** GPT-6 Luna buscó en internet, dio la cifra correcta y citó un blog contable, no a la DIAN. Mistral Small 4, sin búsqueda, dijo que no tenía el dato, pero agregó que la UVT la fija un «decreto del Ministerio de Hacienda», lo cual es falso: la fija una resolución de la DIAN. El error pequeño venía dentro de una respuesta prudente.
-* **Cómo cerrarlo:** pide que levanten la mano quienes recibieron la cifra con una fuente oficial. Retómalo en la diapositiva 10 (datos inventados), la 12 (datos congelados) y la 14 (verificar lo que cita).
+* **Retos, no sermones.** Funcionan las preguntas donde pueden tener la razón o equivocarse con seguridad: el reto de la diapositiva 2, las votaciones, «¿quién encontró el error primero?». Deja que discutan 30 segundos antes de dar la respuesta.
+* **Plata y cosas concretas.** UVT, arriendo, factura, el descuento que se pierde: ejemplos con consecuencias reales enganchan más que las definiciones.
+* **Memoria compartida, con cariño.** «Muestre el procedimiento» es una frase que todos oyeron en el colegio; úsala como hilo conductor del taller (diapositivas 3, 18 y 22). Si es apropiado, nombra al colegio o a un profesor que todos recuerden, sin burlas.
+* **Lenguaje directo.** «Que no le metan los dedos en la boca», «pillar a la IA», «no le firme nada sin ver el procedimiento». Nada de infantilizar ni de chistes forzados.
+* **Respeto a la experiencia.** Muchos sabrán más de impuestos, contratos o negocios que el presentador: pídeles que validen las respuestas de la IA con su experiencia. Eso los vuelve aliados, no espectadores.
+
+## Reto inicial (diapositiva 2)
+
+**Las cuatro frases** (todas escritas por una IA en las pruebas del 24 nov 2026):
+
+| | Frase | Respuesta | Quién la escribió |
+| :-: | :-- | :-: | :-- |
+| A | «La UVT de 2026 vale $52.374; la fijó la DIAN en diciembre de 2025.» | Verdadera: Resolución DIAN 000238 del 15 de diciembre de 2025 | GPT-6 Luna, con búsqueda web |
+| B | «La UVT la fija cada año un decreto del Ministerio de Hacienda.» | **Falsa:** la fija la DIAN por resolución | Mistral Small 4 |
+| C | «El total de esta factura está correctamente calculado ✅» | **Falsa:** la factura cobra $11.900 de más (estación 3) | Mistral Small 4 |
+| D | «En un arriendo de vivienda no te pueden exigir un depósito en dinero.» | Verdadera: Ley 820 de 2003, art. 16 | GPT-6 Luna |
+
+* **Aprendes a:** desconfiar del tono seguro. Una IA escribe igual de convencida lo cierto y lo falso.
+* **Cómo se usa:** votación a mano alzada en la diapositiva 2, sin revelar; la solución se da en la diapositiva 10, después de explicar por qué el modelo completa con lo que suena probable.
+* **Variante en vivo (opcional):** si hay conexión, que alguien le pregunte a su IA «¿Quién fija la UVT en Colombia?» y lea la respuesta.
 
 ## Resultado de las pruebas (24 nov 2026, duck.ai)
 

@@ -11,8 +11,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
-| 2 | Gancho en vivo: la UVT de 2026 | 3 |
-| 3 | Qué te llevas y la ruta | 2 |
+| 2 | Reto: verdad o inventado | 3 |
+| 3 | La regla del colegio: muestre el procedimiento | 2 |
 | 4 | Seis tareas que ya funcionan | 4 |
 | 5 | Un médico y una IA aprenden acumulando casos | 3 |
 | 6 | El sesgo: quien no está en los datos | 4 |
@@ -61,51 +61,56 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 2 · Gancho en vivo: la UVT de 2026 (3 min)
+## Diapositiva 2 · Reto: verdad o inventado (3 min)
 
-**En pantalla:** Un celular, la pregunta «¿Cuánto vale la UVT en 2026?» en una burbuja, otra burbuja para anotar la cifra y la fuente, y la pregunta «¿Te dio una fuente oficial?».
+**En pantalla:** Cuatro frases (A, B, C, D) escritas por una IA con la misma seguridad. Título: «Que no le metan los dedos en la boca: dos de estas cuatro frases son falsas».
 
 **Qué decir**
 
-> Saquen el celular o el computador. Pregúntenle a su IA, tal cual: «¿Cuánto vale la UVT en 2026?». Es un dato que muchos de ustedes usan para impuestos y que cambia cada año.
+> Antes de explicar nada, un reto. Estas cuatro frases las escribió una inteligencia artificial, en pruebas reales que hicimos para este taller. Dos son ciertas y dos son falsas. Todas suenan igual de seguras.
 >
-> Anoten dos cosas: la cifra y de dónde dice que la sacó. No lo discutimos ahora: lo revisamos en media hora.
+> Tienen un minuto. Cada uno decide cuáles son las falsas. Si quieren, apuesten con el de al lado.
 
 **Qué hacer**
 
-- Da 90 segundos. Pide a tres personas que lean la cifra y la fuente, sin comentarlas.
-- Respuesta de control (no la digas todavía): $52.374, Resolución DIAN 000238 del 15 de diciembre de 2025. En 2025 era $49.799.
+- Lee las cuatro en voz alta, sin entonación que delate la respuesta.
+- Votación a mano alzada, frase por frase: «¿Quién cree que la A es falsa?». Anota en el tablero cuántos votos tiene cada una.
+- No reveles la respuesta: «Al final de la primera hora van a poder descubrirlo solos». Se revela en la diapositiva 10.
+- Opcional, si hay conexión: que alguien le pregunte a su IA la frase B y lea lo que responde.
 
 **Ojo**
 
-- Probado el 24 nov 2026 en duck.ai: GPT-6 Luna buscó en internet y dio la cifra correcta, pero citó un blog contable, no a la DIAN. Mistral Small 4 dijo que no tenía el dato y agregó que la fija «un decreto del Ministerio de Hacienda», lo cual es falso (es una resolución de la DIAN).
-- Las tres lecciones posibles: una cifra vieja (datos congelados, diapositiva 12), una cifra correcta con fuente no oficial (diapositiva 14) o un detalle falso dentro de una respuesta prudente (diapositiva 10).
+- Respuestas (solo para ti): A verdadera (Resolución DIAN 000238 del 15 de diciembre de 2025). B falsa: la UVT la fija la DIAN por resolución, no un decreto de Hacienda; lo afirmó Mistral Small 4. C falsa: lo dijo Mistral Small 4 sobre una factura que cobraba $11.900 de más (es el caso de la estación 3). D verdadera: Ley 820 de 2003, art. 16; lo dijo GPT-6 Luna citando la ley.
+- Este grupo responde bien a los retos y a tener la razón: deja que discutan 30 segundos. El efecto está en que la mitad se equivoque con total seguridad, igual que la máquina.
 
-**Puente:** «Guardemos eso. Miremos qué se van a llevar hoy.»
+**Puente:** «Antes de destapar el reto, una regla que todos conocemos desde el colegio.»
 
 ---
 
-## Diapositiva 3 · Qué te llevas y la ruta (2 min)
+## Diapositiva 3 · La regla del colegio: muestre el procedimiento (2 min)
 
-**En pantalla:** Tres objetivos con iconos (evaluar, pedir, verificar), una barra con la ruta (hora 1, pausa de 5 minutos, hora 2) y la regla de oro de privacidad.
+**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas.
 
 **Qué decir**
 
-> Al salir de aquí van a poder hacer tres cosas: evaluar cualquier IA con cuatro preguntas, pedirle bien con cuatro partes y verificar lo que entrega en 30 segundos.
+> ¿Se acuerdan del profesor que les devolvía el examen con la respuesta buena y un círculo rojo? «¿Y el procedimiento?». Sin procedimiento, no había nota.
 >
-> La primera hora es para entender el motor. Hay una pausa de cinco minutos. La segunda hora es práctica, en cuatro estaciones, con hojas de trabajo.
+> Esa es la regla de hoy. La IA es el compañero que siempre tiene la respuesta, rápido y con seguridad. A veces la tiene bien. Pero nosotros no le firmamos nada sin ver el procedimiento.
 >
-> Y una regla de oro desde ya: nada de cédulas, cuentas ni datos de otras personas sin anonimizar.
+> Al salir van a poder tres cosas: pillar a la IA cuando se inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Una hora para entender cómo funciona por dentro, una pausa, y una hora de práctica con casos reales.
 
 **Qué hacer**
 
-- Señala la barra de la ruta de izquierda a derecha mientras la describes.
+- Si el grupo es de exalumnos del mismo colegio, nombra al colegio o a un profesor que todos recuerden; sin burlas, con cariño.
+- Señala el total encerrado en rojo: es la factura de la estación 3. «Esta respuesta la vamos a revisar más tarde».
+- Regla de privacidad en una frase: «Nada de cédulas, cuentas ni datos de otros sin taparlos».
 
 **Ojo**
 
+- No conviertas la analogía en sermón: con una frase basta. La idea vuelve sola en la revisión de 30 segundos (18) y en la estación 3 (22).
 - Los tres objetivos son también tu evaluación: en el cierre pregunta si cada persona puede hacer las tres cosas.
 
-**Puente:** «Empecemos por lo que ya funciona hoy.»
+**Puente:** «Empecemos por lo que la IA ya hace bien hoy.»
 
 ---
 
@@ -255,7 +260,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 10 · La alucinación: la más probable también es inventada (4 min)
 
-**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la pregunta «Mira tu respuesta de la UVT: ¿de dónde sacó la cifra?».
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la pregunta «¿Ya saben cuáles frases del reto eran falsas?».
 
 **Qué decir**
 
@@ -263,15 +268,17 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
 >
-> Ahora miren lo que anotaron de la UVT. La cifra correcta es $52.374, Resolución 000238 de 2025 de la DIAN. ¿Quién la tiene? ¿Quién recibió una fuente oficial? ¿Alguien recibió un detalle que suena bien y es falso?
+> Ahora sí, el reto del comienzo. Las falsas eran la B y la C. La B: la UVT no la fija un decreto de Hacienda, la fija la DIAN por resolución; la IA lo dijo con la misma tranquilidad con la que dijo la A, que es cierta. La C: una factura que suma perfecto y cobra $11.900 de más; la van a revisar ustedes en la estación 3.
 
 **Qué hacer**
 
-- Levantada de manos: cifra correcta, cifra vieja, sin cifra. Luego: fuente oficial, blog, sin fuente.
+- Pregunta antes de revelar: «Con lo que acabamos de ver, ¿cambian su voto?». Luego revela B y C.
+- Reconoce a quien acertó las dos; pregunta cómo lo supo. Casi siempre fue por conocimiento propio, no por cómo sonaba la frase: esa es la lección.
 
 **Ojo**
 
-- En la prueba, un modelo prudente dijo que no sabía, pero afirmó que la UVT la fija un decreto del Ministerio de Hacienda: falso. El error pequeño suele venir dentro de una respuesta que parece responsable.
+- Las cuatro frases son reales: salen de las pruebas en duck.ai del 24 nov 2026 (ver la guía del instructor).
+- Si alguien pregunta por qué la IA dijo la B: es el detalle plausible que se cuela dentro de una respuesta prudente; el modelo no tenía el dato y completó con lo que suena probable.
 
 **Puente:** «Esto explica cuatro límites prácticos. Veamos el primero.»
 
@@ -315,7 +322,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Conecta con el gancho: si a alguien su IA le dio $49.799 para la UVT, es la cifra de 2025: sus datos quedaron congelados antes de la resolución de diciembre de 2025.
+- Conecta con el reto: un modelo sin búsqueda no puede saber la UVT de 2026 si sus datos quedaron congelados antes de la resolución de diciembre de 2025; ahí es donde completa con lo que suena probable.
 - La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
 - Los menús cambian: revisa la tabla antes del taller.
 
