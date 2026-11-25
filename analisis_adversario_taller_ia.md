@@ -249,3 +249,5 @@ Criterios: objetivo de aprendizaje concreto, realismo para el público, que no s
 | Instrucción oculta en texto pegado | Artificial: el párrafo se anuncia como oculto | Pasa a demo opcional del instructor con un PDF real | — |
 
 Cada hoja de trabajo dice ahora qué se aprende («Aprendes a…»). Pendiente: probar la lectura de la foto de la factura con las herramientas de la sala; la herramienta de prueba no podía subir imágenes.
+
+**Actualización:** la apertura con la UVT y el reto de votación se retiraron por pedido del autor (resultaban raros y con tono de show). La diapositiva 2 muestra ahora, sin dinámica, las respuestas reales de dos modelos a la misma factura: uno encuentra el error y el otro no.

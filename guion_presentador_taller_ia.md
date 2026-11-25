@@ -11,7 +11,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
-| 2 | Reto: verdad o inventado | 3 |
+| 2 | Misma factura, dos respuestas | 3 |
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
 | 4 | Seis tareas que ya funcionan | 4 |
 | 5 | Un médico y una IA aprenden acumulando casos | 3 |
@@ -61,29 +61,29 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 2 · Reto: verdad o inventado (3 min)
+## Diapositiva 2 · Misma factura, dos respuestas (3 min)
 
-**En pantalla:** Cuatro frases (A, B, C, D) escritas por una IA con la misma seguridad. Título: «Que no le metan los dedos en la boca: dos de estas cuatro frases son falsas».
+**En pantalla:** La pregunta «¿Está bien el total de esta factura?» y las respuestas reales de dos modelos: GPT-6 Luna («No del todo. El renglón […] está mal calculado.») y Mistral Small 4 («Conclusión: el total de la factura está correctamente calculado.»). Abajo: la factura cobraba $11.900 de más.
 
 **Qué decir**
 
-> Antes de explicar nada, un reto. Estas cuatro frases las escribió una inteligencia artificial, en pruebas reales que hicimos para este taller. Dos son ciertas y dos son falsas. Todas suenan igual de seguras.
+> Antes de empezar, un caso real. Preparando este taller le pasamos la misma factura a dos inteligencias artificiales, con la misma pregunta: «¿Está bien el total?».
 >
-> Tienen un minuto. Cada uno decide cuáles son las falsas. Si quieren, apuesten con el de al lado.
+> Una encontró que había un renglón mal calculado. La otra concluyó, con toda tranquilidad, que estaba correctamente calculada. La factura cobraba $11.900 de más.
+>
+> Las dos respuestas suenan igual de seguras. De eso trata el taller: entender por qué pasa y qué hacer para que no le pase a uno.
 
 **Qué hacer**
 
-- Lee las cuatro en voz alta, sin entonación que delate la respuesta.
-- Votación a mano alzada, frase por frase: «¿Quién cree que la A es falsa?». Anota en el tablero cuántos votos tiene cada una.
-- No reveles la respuesta: «Al final de la primera hora van a poder descubrirlo solos». Se revela en la diapositiva 10.
-- Opcional, si hay conexión: que alguien le pregunte a su IA la frase B y lea lo que responde.
+- Lee las dos respuestas tal cual, sin dramatizar.
+- No digas cuál renglón está mal: es la factura de la estación 3 y la van a revisar ellos.
 
 **Ojo**
 
-- Respuestas (solo para ti): A verdadera (Resolución DIAN 000238 del 15 de diciembre de 2025). B falsa: la UVT la fija la DIAN por resolución, no un decreto de Hacienda; lo afirmó Mistral Small 4. C falsa: lo dijo Mistral Small 4 sobre una factura que cobraba $11.900 de más (es el caso de la estación 3). D verdadera: Ley 820 de 2003, art. 16; lo dijo GPT-6 Luna citando la ley.
-- Este grupo responde bien a los retos y a tener la razón: deja que discutan 30 segundos. El efecto está en que la mitad se equivoque con total seguridad, igual que la máquina.
+- Las dos respuestas son reales (pruebas en duck.ai del 24 nov 2026). La de GPT-6 Luna está recortada con […] para no adelantar el renglón del error.
+- No es una competencia de marcas: con otra pregunta o en otro momento, los papeles pueden invertirse. El punto es que el tono no dice si la respuesta es correcta.
 
-**Puente:** «Antes de destapar el reto, una regla que todos conocemos desde el colegio.»
+**Puente:** «Para revisar eso hay una regla que todos conocemos desde el colegio.»
 
 ---
 
@@ -101,8 +101,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Si el grupo es de exalumnos del mismo colegio, nombra al colegio o a un profesor que todos recuerden; sin burlas, con cariño.
-- Señala el total encerrado en rojo: es la factura de la estación 3. «Esta respuesta la vamos a revisar más tarde».
+- Señala el total encerrado en rojo: es la respuesta de la IA que dijo que la factura estaba bien. «La vamos a revisar más tarde».
 - Regla de privacidad en una frase: «Nada de cédulas, cuentas ni datos de otros sin taparlos».
 
 **Ojo**
@@ -260,7 +259,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 10 · La alucinación: la más probable también es inventada (4 min)
 
-**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la pregunta «¿Ya saben cuáles frases del reto eran falsas?».
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
 
 **Qué decir**
 
@@ -268,17 +267,15 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
 >
-> Ahora sí, el reto del comienzo. Las falsas eran la B y la C. La B: la UVT no la fija un decreto de Hacienda, la fija la DIAN por resolución; la IA lo dijo con la misma tranquilidad con la que dijo la A, que es cierta. La C: una factura que suma perfecto y cobra $11.900 de más; la van a revisar ustedes en la estación 3.
+> Es lo mismo que vimos al principio con la factura: la respuesta equivocada tenía el mismo tono que la correcta. El tono no es evidencia.
 
 **Qué hacer**
 
-- Pregunta antes de revelar: «Con lo que acabamos de ver, ¿cambian su voto?». Luego revela B y C.
-- Reconoce a quien acertó las dos; pregunta cómo lo supo. Casi siempre fue por conocimiento propio, no por cómo sonaba la frase: esa es la lección.
+- Pregunta abierta, sin presión: «¿A alguien le ha pasado con una IA o con una persona: una respuesta muy segura que resultó falsa?». Una o dos respuestas bastan.
 
 **Ojo**
 
-- Las cuatro frases son reales: salen de las pruebas en duck.ai del 24 nov 2026 (ver la guía del instructor).
-- Si alguien pregunta por qué la IA dijo la B: es el detalle plausible que se cuela dentro de una respuesta prudente; el modelo no tenía el dato y completó con lo que suena probable.
+- Si alguien pregunta por qué el modelo no dice «no sé»: está entrenado para completar texto plausible; algunas herramientas ya responden «no tengo ese dato», pero no siempre.
 
 **Puente:** «Esto explica cuatro límites prácticos. Veamos el primero.»
 
@@ -322,7 +319,6 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Conecta con el reto: un modelo sin búsqueda no puede saber la UVT de 2026 si sus datos quedaron congelados antes de la resolución de diciembre de 2025; ahí es donde completa con lo que suena probable.
 - La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
 - Los menús cambian: revisa la tabla antes del taller.
 

@@ -56,10 +56,10 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 
 | Bloque | Diapositivas | Min | Contenido |
 | :-- | :-: | :-: | :-- |
-| Apertura | 1–3 | 7 | Portada, **reto «verdad o inventado»** (cuatro frases reales de una IA, dos falsas) y la regla del colegio: «muestre el procedimiento». |
+| Apertura | 1–3 | 7 | Portada, **la misma factura revisada por dos IA** (una encuentra el error, la otra no) y la regla del colegio: «muestre el procedimiento». |
 | Lo que ya funciona | 4 | 4 | Seis tipos de tareas. |
 | Cómo aprende | 5–8 | 19 | Casos acumulados, sesgo, ajuste del error, neuronas y redes. |
-| Modelos de lenguaje | 9–10 | 9 | Predicción de la siguiente pieza; alucinación y solución del reto. |
+| Modelos de lenguaje | 9–10 | 9 | Predicción de la siguiente pieza; alucinación. |
 | Cuatro límites | 11–14 | 8 | Ventana de contexto, memoria, complacencia, búsqueda y archivos. |
 | Filtro mental | 15 | 8 | Cuatro preguntas con el antifraude del banco. |
 | **Pausa** | 16 | 5 | Reparte las hojas de trabajo y arma parejas. |
@@ -74,28 +74,20 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 
 ## Tono para este grupo
 
-El público es un grupo de exalumnos adultos de un colegio de varones. La apuesta es que el contenido sea interesante por sí mismo, no hacer show.
+El público es un grupo de exalumnos adultos de un colegio de varones. Nada de show ni de dinámicas forzadas: que el contenido sea interesante por sí mismo.
 
-* **Retos, no sermones.** Funcionan las preguntas donde pueden tener la razón o equivocarse con seguridad: el reto de la diapositiva 2, las votaciones, «¿quién encontró el error primero?». Deja que discutan 30 segundos antes de dar la respuesta.
-* **Plata y cosas concretas.** UVT, arriendo, factura, el descuento que se pierde: ejemplos con consecuencias reales enganchan más que las definiciones.
-* **Memoria compartida, con cariño.** «Muestre el procedimiento» es una frase que todos oyeron en el colegio; úsala como hilo conductor del taller (diapositivas 3, 18 y 22). Si es apropiado, nombra al colegio o a un profesor que todos recuerden, sin burlas.
-* **Lenguaje directo.** «Que no le metan los dedos en la boca», «pillar a la IA», «no le firme nada sin ver el procedimiento». Nada de infantilizar ni de chistes forzados.
-* **Respeto a la experiencia.** Muchos sabrán más de impuestos, contratos o negocios que el presentador: pídeles que validen las respuestas de la IA con su experiencia. Eso los vuelve aliados, no espectadores.
+* **Casos reales, contados tal cual.** Las respuestas de las IA en las diapositivas son reales; léelas sin dramatizar. Lo interesante es el caso, no la actuación.
+* **Plata y cosas concretas.** Arriendo, factura, el descuento que se pierde: ejemplos con consecuencias reales enganchan más que las definiciones.
+* **Una memoria compartida.** «Muestre el procedimiento» es una frase que todos oyeron en el colegio; sirve de hilo del taller (diapositivas 3, 18 y 22). Basta con mencionarla.
+* **Lenguaje directo.** Frases claras, sin tecnicismos ni chistes forzados.
+* **Respeto a la experiencia.** Muchos sabrán más de impuestos, contratos o negocios que el presentador: pídeles que validen las respuestas de la IA con lo que saben.
 
-## Reto inicial (diapositiva 2)
+## Apertura (diapositivas 2 y 3)
 
-**Las cuatro frases** (todas escritas por una IA en las pruebas del 24 nov 2026):
-
-| | Frase | Respuesta | Quién la escribió |
-| :-: | :-- | :-: | :-- |
-| A | «La UVT de 2026 vale $52.374; la fijó la DIAN en diciembre de 2025.» | Verdadera: Resolución DIAN 000238 del 15 de diciembre de 2025 | GPT-6 Luna, con búsqueda web |
-| B | «La UVT la fija cada año un decreto del Ministerio de Hacienda.» | **Falsa:** la fija la DIAN por resolución | Mistral Small 4 |
-| C | «El total de esta factura está correctamente calculado ✅» | **Falsa:** la factura cobra $11.900 de más (estación 3) | Mistral Small 4 |
-| D | «En un arriendo de vivienda no te pueden exigir un depósito en dinero.» | Verdadera: Ley 820 de 2003, art. 16 | GPT-6 Luna |
-
-* **Aprendes a:** desconfiar del tono seguro. Una IA escribe igual de convencida lo cierto y lo falso.
-* **Cómo se usa:** votación a mano alzada en la diapositiva 2, sin revelar; la solución se da en la diapositiva 10, después de explicar por qué el modelo completa con lo que suena probable.
-* **Variante en vivo (opcional):** si hay conexión, que alguien le pregunte a su IA «¿Quién fija la UVT en Colombia?» y lea la respuesta.
+* **Diapositiva 2:** la misma factura (la de la estación 3) y la misma pregunta, «¿Está bien el total de esta factura?», a dos modelos. GPT-6 Luna: «No del todo. El renglón […] está mal calculado». Mistral Small 4: «Conclusión: el total de la factura está correctamente calculado». La factura cobra $11.900 de más. Las dos respuestas son reales (24 nov 2026); la primera está recortada para no adelantar el renglón del error.
+* **Aprendes a:** no tomar el tono seguro como evidencia.
+* **Diapositiva 3:** «muestre el procedimiento». La respuesta equivocada aparece encerrada en rojo, como corregía el profesor.
+* **No es una competencia de marcas:** con otra pregunta o en otro momento, los papeles pueden invertirse.
 
 ## Resultado de las pruebas (24 nov 2026, duck.ai)
 
