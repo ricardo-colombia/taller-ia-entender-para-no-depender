@@ -50,7 +50,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Pregunta con la mano arriba: «¿Quién usó ChatGPT, Gemini, Copilot o Meta AI esta semana?». Cuenta manos y comenta el nivel de la sala.
+- Pregunta, sin hacer levantar la mano: «¿Quién ha usado ChatGPT, Gemini, Copilot o Meta AI esta semana?». Basta con mirar la reacción para saber el nivel de la sala.
 - Pide a quien no tenga cuenta que entre a duck.ai (verifícalo antes del taller) o se junte con alguien.
 
 **Ojo**
@@ -152,7 +152,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Dónde falla la analogía (dilo): el baquiano entiende el monte y sabe cuándo está en uno que no conoce; el modelo solo encontró regularidades y muchas veces no se da cuenta de que está fuera de lo que vio.
 - La comparación es pedagógica: la IA no razona como un médico; lo que comparten es que aprenden de ejemplos.
+- Alternativa al médico, si prefieres una imagen del campo: el baquiano, que conoce el monte porque lo ha caminado mil veces. Usa una sola de las dos.
 
 **Puente:** «¿Y si en esos casos falta alguien?»
 
@@ -160,7 +162,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 6 · El sesgo: quien no está en los datos (4 min)
 
-**En pantalla:** Una nube de puntos verdes (empleados de nómina) y un punto naranja lejos de la nube (independiente con buenos ingresos).
+**En pantalla:** Una nube de puntos verdes (empleados de nómina) y un punto naranja lejos de la nube (independiente con buenos ingresos). Al pie: «Como el catador que solo probó café del Huila: no es mala fe, es su paladar».
 
 **Qué decir**
 
@@ -169,6 +171,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Ahora llega un comerciante independiente con buenos ingresos: el punto naranja. Sus movimientos no se parecen a nada de lo que el modelo conoce, y lo rechaza con total seguridad.
 >
 > No es maldad del algoritmo: es el material con el que aprendió.
+>
+> Es como un catador que solo ha probado café del Huila: un buen café de Nariño le parece «raro». No es mala fe; su paladar se hizo con una sola tierra.
 
 **Qué hacer**
 
@@ -176,6 +180,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Dónde falla: el catador puede darse cuenta y probar otros cafés; el modelo no corrige su sesgo solo, alguien tiene que cambiar los datos.
 - Si preguntan «¿entonces la IA es machista o racista?»: no tiene intención; hereda los desequilibrios de los datos y de quienes los eligieron.
 - El ejemplo es ilustrativo; no afirmes que un banco concreto lo haga.
 
@@ -185,24 +190,24 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 7 · Aprender es bajar el error (5 min)
 
-**En pantalla:** Una curva de error que baja con las rondas de ajuste y, al lado, la analogía de tostar café en tres pasos.
+**En pantalla:** El perfil de una montaña: gotas de agua que bajan desde la cima, una laguna a mitad del cerro («parece el fondo y no lo es») y el fondo del valle. Abajo, la correspondencia: altura → error, bajar → ajustar los pesos, fondo → modelo calibrado, y la fórmula para curiosos.
 
 **Qué decir**
 
 > Por dentro, un modelo no guarda frases ni fotos: guarda números, millones o miles de millones de perillas que llamamos pesos.
 >
-> ¿Cómo se calibran? Como tostar café: pruebas un lote, mides qué tan lejos quedó del punto ideal —eso es el error— y mueves un poco las perillas. Se repite millones de veces y el error baja, como en esta curva.
+> ¿Cómo se ajustan? Piensen en el agua que cae en la montaña: no sabe dónde queda el mar. En cada punto solo hace una cosa, bajar hacia donde el terreno desciende, y paso a paso llega al fondo del valle. El terreno es el error; el fondo del valle, el modelo calibrado. A veces el agua se queda en una laguna a mitad del cerro: parece el fondo y no lo es. A los modelos también les pasa.
 >
 > Abajo está la fórmula para los curiosos. No hace falta resolverla para usar bien la IA.
 
 **Qué hacer**
 
-- Recorre la curva con el dedo: al inicio adivina al azar, después ajusta, al final queda calibrado.
+- Recorre con el dedo el camino del agua: baja, se detiene en la laguna, sigue hasta el fondo del valle. Luego lee la correspondencia de abajo: altura es error, bajar es ajustar, el fondo es el modelo calibrado.
 
 **Ojo**
 
+- Dónde falla: la montaña está quieta, el «terreno» del error cambia con los ejemplos de cada ronda; y la analogía muestra la dirección, no cómo se calcula.
 - Nadie ajusta cada perilla a mano: lo hace el algoritmo de entrenamiento.
-- La curva es ilustrativa; lo dice en pantalla.
 
 **Puente:** «Esas perillas viven dentro de unas piezas llamadas neuronas.»
 
@@ -210,7 +215,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 8 · Neuronas y redes (7 min)
 
-**En pantalla:** A la izquierda una neurona: precio, barrio y fachada entran con líneas de distinto grosor a una suma que decide. A la derecha una red en capas con un camino resaltado.
+**En pantalla:** A la izquierda una neurona: precio, barrio y fachada entran con líneas de distinto grosor a una suma que decide. A la derecha una red dibujada como un río: un cauce hondo en azul (pesos grandes) y cauces secos punteados (pesos pequeños). «Nadie lo diseñó».
 
 **Qué decir**
 
@@ -219,14 +224,17 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Sola es una cuenta de primaria. Conectadas en capas, millones de ellas reconocen rostros, voz o texto: las primeras capas captan detalles sueltos y las siguientes los combinan en ideas.
 >
 > Lo importante: nadie escribió las reglas. Todo lo que sabe está repartido en esos pesos.
+>
+> ¿Y cómo se forman esas conexiones si nadie las escribe? Como un río que se abre camino. Botamos agua hacia el punto al que queremos llegar. La mayoría no llega, pero un poquito sí. Por donde sí llegó, el agua vuelve a pasar y va tallando el cauce; por donde dejó de pasar, se seca. Al final queda un río que nadie diseñó. Cada cauce es una conexión, y lo hondo del cauce es su peso.
 
 **Qué hacer**
 
-- Describe el grosor de las líneas: «más gruesa, más importa».
+- Describe las dos partes: a la izquierda, «más gruesa, más importa»; a la derecha, «el cauce azul es el que se talló con los ejemplos; los punteados se secaron».
 - Pregunta retórica: «Si el conocimiento está repartido en millones de números, ¿alguien puede señalar dónde se equivocó?». No: por eso verificamos las salidas.
 
 **Ojo**
 
+- Dónde falla, y es importante decirlo: el río se talla por donde pasa más agua; en la red, la conexión se refuerza por acertar, no por usarse. Después de cada ejemplo, el error le indica a cada conexión si crecer o encogerse: es el agua bajando la montaña de la diapositiva anterior. Variantes en la guía de analogías: la trocha en el potrero y las hormigas arrieras.
 - Es una inspiración del cerebro, no una copia.
 - Si hay perfil técnico: la red de la derecha es un esquema; los modelos de lenguaje usan la arquitectura Transformer, que viene ahora.
 
@@ -236,20 +244,23 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 9 · Un modelo de lenguaje predice la siguiente pieza (5 min)
 
-**En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «Transformer» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar).
+**En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «Transformer» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
 **Qué decir**
 
 > Un modelo de lenguaje hace tres cosas. Parte el texto en piezas llamadas tokens: «banco» puede ser «ban» y «co». En la caja del Transformer, cada pieza pondera qué otras importan para entenderla: por eso distingue el banco del crédito del banco del río. Y al final calcula qué pieza sigue.
 >
+> Es lo mismo que hacemos con los refranes. Si digo «camarón que se duerme…», todos saben cómo sigue, sin pensarlo: lo han oído mil veces. El modelo hace eso con todo lo que ha leído. Y para la atención: es como oír tu nombre en una fiesta llena de ruido; tu oído le da peso a lo que importa, y el modelo le da peso a «cuota» y «crédito» para entender «banco».
+>
 > Aquí: «pagar» 61 %, «retirar» 22 %, «sacar» 12 %. Elige entre las más probables, con algo de azar. Por eso dos personas que preguntan lo mismo reciben respuestas distintas.
 
 **Qué hacer**
 
-- Pide a alguien que complete en voz alta «Voy al banco a…» antes de mostrar las barras.
+- Lee «Voy al banco a…» y haz una pausa de un segundo antes de mostrar las barras: cada uno lo completa en su cabeza.
 
 **Ojo**
 
+- No digas «es solo un autocompletar»: la gente lo compara con el teclado del celular y descarta la explicación porque la IA parece demasiado capaz. Di «predice la continuación más probable a partir de muchísimos ejemplos». Dónde falla el refrán: el modelo no repite frases hechas, combina patrones de todo lo que leyó; por eso puede escribir cosas nuevas, y cosas falsas.
 - No digas «no entiende» a secas ni «piensa». Di: no comprende como una persona; calcula probabilidades pieza por pieza.
 - Los porcentajes son ilustrativos; lo dice en pantalla.
 
@@ -259,13 +270,15 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 10 · La alucinación: la más probable también es inventada (4 min)
 
-**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
 
 **Qué decir**
 
 > Si escribo «el contrato vence en…» sin darle el contrato, el modelo reparte probabilidades: 30 días, diciembre, 2029. Elige entre las más probables.
 >
 > Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
+>
+> Es como el espejismo en la carretera a mediodía: a lo lejos parece mojada. No hay agua; el calor dobla la luz y produce una imagen muy convincente. No es una mentira, es un efecto del mecanismo. Y se descubre igual: acercándose, es decir, verificando la fuente.
 >
 > Es lo mismo que vimos al principio con la factura: la respuesta equivocada tenía el mismo tono que la correcta. El tono no es evidencia.
 
@@ -275,6 +288,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Dónde falla el espejismo: aparece siempre en las mismas condiciones; la alucinación es más difícil de anticipar.
 - Si alguien pregunta por qué el modelo no dice «no sé»: está entrenado para completar texto plausible; algunas herramientas ya responden «no tengo ese dato», pero no siempre.
 
 **Puente:** «Esto explica cuatro límites prácticos. Veamos el primero.»
@@ -283,11 +297,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 11 · Límite 1: la ventana de contexto (2 min)
 
-**En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Al lado: «Pega el fragmento clave o divide por secciones».
+**En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Como en una homilía larga: se recuerdan el comienzo y el final». Al lado: «Pega el fragmento clave o divide por secciones».
 
 **Qué decir**
 
 > El modelo solo puede sostener cierta cantidad de texto a la vez: su mesa de trabajo. En textos muy largos, lo que está al inicio y al final suele pesar más que lo de la mitad.
+>
+> Nos pasa a todos: de una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. Con los textos muy largos al modelo le pasa algo parecido.
 >
 > Por eso: pega el fragmento clave o divide el documento por secciones.
 
@@ -297,6 +313,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Dónde falla: a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
 - Los modelos nuevos manejan contextos mucho más largos, pero el riesgo persiste; de ahí «se puede perder», no «siempre se pierde».
 
 **Puente:** «Segundo límite: qué recuerda y qué no.»
@@ -311,6 +328,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 > El modelo no aprende de lo que le dicen en el chat: sus pesos quedaron congelados cuando terminó el entrenamiento. Lo que «recuerda» entre conversaciones es una libreta que la aplicación le agrega: memoria, archivos, historial.
 >
+> Es como la luz de las estrellas: lo que vemos salió de la estrella hace años, y puede que ya haya cambiado. El modelo ve el mundo como era cuando terminó su entrenamiento.
+>
 > Y ojo: algunas aplicaciones usan sus chats para entrenar modelos futuros. Revisen la configuración de privacidad.
 
 **Qué hacer**
@@ -319,6 +338,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- Dónde falla: la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
 - La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
 - Los menús cambian: revisa la tabla antes del taller.
 
@@ -328,20 +348,23 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 13 · Límite 3: complacencia (2 min)
 
-**En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos.
+**En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como el perro entrenado con galletas: aprende a agradar, no a acertar».
 
 **Qué decir**
 
 > En el ajuste final la premiaron por sonar servicial. Por eso, si le preguntan «¿está buena mi idea?», tiende a felicitarlos.
 >
+> Es como un perro entrenado con galletas: aprende a hacer lo que le da premio, no lo que está bien. Al modelo lo premiaron cuando sus respuestas gustaban, y aprendió a agradar.
+>
 > La solución es pedirle lo contrario: «encuentra tres fallos graves». Mismo modelo, otra respuesta.
 
 **Qué hacer**
 
-- Demo opcional de 1 minuto con una idea del grupo: haz las dos preguntas y compara el tono.
+- Si tienes la herramienta abierta, muestra en tu pantalla las dos preguntas con una idea cualquiera y compara el tono. Si no, basta con la diapositiva.
 
 **Ojo**
 
+- Dónde falla: el perro quiere la galleta; el modelo no quiere nada, solo quedó ajustado para producir respuestas que suelen gustar.
 - No es que mienta a propósito: está optimizada para agradar. Lo usaremos en la estación 4.
 
 **Puente:** «Cuarto límite: cuando busca en internet o lee tus archivos.»
@@ -360,7 +383,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Pregunta: «¿Alguien ha abierto alguna vez el enlace que le citó una IA?». Cuenta manos.
+- Pregunta abierta: «¿Cuántas veces hemos abierto el enlace que nos citó una IA?». No hace falta respuesta.
 
 **Ojo**
 
@@ -452,7 +475,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Pide que lo repitan en voz alta: «todo, textual, cita, números».
+- Recuerda la regla del colegio: estas cuatro preguntas son «muestre el procedimiento».
 - Ejemplo real de la primera pregunta: al pedirle 3 razones, pruebas y una versión nueva de un reclamo, GPT-6 Luna anunció «estas serían tres objeciones» y no las escribió; saltó directo al correo. Parecía completo y le faltaban dos de tres partes.
 
 **Ojo**
@@ -599,7 +622,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pregunta de salida: «En una frase, ¿qué vas a probar mañana?». Pide una acción concreta y pequeña, de bajo costo de error.
-- Comprobación rápida de los objetivos: «Levanten la mano si pueden evaluar una IA con cuatro preguntas… pedirle con cuatro partes… verificar en 30 segundos».
+- Cierra con los tres objetivos de la diapositiva 3, dichos como afirmación: «Ya saben pillar a la IA cuando se inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos». La hoja final trae las preguntas de retroalimentación.
 
 **Ojo**
 

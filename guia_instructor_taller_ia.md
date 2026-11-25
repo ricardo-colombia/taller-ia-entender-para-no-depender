@@ -5,6 +5,7 @@
 * **Objetivos (diapositiva 3):** al salir, cada participante puede **evaluar** cualquier IA con 4 preguntas, **pedirle** bien con 4 partes y **verificar** lo que entrega en 30 segundos.
 * **Presentación:** `taller_ia_entender_para_no_depender.pptx` (25 diapositivas, diseño asertivo-evidencial; ver abajo).
 * **Guion completo:** `guion_presentador_taller_ia.md`, el mismo que traen las notas del presentador. Esta guía no lo repite: aquí está la logística, las respuestas esperadas y las claves de las variantes difíciles.
+* **Analogías:** `analogias_para_explicar_ia.md` explica cada concepto difícil con una analogía de la naturaleza o la vida diaria, siguiendo un método de cinco pasos que siempre dice dónde falla la analogía. Las frases ya están en las notas de cada diapositiva.
 * **Hojas de trabajo:** `hojas_de_trabajo_estaciones.pdf` (para imprimir) y `.md` (para compartir por enlace). Una hoja por estación más el resumen para llevar.
 * **Revisión crítica:** `analisis_adversario_taller_ia.md`.
 
@@ -170,7 +171,7 @@ No adaptamos el taller a «estilos de aprendizaje» (visual, auditivo, kinestés
 
 | Principio | Cómo se aplica en el taller |
 | :-- | :-- |
-| **Palabra + imagen** | Cada diapositiva de contenido tiene una evidencia visual: nube de datos con el independiente por fuera (6), curva de error (7), neurona y red (8), barras de probabilidad (9 y 10), atención en U (11), candado y libreta (12), chats «así no / así sí» (13), cadena de verificación de fuentes (14), antes y después de anonimizar (19). |
+| **Palabra + imagen** | Cada diapositiva de contenido tiene una evidencia visual: nube de datos con el independiente por fuera (6), el agua bajando la montaña (7), la neurona y la red dibujada como un río (8), barras de probabilidad (9 y 10), atención en U (11), candado y libreta (12), chats «así no / así sí» (13), cadena de verificación de fuentes (14), antes y después de anonimizar (19). |
 | **Poco texto en pantalla** | La explicación se dice; en pantalla queda la idea y la evidencia. Quien prefiere leer tiene el guion y las hojas de trabajo. |
 | **Describe en voz alta** | Cada gráfico tiene en el guion una frase para describirlo. Así llega a quien ve mal o está lejos de la pantalla. |
 | **Estructura visible** | Objetivos y ruta al inicio (3), diapositiva propia para la pausa (16) y una barra de tiempo idéntica en las cuatro estaciones (1′ leer, 8′ hacer, 3′ compartir). |

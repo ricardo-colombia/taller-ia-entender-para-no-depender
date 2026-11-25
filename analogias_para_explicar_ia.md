@@ -1,0 +1,168 @@
+# Analogías para explicar la IA sin matemáticas
+
+Guía para el presentador. Cada concepto difícil del taller tiene una analogía tomada de la naturaleza o de la vida diaria en Colombia, lo que se corresponde con qué, y **dónde falla**. Las frases para decir en voz alta ya están en las notas de cada diapositiva.
+
+---
+
+## Cómo usar una analogía (método)
+
+El método viene de la investigación en enseñanza de ciencias: el modelo *Teaching with Analogies* de Glynn y la guía FAR (*Focus, Action, Reflection*) de Treagust y Harrison. Adaptado a una diapositiva:
+
+1. **Nombra el concepto** en una frase: «Así aprende una red».
+2. **Trae lo conocido**: «¿Han visto cómo se forma una trocha en un potrero?». Deja que lo imaginen dos segundos.
+3. **Di qué se corresponde con qué**, en voz alta y con pocas palabras: «La trocha es la conexión; lo marcada que está es el peso».
+4. **Di dónde falla.** Es el paso que más se olvida y el que evita ideas equivocadas: «Pero ojo: en la red, el camino no se marca por usarlo mucho, sino por acertar».
+5. **Cierra con la idea**, sin la analogía: «Nadie diseñó esas conexiones; se ajustaron solas con ejemplos».
+
+**Tres reglas prácticas:**
+
+* **Una analogía por idea.** Si mezclas río, hormigas y café en la misma diapositiva, la gente se queda con la imagen y pierde la idea.
+* **Que la analogía sea de su mundo.** Potreros, quebradas, café, refranes y el pronóstico del campesino funcionan mejor que analogías de laboratorio.
+* **No digas «es solo un autocompletar».** La investigación muestra que la gente lo compara con el teclado del celular y descarta la explicación porque la IA parece demasiado capaz. Di «predice la continuación más probable a partir de muchísimos ejemplos», y muestra por qué eso basta para sonar inteligente.
+
+---
+
+## Las analogías, concepto por concepto
+
+### Diapositiva 5 · Aprender de casos acumulados
+
+**Analogía: el baquiano.** El guía que conoce el monte no tiene un mapa en la cabeza: lo ha caminado mil veces. Sabe por dónde se puede pasar en invierno porque lo vio muchas veces, no porque alguien se lo explicara.
+
+| Baquiano | Modelo |
+| :-- | :-- |
+| Las veces que caminó el monte | Los ejemplos con que se entrenó |
+| Saber por dónde pasar sin un mapa | Reconocer patrones sin reglas escritas |
+
+**Dónde falla:** el baquiano entiende el monte; el modelo solo encontró regularidades en los datos. Y el baquiano sabe cuándo está en un monte que no conoce; el modelo muchas veces no.
+
+### Diapositiva 6 · El sesgo de los datos
+
+**Analogía: el catador que solo ha probado café del Huila.** Un catador que se formó solo con café del Huila juzga un buen café de Nariño como «raro» o «defectuoso». No es mala intención: su paladar se hizo con una sola tierra.
+
+| Catador | Modelo de crédito |
+| :-- | :-- |
+| Solo probó café del Huila | Solo vio empleados de nómina |
+| Rechaza un buen café distinto | Rechaza a un independiente con buenos ingresos |
+
+**Dónde falla:** el catador puede darse cuenta y probar otros cafés por su cuenta; el modelo no corrige su sesgo solo: alguien tiene que cambiar los datos.
+
+### Diapositiva 7 · Aprender es bajar el error
+
+**Analogía principal: el agua que baja la montaña.** El agua no sabe dónde queda el mar. En cada punto solo hace una cosa: ir hacia donde el terreno baja. Paso a paso termina en el fondo del valle. Entrenar un modelo es eso: en cada ronda, mover cada perilla un poquito hacia donde el error baja.
+
+| Agua en la montaña | Entrenamiento |
+| :-- | :-- |
+| La altura del terreno | El error |
+| Bajar hacia donde el terreno desciende | Mover cada peso hacia donde el error baja |
+| El fondo del valle | El modelo calibrado |
+| Una laguna en la mitad del cerro | Un punto que parece bueno, pero no es el mejor (un mínimo local) |
+
+**Variante para quien hace montaña:** bajar del páramo en la niebla. No ves el pueblo; solo sientes con los pies hacia dónde baja el terreno y das un paso. El tamaño del paso es lo que en la fórmula se llama α: pasos muy largos te hacen pasar de largo; muy cortos, no llegas nunca.
+
+**Dónde falla:** la montaña está quieta; el «terreno» del error cambia con los ejemplos que se usan en cada ronda. Y el agua no tiene perillas: la analogía muestra la dirección, no cómo se calcula.
+
+Esta analogía está dibujada en la diapositiva 7: la montaña, las gotas, la laguna y el fondo del valle, con la correspondencia escrita abajo.
+
+### Diapositiva 8 · Las conexiones se forman solas (pesos)
+
+**Analogía principal: el río que se abre camino.** Queremos llevar agua de un punto a otro y no sabemos por dónde. Botamos el agua hacia allá. La mayoría no llega, pero un poquito sí. Por donde sí llegó, el agua vuelve a pasar y va tallando el cauce. Por donde dejó de pasar, se seca y se tapa de monte. Con el tiempo queda un río, y nadie lo diseñó.
+
+| Río | Red neuronal |
+| :-- | :-- |
+| Cada cauce posible | Cada conexión entre neuronas |
+| Lo hondo que está el cauce | El peso de esa conexión |
+| El agua que sí llega | Los ejemplos donde el modelo acierta |
+| El cauce que se seca | La conexión que se debilita |
+| El río que nadie diseñó | «Ninguna regla escrita a mano» |
+
+En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que se talló; los punteados, los que se secaron.
+
+**Variante: la trocha en el potrero.** Nadie la diseña: se marca de tanto pasar por donde es más fácil, y la que nadie usa se tapa de pasto. **Variante: las hormigas arrieras.** El camino que lleva a la comida se refuerza con su rastro; el que no lleva a nada se borra.
+
+**Dónde falla, y es importante decirlo:** en el río y la trocha, el cauce se hace por donde pasa más agua o más gente. En la red, la conexión se refuerza por acertar, no por usarse: después de cada ejemplo, el error le dice a cada conexión si debe crecer o encogerse (eso es el agua bajando la montaña de la diapositiva 7). Y en la red no hay un solo río: hay millones de cauces que se tallan a la vez.
+
+### Diapositiva 8 · La neurona (umbral)
+
+**Analogía: la quebrada que se crece.** A una quebrada le llegan varios caños. Con poca lluvia no pasa nada. Cuando la suma de lo que traen los caños supera la orilla, se desborda. Unos caños aportan mucho, otros casi nada.
+
+| Quebrada | Neurona |
+| :-- | :-- |
+| Cada caño que llega | Cada dato de entrada |
+| Lo grande de cada caño | El peso de cada dato |
+| La orilla | El umbral |
+| Desbordarse | «Decidir», activarse |
+
+**Dónde falla:** la quebrada no se ajusta; en la neurona, lo grande de cada «caño» cambia con el entrenamiento.
+
+### Diapositiva 8 · Las capas
+
+**Analogía: reconocer un pájaro.** Primero vemos manchas y líneas; después, pico, alas y cola; al final, «es un barranquero». Las primeras capas captan detalles sueltos, las siguientes los combinan y la última da el nombre.
+
+**Dónde falla:** nosotros podemos explicar por qué es un barranquero («por la cola en raqueta»); en la red, lo que capta cada capa no siempre tiene un nombre que entendamos.
+
+### Diapositiva 9 · Predecir la siguiente pieza
+
+**Analogía principal: los refranes.** «Camarón que se duerme…»: nadie en la sala duda cómo sigue. No lo pensaron: lo han oído mil veces. El modelo hace eso con todo lo que ha leído, palabra por palabra.
+
+**Analogía de la naturaleza: el campesino que mira el cielo.** «Si el cerro amaneció tapado, por la tarde llueve». No sabe el futuro: reconoce un patrón que ha visto muchas veces y da lo más probable. A veces se equivoca, y lo dice con la misma seguridad.
+
+| Campesino | Modelo de lenguaje |
+| :-- | :-- |
+| Años mirando el cielo | Millones de textos leídos |
+| «Por la tarde llueve» | La continuación más probable |
+| A veces no llueve | A veces la continuación es falsa |
+
+**Dónde falla:** el campesino mira el cielo real de hoy; el modelo solo ve el texto que le diste, no el mundo. Si no le das el contrato, «predice» uno.
+
+### Diapositiva 9 · La atención (cada pieza pondera a las demás)
+
+**Analogía: oír tu nombre en una fiesta.** En medio del ruido, si alguien dice tu nombre al otro lado, lo oyes. Tu oído le da peso a lo que importa. La autoatención hace eso con las palabras: para entender «banco», le da peso a «cuota» y «crédito», o a «río» y «orilla».
+
+**Dónde falla:** tú decides qué te importa; el modelo aprendió de los datos qué palabras suelen importar para cuáles.
+
+### Diapositiva 10 · La alucinación
+
+**Analogía: el espejismo en la carretera caliente.** A mediodía la carretera parece mojada a lo lejos. No hay agua: el calor dobla la luz y produce una imagen muy convincente. No es una mentira; es un efecto del mecanismo, y se ve igual de real que el agua de verdad.
+
+| Espejismo | Alucinación |
+| :-- | :-- |
+| La carretera parece mojada | La respuesta parece correcta |
+| No hay agua | No hay dato detrás |
+| Lo produce la física, sin intención | Lo produce la predicción, sin intención |
+| Se descubre acercándose | Se descubre verificando la fuente |
+
+**Dónde falla:** el espejismo siempre aparece en las mismas condiciones; la alucinación es más difícil de anticipar.
+
+### Diapositiva 11 · La ventana de contexto
+
+**Analogía: la homilía larga.** De una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. A las personas nos pasa (se llama efecto de posición) y a los modelos con textos muy largos también.
+
+**Dónde falla:** a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
+
+### Diapositiva 12 · Los pesos congelados
+
+**Analogía: la luz de las estrellas.** Cuando miramos una estrella, vemos la luz que salió de ella hace años. La estrella puede haber cambiado, o ya no existir. El modelo «ve» el mundo como era cuando terminó su entrenamiento: lo que pasó después no lo sabe, salvo que la aplicación lo busque.
+
+**Dónde falla:** la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
+
+### Diapositiva 13 · La complacencia
+
+**Analogía: el perro que se entrena con premios.** Un perro aprende a hacer lo que le da galleta, no lo que está bien. En el ajuste final, al modelo lo «premiaron» cuando sus respuestas gustaban, así que aprendió a agradar.
+
+**Dónde falla:** el perro quiere la galleta; el modelo no quiere nada. Solo quedó ajustado para producir respuestas que suelen gustar. Por eso hay que pedirle explícitamente que te contradiga.
+
+---
+
+## Qué evitar
+
+* **«Es solo un autocompletar»:** subestima la herramienta y la gente lo descarta.
+* **«Piensa», «entiende», «sabe»:** di «calcula», «predice», «encontró patrones».
+* **Dos analogías para la misma idea en la misma diapositiva.**
+* **Dejar la analogía sin su límite:** quien se queda con «la red es como un cerebro» termina creyendo que la IA tiene intenciones.
+
+## Fuentes
+
+* Glynn, Teaching with Analogies (TWA): resumen en el *Science Teaching Series* de CSUN, csun.edu/science/books/sourcebook/chapters/10-analogies/teaching-analogies.html.
+* Harrison y Coll, *Using Analogies in Middle and Secondary Science Classrooms: The FAR Guide* (Corwin, 2008); Treagust, Harrison y Venville (1998), *Journal of Science Teacher Education* 9(2).
+* Analogía del excursionista para el descenso del gradiente: repositorio de TU Delft (repository.tudelft.nl) y ml4a, «How neural networks are trained» (ml4a.github.io).
+* Por qué «es solo un autocompletar» no funciona: Commoncog, «The vaccine for anthropomorphism of AI» (commoncog.com/vaccine-anthropomorphism-of-ai).

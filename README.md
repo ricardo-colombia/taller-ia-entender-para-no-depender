@@ -6,6 +6,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 25 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
+- **`analogias_para_explicar_ia.md`**: Analogías de la naturaleza y la vida diaria para explicar cada concepto sin matemáticas (río, agua en la montaña, refranes, espejismo…), con qué se corresponde con qué y dónde falla cada una.
 - **`guia_instructor_taller_ia.md`**: Logística, agenda, respuestas esperadas de las estaciones y sus variantes difíciles, diseño para distintos cerebros y preguntas difíciles del público.
 - **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación y el contenido: errores, riesgos en sala, gaps y su estado.
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
