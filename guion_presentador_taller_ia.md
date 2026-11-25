@@ -6,35 +6,44 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Bloque 1 = 55 min (diapositivas 1 a 15) · Pausa = 5 min (16) · Bloque 2 = 60 min (17 a 24) · Anexo de consulta (25).
+**Tiempos (120 min):** Parte 1 = 66 min (diapositivas 1 a 24) · Pausa = 5 min (25) · Parte 2 = 49 min (26 a 33) · Anexo de consulta (34).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
 | 2 | Misma factura, dos respuestas | 3 |
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
-| 4 | Seis tareas que ya funcionan | 4 |
-| 5 | Un médico y una IA aprenden acumulando casos | 3 |
-| 6 | El sesgo: quien no está en los datos | 4 |
+| 4 | Seis tareas que ya funcionan | 3 |
+| 5 | Un médico y una IA aprenden acumulando casos | 2 |
+| 6 | El sesgo: quien no está en los datos | 3 |
 | 7 | Aprender es bajar el error | 5 |
-| 8 | Neuronas y redes | 7 |
-| 9 | Un modelo de lenguaje predice la siguiente pieza | 5 |
-| 10 | La alucinación: la más probable también es inventada | 4 |
-| 11 | Límite 1: la ventana de contexto | 2 |
-| 12 | Límite 2: el modelo no aprende de tu chat | 2 |
-| 13 | Límite 3: complacencia | 2 |
-| 14 | Límite 4: búsqueda y archivos | 2 |
-| 15 | Cuatro preguntas para desarmar cualquier IA | 8 |
-| 16 | Pausa | 5 |
-| 17 | Una buena instrucción tiene cuatro partes | 4 |
-| 18 | Revisar en 30 segundos | 2 |
-| 19 | Antes de pegar, quita lo que identifica | 3 |
-| 20 | Estación 1 · Del chat a la tabla de compromisos | 12 |
-| 21 | Estación 2 · Pregúntale al contrato por tu caso real | 12 |
-| 22 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 12 |
-| 23 | Estación 4 · Blindar un reclamo | 12 |
-| 24 | Cierre: para llevarte a casa | 3 |
-| 25 | Anexo: herramientas por formato | consulta |
+| 8 | Neuronas y redes | 4 |
+| 9 | Una neurona aprende a prender la luz | 3 |
+| 10 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
+| 11 | Dos neuronas en el medio lo resuelven | 3 |
+| 12 | A gran escala: lo mismo, con más pesos | 2 |
+| 13 | Un modelo de lenguaje predice la siguiente pieza | 3 |
+| 14 | Cada palabra se vuelve un punto en un mapa | 2 |
+| 15 | La atención: cada palabra decide a cuáles mirar | 3 |
+| 16 | Escribe una pieza a la vez | 2 |
+| 17 | Cómo se entrena: leer, conversar y pulir | 3 |
+| 18 | Predecir bien obliga a aprender, pero lo que no vio lo inventa | 2 |
+| 19 | La alucinación: la más probable también es inventada | 4 |
+| 20 | Límite 1: la ventana de contexto | 2 |
+| 21 | Límite 2: el modelo no aprende de tu chat | 2 |
+| 22 | Límite 3: complacencia | 2 |
+| 23 | Límite 4: búsqueda y archivos | 2 |
+| 24 | Cuatro preguntas para desarmar cualquier IA | 5 |
+| 25 | Pausa | 5 |
+| 26 | Una buena instrucción tiene cuatro partes | 3 |
+| 27 | Revisar en 30 segundos | 2 |
+| 28 | Antes de pegar, quita lo que identifica | 2 |
+| 29 | Estación 1 · Del chat a la tabla de compromisos | 10 |
+| 30 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
+| 31 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 32 | Estación 4 · Blindar un reclamo | 10 |
+| 33 | Cierre: para llevarte a casa | 2 |
+| 34 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -97,7 +106,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Esa es la regla de hoy. La IA es el compañero que siempre tiene la respuesta, rápido y con seguridad. A veces la tiene bien. Pero nosotros no le firmamos nada sin ver el procedimiento.
 >
-> Al salir van a poder tres cosas: pillar a la IA cuando se inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Una hora para entender cómo funciona por dentro, una pausa, y una hora de práctica con casos reales.
+> Al salir van a poder tres cosas: pillar a la IA cuando se inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Poco más de una hora para entender cómo funciona por dentro, una pausa, y casi una hora de práctica con casos reales.
 
 **Qué hacer**
 
@@ -113,7 +122,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 4 · Seis tareas que ya funcionan (4 min)
+## Diapositiva 4 · Seis tareas que ya funcionan (3 min)
 
 **En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
 
@@ -126,7 +135,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
-- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 15.
+- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 24.
 
 **Ojo**
 
@@ -136,7 +145,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 5 · Un médico y una IA aprenden acumulando casos (3 min)
+## Diapositiva 5 · Un médico y una IA aprenden acumulando casos (2 min)
 
 **En pantalla:** Una fila de pacientes que lleva a un estetoscopio («ojo clínico») y una fila de documentos que lleva a un cerebro («modelo»).
 
@@ -160,7 +169,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 6 · El sesgo: quien no está en los datos (4 min)
+## Diapositiva 6 · El sesgo: quien no está en los datos (3 min)
 
 **En pantalla:** Una nube de puntos verdes (empleados de nómina) y un punto naranja lejos de la nube (independiente con buenos ingresos). Al pie: «Como el catador que solo probó café del Huila: no es mala fe, es su paladar».
 
@@ -213,7 +222,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 8 · Neuronas y redes (7 min)
+## Diapositiva 8 · Neuronas y redes (4 min)
 
 **En pantalla:** A la izquierda una neurona: precio, barrio y fachada entran con líneas de distinto grosor a una suma que decide. A la derecha una red dibujada como un río: un cauce hondo en azul (pesos grandes) y cauces secos punteados (pesos pequeños). «Nadie lo diseñó».
 
@@ -236,13 +245,119 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - Dónde falla, y es importante decirlo: el río se talla por donde pasa más agua; en la red, la conexión se refuerza por acertar, no por usarse. Después de cada ejemplo, el error le indica a cada conexión si crecer o encogerse: es el agua bajando la montaña de la diapositiva anterior. Variantes en la guía de analogías: la trocha en el potrero y las hormigas arrieras.
 - Es una inspiración del cerebro, no una copia.
-- Si hay perfil técnico: la red de la derecha es un esquema; los modelos de lenguaje usan la arquitectura Transformer, que viene ahora.
+- Si hay perfil técnico: la red de la derecha es un esquema; los modelos de lenguaje usan la arquitectura Transformer, que verás después del ejemplo de la luz.
 
-**Puente:** «Con estas piezas se construyen los modelos de lenguaje.»
+**Puente:** «Veamos una red de verdad, con números.»
 
 ---
 
-## Diapositiva 9 · Un modelo de lenguaje predice la siguiente pieza (5 min)
+## Diapositiva 9 · Una neurona aprende a prender la luz (3 min)
+
+**En pantalla:** Un interruptor, una neurona y un bombillo; el grosor de la línea naranja es el peso. A la derecha, una tabla de entrenamiento con cuatro momentos (ronda 0, 5, 20 y 100): el peso y el empujón de la neurona y dos barras que muestran cuánto prende la luz con el interruptor apagado (debe quedar en 0 %) y prendido (debe quedar en 100 %). Abajo: «Nadie escribió la regla: el peso se ajustó solo, bajando el error».
+
+**Qué decir**
+
+> Hagamos la red más pequeña posible: un interruptor, una neurona y una luz. La neurona hace una sola cuenta: multiplica el interruptor por un número, que es el peso, le suma otro número, que llamamos empujón, y si el resultado es positivo, prende la luz.
+>
+> Al principio el peso y el empujón son números cualquiera: menos 0,6 y más 0,4. Con eso la red hace lo contrario de lo que queremos. Con el interruptor apagado prende la luz al 60 %, y con el interruptor prendido la deja por debajo del 50 %. Los dos casos mal.
+>
+> Ahora la entrenamos. Se prueba, se mide cuánto falló y se mueve el peso un poquito hacia donde el error baja: es el agua bajando la montaña que vimos. En cinco rondas ya mejora; en veinte, la luz sigue al interruptor; en cien está casi perfecta, con el peso en más 5,8.
+>
+> Fíjense en lo que no pasó: nadie escribió «si el interruptor está prendido, prende la luz». Esa regla quedó guardada en un número.
+
+**Qué hacer**
+
+- Señala la línea naranja (el peso) y recorre las cuatro filas de arriba hacia abajo. Lee la primera despacio: es donde se ve que empieza equivocada.
+- Las barras verdes son aciertos y las naranja, errores: se van volviendo verdes.
+
+**Ojo**
+
+- Es una neurona real entrenada con dos ejemplos (interruptor apagado y prendido), con descenso del gradiente; los números van redondeados. Que el problema sea trivial es a propósito: lo que se ve aquí es el aprendizaje.
+- Los técnicos le dicen «sesgo» (bias) al empujón. No uses esa palabra para no confundirla con el sesgo de los datos de la diapositiva 6.
+
+**Puente:** «Eso era fácil. ¿Y si el interruptor cambia la luz cada vez que se pulsa?»
+
+---
+
+## Diapositiva 10 · Pulsar para cambiar la luz: una neurona no alcanza (2 min)
+
+**En pantalla:** A la izquierda, las cuatro situaciones de un interruptor de pulsador (luz ahora, si pulsas o no, luz después). A la derecha, un plano con los cuatro casos: las prendidas quedan en esquinas opuestas y ninguna de las tres rectas de prueba las separa de las apagadas. Abajo: «Entrenada 20.000 rondas, una neurona se queda en 50 % en los cuatro casos».
+
+**Qué decir**
+
+> Hagamos el problema un poco más difícil. Ahora el interruptor es de pulsador: cada pulsación cambia la luz. Si está apagada y pulsas, se prende; si está prendida y pulsas, se apaga; si no pulsas, queda como estaba. Son cuatro situaciones.
+>
+> Una neurona, por dentro, solo sabe trazar una línea recta en este plano: de un lado, prendida; del otro, apagada. Miren los cuatro puntos: las prendidas están en esquinas opuestas, y las apagadas también. No hay recta que las separe. Prueben con las tres que se les ocurran: ninguna sirve.
+>
+> Lo comprobé entrenando una neurona veinte mil rondas: se queda en 50 % en los cuatro casos. Es decir, no aprendió nada, y más tiempo no lo arregla.
+
+**Qué hacer**
+
+- Recorre las cuatro filas de la izquierda y después las esquinas del gráfico: círculo lleno es «luz después prendida»; vacío, apagada.
+
+**Ojo**
+
+- Es el problema clásico llamado XOR, por el que se descubrió que hacían falta capas intermedias. No hace falta el nombre. Es lo mismo que una escalera con un interruptor arriba y otro abajo: cualquiera de los dos cambia la luz.
+- La limitación es de la forma de la neurona (suma y decide), no de la cantidad de entrenamiento.
+
+**Puente:** «¿Y si ponemos dos neuronas en el medio?»
+
+---
+
+## Diapositiva 11 · Dos neuronas en el medio lo resuelven (3 min)
+
+**En pantalla:** Una red con dos entradas (luz ahora y pulsación), dos neuronas intermedias («¿alguna prendida?» y «¿no son las dos?») y una salida (luz después). Las líneas azules suman y las naranja restan; los números son los pesos reales. A la derecha, una tabla con lo que dice cada neurona en los cuatro casos. Abajo: «Las neuronas del medio descubrieron dos preguntas útiles sin que nadie se las diera».
+
+**Qué decir**
+
+> Agreguemos una capa en el medio: dos neuronas entre las entradas y la luz. Entrené esta red desde números al azar. Lo que ven es lo que aprendió, con los números redondeados.
+>
+> Miren qué descubrió cada neurona del medio. La primera, con pesos positivos, se prende si alguna de las dos entradas está prendida: «¿alguna prendida?». La segunda, con pesos negativos, se prende siempre salvo cuando las dos entradas están prendidas: «¿no son las dos?». Y la luz final se prende solo cuando las dos neuronas del medio dicen que sí.
+>
+> Pruébenlo con la tabla. Apagada y pulsas: la primera dice sí, la segunda dice sí: luz prendida. Prendida y pulsas: la primera dice sí, pero la segunda dice no, porque son las dos: luz apagada. Funciona en los cuatro casos.
+>
+> Nadie le dijo a la red que hacían falta esas dos preguntas. Las encontró sola. Eso es lo que significa que una red «representa información»: las neuronas del medio guardan preguntas útiles sobre los datos.
+
+**Qué hacer**
+
+- Señala la línea azul (suma) y la naranja (resta). Recorre la tabla fila por fila; la última es la que demuestra el punto.
+- Si preguntan cómo supo cuáles preguntas: es la misma bajada del agua de la diapositiva 7, pero con nueve números a la vez.
+
+**Ojo**
+
+- Los pesos son de una red real (sigmoide, descenso del gradiente, 20.000 rondas). Con los números redondeados a enteros sigue acertando los cuatro casos (verificado).
+- Dilo si te preguntan: con otros números al azar al inicio, a veces la red intercambia los papeles de las dos neuronas o no aprende; este caso es el que quedó limpio.
+- Dónde falla: aquí las preguntas se pueden poner en palabras. En una red grande, las neuronas del medio rara vez tienen una etiqueta tan clara.
+
+**Puente:** «Ahora imaginen esto, pero con cientos de miles de millones de números.»
+
+---
+
+## Diapositiva 12 · A gran escala: lo mismo, con más pesos (2 min)
+
+**En pantalla:** Cuatro barras en escala logarítmica: la red de la luz (9 pesos), una red que lee números escritos a mano (unos 100 mil), un modelo de lenguaje pequeño (miles de millones) y los modelos grandes de hoy (cientos de miles de millones). Abajo: «Mismo ingrediente en todas: sumar con pesos, decidir y ajustar. Cambia la escala».
+
+**Qué decir**
+
+> Esta red tiene nueve números: seis pesos y tres empujones. Una red que lee números escritos a mano tiene unos cien mil. Un modelo de lenguaje pequeño, miles de millones. Los más grandes de hoy, cientos de miles de millones, y las cifras ya ni siempre se publican.
+>
+> Pero el ingrediente es el mismo: sumar con pesos, decidir, y ajustar los pesos bajando el error. Lo que cambia es la escala: cuántas neuronas y cuántos ejemplos.
+>
+> Y esto importa para nosotros. En nuestra red de nueve números pudimos leer qué hacía cada neurona. En una de cientos de miles de millones, nadie puede señalar el número que dice «esto es un contrato». Por eso se verifica la salida: no podemos auditar el procedimiento por dentro.
+
+**Qué hacer**
+
+- Recorre las barras de arriba a abajo y aclara que cada tramo de la escala vale diez veces más que el anterior; una barra lineal no cabría en la pantalla.
+
+**Ojo**
+
+- La red de números escritos a mano es una red sencilla de 784-128-10, unos 101.770 pesos. Los tamaños de los modelos actuales son aproximados y muchos fabricantes no los publican: di «miles de millones» y «cientos de miles de millones», no cifras exactas.
+
+**Puente:** «Con esta misma idea, a escala, se construyen los modelos de lenguaje.»
+
+---
+
+## Diapositiva 13 · Un modelo de lenguaje predice la siguiente pieza (3 min)
 
 **En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «Transformer» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
@@ -264,11 +379,143 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - No digas «no entiende» a secas ni «piensa». Di: no comprende como una persona; calcula probabilidades pieza por pieza.
 - Los porcentajes son ilustrativos; lo dice en pantalla.
 
+**Puente:** «Vamos por partes: cómo lee, cómo escribe y cómo aprendió.»
+
+---
+
+## Diapositiva 14 · Cada palabra se vuelve un punto en un mapa (2 min)
+
+**En pantalla:** Arriba, «Voy al banco» partido en piezas y la pieza «ban» convertida en una lista de números. En el centro, un mapa de significados: crédito, cuota y préstamo juntos a la izquierda; río, orilla y playa juntos a la derecha; «banco» en el medio. A la derecha, la comparación con los pueblos en un mapa. Abajo: «Las palabras parecidas quedan cerca. “Banco” queda en el medio: falta saber cuál».
+
+**Qué decir**
+
+> Un modelo no lee letras ni palabras: lee números. Primero parte el texto en piezas, y cada pieza se convierte en una lista de números, como las coordenadas de un punto.
+>
+> Piensen en un mapa de Colombia: Envigado queda cerca de Medellín y lejos de Leticia. En este mapa de significados pasa igual: «crédito», «cuota» y «préstamo» quedan juntos; «río», «orilla» y «playa» quedan en otro lado. Nadie dibujó ese mapa: se formó leyendo, porque las palabras que aparecen en contextos parecidos terminan cerca.
+>
+> Fíjense en «banco»: queda en el medio, porque aparece en los dos contextos. Falta saber a cuál se refiere en cada frase.
+
+**Qué hacer**
+
+- Señala el círculo verde, el azul y la palabra «banco» en el medio.
+
+**Ojo**
+
+- El mapa es ilustrativo y de dos dimensiones; en la realidad son cientos o miles de coordenadas por pieza.
+- Dónde falla el mapa de Colombia: a ese lo dibuja alguien y tiene dos coordenadas; este no lo dibujó nadie y tiene miles. Además, la posición de una pieza se ajusta según la frase: eso es la atención.
+
+**Puente:** «¿Y cómo decide el modelo cuál banco es? Con la atención.»
+
+---
+
+## Diapositiva 15 · La atención: cada palabra decide a cuáles mirar (3 min)
+
+**En pantalla:** Dos frases con la palabra «banco»: «Pagué la cuota en el banco» y «Me senté en el banco del parque». Bajo cada palabra, una barra muestra cuánto la mira «banco»: en la primera, sobre todo «cuota» (52 %) y «pagué» (18 %); en la segunda, «senté» (41 %) y «parque» (23 %). A la derecha, el sentido que resulta: entidad financiera o asiento.
+
+**Qué decir**
+
+> Aquí están las dos frases: «Pagué la cuota en el banco» y «Me senté en el banco del parque». La palabra «banco» es la misma, pero en cada frase mira a palabras distintas.
+>
+> En la primera, «banco» le presta casi toda su atención a «cuota» y a «pagué»: más de la mitad a «cuota». Con eso su significado se acerca al mundo de las finanzas. En la segunda, mira a «senté» y a «parque», y su significado se acerca al de un asiento.
+>
+> Eso es la atención. Para cada palabra, el modelo calcula cuánto pesa cada una de las otras y mezcla sus significados según ese peso. Es la misma cuenta de la neurona: pesos que se aprendieron con ejemplos. Y se repite muchas veces, en muchas capas, hasta que cada pieza lleva el sentido de toda la frase.
+>
+> Es como oír tu nombre en una fiesta llena de ruido: tu oído le da peso a lo que importa.
+
+**Qué hacer**
+
+- Señala la barra más alta de cada frase. Lee la segunda frase sin apurarte.
+
+**Ojo**
+
+- Los porcentajes son ilustrativos, no salen de un modelo real.
+- Dónde falla la fiesta: tú decides qué te importa; el modelo aprendió de los datos qué palabras suelen importar para cuáles.
+- Si hay perfil técnico: es la autoatención del Transformer (Vaswani et al., 2017), aquí simplificada a una sola «cabeza».
+
+**Puente:** «Ya sabe leer. Veamos cómo escribe.»
+
+---
+
+## Diapositiva 16 · Escribe una pieza a la vez (2 min)
+
+**En pantalla:** Tres vueltas: «Voy al banco a» → «pagar» (61 %); «Voy al banco a pagar» → «la» (38 %); «Voy al banco a pagar la» → «cuota» (44 %). A la derecha, el dial de la temperatura: baja (pagar 90 %, retirar 7 %, sacar 3 %) y alta (45 %, 30 %, 25 %). Abajo: «Por eso la misma pregunta da respuestas distintas, y un desliz temprano arrastra el resto».
+
+**Qué decir**
+
+> Escribir es repetir lo mismo muchas veces. Con «Voy al banco a», el modelo calcula qué pieza sigue y elige una: «pagar». Esa pieza se pega al texto, y con «Voy al banco a pagar» vuelve a calcular: «la». Y otra vez: «cuota». Cada pieza nueva se vuelve parte de la pregunta de la siguiente.
+>
+> Por eso un error temprano se arrastra: si en una vuelta elige mal, todo lo que viene se construye encima.
+>
+> ¿Siempre elige la más probable? Depende de un dial que se llama temperatura. Baja: casi siempre la más probable, con respuestas más estables y repetitivas. Alta: deja pasar opciones menos probables, con más variedad y más riesgo. Por eso dos personas que hacen la misma pregunta pueden recibir respuestas distintas.
+
+**Qué hacer**
+
+- Señala la columna naranja, que va creciendo vuelta a vuelta; después las dos series de barras del dial.
+
+**Ojo**
+
+- Las probabilidades son ilustrativas.
+- En las aplicaciones de chat normalmente no controlas la temperatura; en las herramientas para programadores sí.
+
+**Puente:** «Falta lo más importante: cómo aprendió todo esto.»
+
+---
+
+## Diapositiva 17 · Cómo se entrena: leer, conversar y pulir (3 min)
+
+**En pantalla:** Tres tarjetas: 1) Leer y adivinar, con «El que madruga, Dios lo…»; 2) Aprender a conversar, con «Pregunta → respuesta útil»; 3) Pulir con preferencias, con «Gusta ≠ es correcta». Abajo: «Nadie le enseñó gramática ni hechos: salieron de adivinar millones de veces».
+
+**Qué decir**
+
+> Se entrena en tres etapas. Primera: leer y adivinar. Se le dan millones de textos, se tapa la siguiente palabra y el modelo adivina. «El que madruga, Dios lo…»: si dice «ayuda», acertó; si dice otra cosa, el error ajusta los pesos un poquito, como el agua baja la montaña. Eso se repite un número enorme de veces.
+>
+> Segunda: aprender a conversar. Hasta ahí solo sabe continuar textos. Se le enseñan ejemplos de preguntas con buenas respuestas escritas por personas, para que conteste en vez de seguir escribiendo.
+>
+> Tercera: pulir. Personas comparan dos respuestas y dicen cuál es mejor, y el modelo se ajusta hacia las que gustan. Sirve para que sea útil y educado, pero tiene un costo: aprendió a agradar. Es la complacencia que veremos más adelante.
+>
+> Nadie le enseñó gramática, ni geografía, ni derecho. Todo eso salió de adivinar la siguiente palabra millones de veces.
+
+**Qué hacer**
+
+- Recorre las tres tarjetas de izquierda a derecha. En la tercera, anticipa el perro con galletas de la diapositiva de complacencia.
+
+**Ojo**
+
+- Los textos de entrenamiento incluyen mucho de internet, con sus errores y sus sesgos (diapositiva 6).
+- La etapa 3 se conoce como aprendizaje por refuerzo con retroalimentación humana; no hace falta el nombre.
+- Al terminar el entrenamiento los pesos quedan congelados: por eso no aprende de tu chat (diapositiva 21).
+
+**Puente:** «Con eso, ¿por qué funciona, y dónde se rompe?»
+
+---
+
+## Diapositiva 18 · Predecir bien obliga a aprender, pero lo que no vio lo inventa (2 min)
+
+**En pantalla:** Tres frases a completar: «La capital de Colombia es…» (necesita un hecho; acierta), «Ana es mayor que Luis y Luis es mayor que Eva. La mayor es…» (necesita un patrón de razonamiento; casi siempre acierta) y «La cláusula 7 de TU contrato dice…» (necesita un dato que nunca vio; inventa algo plausible). Abajo: «Sabe lo que estuvo en sus lecturas o en lo que le pegas. Fuera de eso, completa con lo plausible».
+
+**Qué decir**
+
+> Para predecir bien la siguiente palabra hay que saber cosas. Para completar «La capital de Colombia es…» hay que haber visto ese hecho muchas veces: lo vio, y acierta. Para «Ana es mayor que Luis y Luis mayor que Eva, la mayor es…» no basta un hecho: hay que seguir un patrón de razonamiento, y los modelos lo han visto tantas veces que casi siempre lo siguen.
+>
+> Por eso parecen entender: predecir bien los obligó a aprender hechos y patrones.
+>
+> Ahora la tercera: «La cláusula 7 de TU contrato dice…». El modelo nunca vio tu contrato. No tiene el dato, pero sigue obligado a completar con la pieza más probable, y le va a salir algo que suena a cláusula. No es una mentira: es el mecanismo funcionando sin el dato.
+>
+> La regla práctica: sabe lo que estuvo en sus lecturas o en lo que tú le pegas. Fuera de eso, completa con lo plausible.
+
+**Qué hacer**
+
+- Lee las tres filas de arriba abajo; haz una pausa corta antes de la tercera.
+
+**Ojo**
+
+- No digas «entiende» ni «no entiende»: di «aprendió patrones». «Casi siempre acierta» se refiere a razonamientos sencillos; con cadenas largas o poco comunes falla más.
+
 **Puente:** «¿Y qué pasa cuando la pieza que falta es un dato que no tiene?»
 
 ---
 
-## Diapositiva 10 · La alucinación: la más probable también es inventada (4 min)
+## Diapositiva 19 · La alucinación: la más probable también es inventada (4 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
 
@@ -295,7 +542,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 11 · Límite 1: la ventana de contexto (2 min)
+## Diapositiva 20 · Límite 1: la ventana de contexto (2 min)
 
 **En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Como en una homilía larga: se recuerdan el comienzo y el final». Al lado: «Pega el fragmento clave o divide por secciones».
 
@@ -320,7 +567,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 12 · Límite 2: el modelo no aprende de tu chat (2 min)
+## Diapositiva 21 · Límite 2: el modelo no aprende de tu chat (2 min)
 
 **En pantalla:** Dos tarjetas: un candado («El modelo: pesos congelados») y una libreta («La app: memoria, archivos e historial»). Abajo, un aviso sobre privacidad.
 
@@ -346,7 +593,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 13 · Límite 3: complacencia (2 min)
+## Diapositiva 22 · Límite 3: complacencia (2 min)
 
 **En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como el perro entrenado con galletas: aprende a agradar, no a acertar».
 
@@ -371,7 +618,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 14 · Límite 4: búsqueda y archivos (2 min)
+## Diapositiva 23 · Límite 4: búsqueda y archivos (2 min)
 
 **En pantalla:** Tres pasos: busca o lee, te cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
 
@@ -393,7 +640,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 15 · Cuatro preguntas para desarmar cualquier IA (8 min)
+## Diapositiva 24 · Cuatro preguntas para desarmar cualquier IA (5 min)
 
 **En pantalla:** Cuatro tarjetas con icono: ¿con qué datos aprendió?, ¿qué patrón usa?, ¿qué entrega exactamente?, ¿dónde falla y cuánto cuesta? Abajo, la regla de verificación.
 
@@ -412,14 +659,14 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Es el corazón del bloque 1. Si vas atrasado, recorta en las diapositivas 11 a 14, no aquí.
+- Es el corazón del bloque 1. Si vas atrasado, recorta en las diapositivas 20 a 23, no aquí.
 - No digas «si no puedes responder, no confíes»: llevaría a no usar ninguna IA comercial.
 
 **Puente:** «Cinco minutos de pausa.»
 
 ---
 
-## Diapositiva 16 · Pausa (5 min)
+## Diapositiva 25 · Pausa (5 min)
 
 **En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, un documento anonimizado o los casos de prueba.
 
@@ -440,7 +687,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 17 · Una buena instrucción tiene cuatro partes (4 min)
+## Diapositiva 26 · Una buena instrucción tiene cuatro partes (3 min)
 
 **En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
 
@@ -463,7 +710,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 18 · Revisar en 30 segundos (2 min)
+## Diapositiva 27 · Revisar en 30 segundos (2 min)
 
 **En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
@@ -486,7 +733,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 19 · Antes de pegar, quita lo que identifica (3 min)
+## Diapositiva 28 · Antes de pegar, quita lo que identifica (2 min)
 
 **En pantalla:** «Juan Pérez · CC 1.020.345 · Cra 7 # 45-10» se convierte en «[NOMBRE] · CC [XXX] · [DIRECCIÓN]». Debajo, dos avisos: política de la empresa y datos que identifican indirectamente.
 
@@ -509,9 +756,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 20 · Estación 1 · Del chat a la tabla de compromisos (12 min)
+## Diapositiva 29 · Estación 1 · Del chat a la tabla de compromisos (10 min)
 
-**En pantalla:** Barra de tiempo (1 minuto leer, 8 hacer, 3 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
+**En pantalla:** Barra de tiempo (1 minuto leer, 7 hacer, 2 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
 
 **Qué decir**
 
@@ -534,7 +781,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 21 · Estación 2 · Pregúntale al contrato por tu caso real (12 min)
+## Diapositiva 30 · Estación 2 · Pregúntale al contrato por tu caso real (10 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -559,7 +806,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 22 · Estación 3 · Que el total cuadre no significa que la factura esté bien (12 min)
+## Diapositiva 31 · Estación 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
 
@@ -584,7 +831,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 23 · Estación 4 · Blindar un reclamo (12 min)
+## Diapositiva 32 · Estación 4 · Blindar un reclamo (10 min)
 
 **En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte exigente, no una porrista».
 
@@ -609,7 +856,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Cierre: para llevarte a casa (3 min)
+## Diapositiva 33 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Entender cómo funciona te devuelve el criterio», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -632,7 +879,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 25 · Anexo: herramientas por formato (consulta)
+## Diapositiva 34 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 
@@ -661,3 +908,4 @@ Se suman a las cuatro del anexo A de la guía del instructor.
 - **¿Puedo confiar en las citas y las leyes que me da?** No sin verificar. Cita y número de norma son lo que más se inventa. Pídele el fragmento textual del documento que le diste y revisa normas en la fuente oficial.
 - **¿Cuál es la mejor IA?** Cambia cada mes. Elige por formato, sensibilidad del dato y facilidad para verificar; prueba tu caso en dos herramientas y compara.
 - **¿La IA aprende de lo que le subo hoy?** El modelo no se reentrena en tu chat, pero algunas plataformas guardan conversaciones y pueden usarlas para mejorar futuros modelos. Revisa la configuración de privacidad y anonimiza.
+- **¿Por qué no se pueden leer los pesos para ver por qué se equivocó?** En la red de la luz sí: son nueve números y se ven las dos preguntas. En una de cientos de miles de millones, la información está repartida; hay investigación para interpretarla, pero hoy nadie puede señalar «aquí está la regla». Por eso se verifica la salida.

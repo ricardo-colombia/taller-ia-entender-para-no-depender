@@ -32,7 +32,7 @@ Ejercicio de revisión crítica: se asume un asistente escéptico que busca dón
 | D5 | La nota del caso 3 en el Kit revelaba el error. | Se arruina el ejercicio. | ✅ Corregido en el commit anterior. |
 | D6 | Sin conexión, sin cuenta o con datos corporativos bloqueados. | El taller se detiene. | 🟡 Plan B en la guía (duck.ai, parejas, demo). Verifica duck.ai antes. |
 | D7 | Ejercicios con documentos propios: alguien sube información sensible. | Incidente de datos. | 🟡 Regla de oro en diapositivas 2 y 11 y en el guion. |
-| D8 | El tiempo de las estaciones (12 min) es ajustado; la primera suele pasarse. | Se pierde el cierre. | 🟡 El guion permite que la estación 4 sea una demo en pantalla. |
+| D8 | El tiempo de las estaciones (10 min) es ajustado; la primera suele pasarse. | Se pierde el cierre. | 🟡 El guion permite que la estación 4 sea una demo en pantalla. |
 
 ## 3. Gaps (lo que falta)
 
@@ -251,3 +251,24 @@ Criterios: objetivo de aprendizaje concreto, realismo para el público, que no s
 Cada hoja de trabajo dice ahora qué se aprende («Aprendes a…»). Pendiente: probar la lectura de la foto de la factura con las herramientas de la sala; la herramienta de prueba no podía subir imágenes.
 
 **Actualización:** la apertura con la UVT y el reto de votación se retiraron por pedido del autor (resultaban raros y con tono de show). La diapositiva 2 muestra ahora, sin dinámica, las respuestas reales de dos modelos a la misma factura: uno encuentra el error y el otro no.
+
+## 17. Ampliación: una red real y cómo funcionan los modelos de lenguaje (25 nov 2026)
+
+La presentación pasa de 25 a **34 diapositivas** (9 nuevas) para explicar *cómo aprende y representa información* una red y *por qué y cómo funcionan* los modelos de lenguaje.
+
+| Tema | Diapositivas | Verificación |
+| :-- | :-: | :-- |
+| Una neurona aprende «interruptor → luz» | 9 | Números reales de un entrenamiento en Python puro (`ejemplos/red_neuronal_luz.py`). |
+| El pulsador (XOR) no cabe en una neurona | 10 | Entrenada 20.000 rondas queda en 50 % en los cuatro casos. |
+| Dos neuronas en el medio lo resuelven | 11 | Pesos reales; redondeados a enteros siguen acertando los cuatro casos. |
+| Escala (de 9 números a miles de millones) | 12 | Cifras con rangos («miles de millones», «cientos de miles de millones»). |
+| Mapa de significados, atención, una pieza a la vez, entrenamiento, por qué predecir basta | 14–18 | Explicativas: las probabilidades y posiciones del mapa son **ilustrativas**, y la diapositiva lo dice. |
+
+**Riesgos y compensaciones**
+| # | Riesgo | Mitigación |
+| :-- | :-- | :-- |
+| N1 | Más teoría en un público no técnico; la parte 1 pasa a 66 min. | Cada diapositiva afirma una sola idea con un dibujo; las 12 (escala) y 16 (temperatura) se pueden saltar sin romper el hilo (4 min). |
+| N2 | Las estaciones bajan de 12 a 10 min (1 leer, 7 hacer, 2 compartir). | Es el costo de mantener las 2 horas; la estación 4 puede ser demo. |
+| N3 | Con otras semillas la red del pulsador intercambia los papeles de las neuronas o no converge. | El ejemplo usa la semilla 6, reproducible; la guía lo avisa por si alguien lo corre y ve otros números. |
+| N4 | «Aprende patrones» puede sonar a que «entiende». | Cada analogía nueva dice dónde falla; la diapositiva 18 separa lo que leyó de lo que inventa. |
+| N5 | El deck no se ha abierto en PowerPoint ni en Google Slides (solo LibreOffice). | Revisarlo una vez antes del taller. La copia de Drive está desactualizada: se usa solo el archivo del repositorio. |

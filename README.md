@@ -3,7 +3,7 @@
 Materiales completos para un taller práctico de 2 horas sobre fundamentos de Inteligencia Artificial, pensamiento crítico y aplicaciones reales.
 
 ## Contenido del repositorio
-- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 25 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
+- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 34 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
 - **`analogias_para_explicar_ia.md`**: Analogías de la naturaleza y la vida diaria para explicar cada concepto sin matemáticas (río, agua en la montaña, refranes, espejismo…), con qué se corresponde con qué y dónde falla cada una.
@@ -11,7 +11,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación y el contenido: errores, riesgos en sala, gaps y su estado.
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
 - **`conversiones_ia_modalidades.md`**: Mapa de herramientas según formato de entrada y salida (Audio, Imagen, 3D y Texto).
-- **`ejemplos/`**: Material de los casos, como la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat.
+- **`ejemplos/`**: Material de los casos (la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat) y `red_neuronal_luz.py`, que reproduce los números reales de las diapositivas 9 a 11.
 - **`archivo/`**: Versiones anteriores, que no deben proyectarse (la presentación web de 16 diapositivas).
 
 ## Cómo usar la presentación en Google Slides
@@ -20,7 +20,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Bloque 1 (55 min, diapositivas 1–15):** gancho en vivo, objetivos, qué tareas ya resuelve la IA, cómo aprende (datos, sesgo, ajuste, neuronas), cómo predice un modelo de lenguaje y por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
-- **Pausa (5 min, diapositiva 16).**
-- **Bloque 2 (60 min, diapositivas 17–24):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 12 minutos con hojas de trabajo (actas, contratos, facturas y reclamos).
-- **Anexo (diapositiva 25):** herramientas por formato, para consulta.
+- **Parte 1 (66 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo aprende (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo lee, escribe y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Pausa (5 min, diapositiva 25).**
+- **Parte 2 (49 min, diapositivas 26–33):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo (actas, contratos, facturas y reclamos).
+- **Anexo (diapositiva 34):** herramientas por formato, para consulta.

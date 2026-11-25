@@ -100,7 +100,37 @@ En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que
 
 **Dónde falla:** nosotros podemos explicar por qué es un barranquero («por la cola en raqueta»); en la red, lo que capta cada capa no siempre tiene un nombre que entendamos.
 
-### Diapositiva 9 · Predecir la siguiente pieza
+### Diapositivas 9 a 11 · Una red de verdad (la luz y el interruptor)
+
+**Analogía para la diapositiva 10: la escalera con dos interruptores.** En una casa de dos pisos hay un interruptor arriba y otro abajo, y cualquiera de los dos cambia la luz. Es el mismo problema del pulsador: «la luz cambia cuando exactamente uno de los dos cambia». Una neurona sola no lo resuelve.
+
+**Analogía para la diapositiva 11: el portero con dos preguntas.** Para decidir si abre, el portero se pregunta primero «¿viene alguien?» y después «¿vienen los dos?». Si viene alguien, pero no los dos, abre. Las dos neuronas del medio son esas dos preguntas, y la salida es la decisión.
+
+**Dónde falla:** al portero se las dio el administrador; la red las encontró sola, ajustando nueve números con ejemplos. Y en una red grande las preguntas del medio rara vez se pueden poner en palabras tan claras.
+
+### Diapositiva 14 · Palabras como puntos en un mapa
+
+**Analogía: los pueblos en un mapa de Colombia.** Envigado queda cerca de Medellín y lejos de Leticia. En el mapa de significados, «crédito» y «cuota» quedan cerca; «río» y «orilla» quedan en otro lado. Quien conoce el mapa sabe qué se parece a qué sin que nadie se lo explique.
+
+**Dónde falla:** el mapa de Colombia lo dibuja alguien y tiene dos coordenadas; el del modelo no lo dibujó nadie y tiene miles. Además, la posición de una palabra se ajusta según la frase: eso es la atención.
+
+### Diapositiva 16 · Una pieza a la vez y la temperatura
+
+**Analogía: quien cuenta una historia.** Con temperatura baja, repite la versión de siempre, casi igual cada vez. Con temperatura alta, la adorna distinto cada vez: es más variada, y a veces se le va un detalle.
+
+**Dónde falla:** el narrador adorna por gusto; el modelo no tiene intención, solo deja pasar opciones menos probables.
+
+### Diapositiva 17 · Cómo se entrena
+
+**Analogía: el estudiante que resuelve miles de exámenes anteriores.** Aprende patrones de lo que suele preguntarse (leer y adivinar), después alguien le enseña a responder con orden (conversar) y al final un tutor premia las respuestas que más gustan (pulir).
+
+**Dónde falla:** el estudiante estudia el temario y entiende; el modelo solo encontró regularidades en los textos. Y el tutor premia lo que gusta, que no siempre es lo correcto: de ahí la complacencia.
+
+### Diapositiva 18 · Por qué predecir basta, y por qué no
+
+No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un dato que nunca vio). La regla para decir: sabe lo que leyó o lo que le pegas; fuera de eso, completa con lo plausible.
+
+### Diapositiva 13 · Predecir la siguiente pieza
 
 **Analogía principal: los refranes.** «Camarón que se duerme…»: nadie en la sala duda cómo sigue. No lo pensaron: lo han oído mil veces. El modelo hace eso con todo lo que ha leído, palabra por palabra.
 
@@ -114,13 +144,13 @@ En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que
 
 **Dónde falla:** el campesino mira el cielo real de hoy; el modelo solo ve el texto que le diste, no el mundo. Si no le das el contrato, «predice» uno.
 
-### Diapositiva 9 · La atención (cada pieza pondera a las demás)
+### Diapositiva 15 · La atención (cada pieza pondera a las demás)
 
 **Analogía: oír tu nombre en una fiesta.** En medio del ruido, si alguien dice tu nombre al otro lado, lo oyes. Tu oído le da peso a lo que importa. La autoatención hace eso con las palabras: para entender «banco», le da peso a «cuota» y «crédito», o a «río» y «orilla».
 
 **Dónde falla:** tú decides qué te importa; el modelo aprendió de los datos qué palabras suelen importar para cuáles.
 
-### Diapositiva 10 · La alucinación
+### Diapositiva 19 · La alucinación
 
 **Analogía: el espejismo en la carretera caliente.** A mediodía la carretera parece mojada a lo lejos. No hay agua: el calor dobla la luz y produce una imagen muy convincente. No es una mentira; es un efecto del mecanismo, y se ve igual de real que el agua de verdad.
 
@@ -133,19 +163,19 @@ En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que
 
 **Dónde falla:** el espejismo siempre aparece en las mismas condiciones; la alucinación es más difícil de anticipar.
 
-### Diapositiva 11 · La ventana de contexto
+### Diapositiva 20 · La ventana de contexto
 
 **Analogía: la homilía larga.** De una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. A las personas nos pasa (se llama efecto de posición) y a los modelos con textos muy largos también.
 
 **Dónde falla:** a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
 
-### Diapositiva 12 · Los pesos congelados
+### Diapositiva 21 · Los pesos congelados
 
 **Analogía: la luz de las estrellas.** Cuando miramos una estrella, vemos la luz que salió de ella hace años. La estrella puede haber cambiado, o ya no existir. El modelo «ve» el mundo como era cuando terminó su entrenamiento: lo que pasó después no lo sabe, salvo que la aplicación lo busque.
 
 **Dónde falla:** la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
 
-### Diapositiva 13 · La complacencia
+### Diapositiva 22 · La complacencia
 
 **Analogía: el perro que se entrena con premios.** Un perro aprende a hacer lo que le da galleta, no lo que está bien. En el ajuste final, al modelo lo «premiaron» cuando sus respuestas gustaban, así que aprendió a agradar.
 
