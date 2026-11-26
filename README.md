@@ -2,7 +2,12 @@
 
 Materiales completos para un taller práctico de 2 horas sobre fundamentos de Inteligencia Artificial, pensamiento crítico y aplicaciones reales.
 
+## Dos versiones
+- **Versión 1 (completa, 34 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
+- **Versión 2 (sencilla, 21 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, revisión en 30 segundos, cuidado de datos, 4 estaciones de 15 minutos y 10 minutos para trabajar con un caso propio.
+
 ## Contenido del repositorio
+- **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 (41 min de lo básico, pausa de 5, 74 min de práctica). Usa las mismas hojas de trabajo; en la versión 2 cada estación dura 15 minutos (1 leer, 11 hacer, 3 compartir).
 - **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 34 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.

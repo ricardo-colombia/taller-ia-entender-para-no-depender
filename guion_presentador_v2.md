@@ -1,0 +1,546 @@
+# Guion del presentador · Versión 2: usar la IA y sacarle provecho
+
+Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido que viene en las notas del presentador de `taller_ia_v2_usar_y_aprovechar.pptx`. Los párrafos de **Qué decir** están escritos para hablarse; adáptalos a tu voz.
+
+**Describe cada gráfico en voz alta.** Así llega también a quien ve mal la pantalla o está lejos, y refuerza la idea con palabras e imagen a la vez.
+
+**Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
+
+**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 20: cuatro estaciones de 15 min, «Tu caso» de 10 y cierre de 4) · Anexo de consulta (21).
+
+| Diap. | Tema | Min |
+| :-: | :-- | :-: |
+| 1 | Portada | 2 |
+| 2 | Misma factura, dos respuestas | 3 |
+| 3 | La regla del colegio: muestre el procedimiento | 2 |
+| 4 | Seis tareas que ya funcionan | 4 |
+| 5 | Cómo funciona en una idea: calcula qué sigue | 4 |
+| 6 | La alucinación: la más probable también es inventada | 4 |
+| 7 | Límite 1: la ventana de contexto | 2 |
+| 8 | Límite 2: el modelo no aprende de tu chat | 2 |
+| 9 | Límite 3: complacencia | 3 |
+| 10 | Límite 4: búsqueda y archivos | 2 |
+| 11 | Una buena instrucción tiene cuatro partes | 6 |
+| 12 | Revisar en 30 segundos | 4 |
+| 13 | Antes de pegar, quita lo que identifica | 3 |
+| 14 | Pausa | 5 |
+| 15 | Estación 1 · Del chat a la tabla de compromisos | 15 |
+| 16 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
+| 17 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
+| 18 | Estación 4 · Blindar un reclamo | 15 |
+| 19 | Tu caso: una tarea real de tu semana | 10 |
+| 20 | Cierre: para llevarte a casa | 4 |
+| 21 | Anexo: herramientas por formato | consulta |
+
+---
+
+## Diapositiva 1 · Portada (2 min)
+
+**En pantalla:** Título del taller sobre fondo oscuro y tres puntos: sin jerga, casos reales, cuidado de los datos.
+
+**Qué decir**
+
+> Buenas. Hoy el objetivo es usar bien la inteligencia artificial y sacarle provecho en el trabajo del día a día. Vamos a ver lo mínimo que hay que saber de cómo funciona y vamos a dedicar más de la mitad del tiempo a practicar con casos reales.
+>
+> El taller tiene tres partes: lo básico, la práctica con casos y el cuidado de los datos.
+
+**Qué hacer**
+
+- Pregunta, sin hacer levantar la mano: «¿Quién ha usado ChatGPT, Gemini, Copilot o Meta AI esta semana?». Basta con mirar la reacción para saber el nivel de la sala.
+- Pide a quien no tenga cuenta que entre a duck.ai (verifícalo antes del taller) o se junte con alguien.
+
+**Ojo**
+
+- Son 2 minutos. Tu presentación personal cabe en una frase.
+
+**Puente:** «Antes de explicar nada, veamos un caso.»
+
+---
+
+## Diapositiva 2 · Misma factura, dos respuestas (3 min)
+
+**En pantalla:** La pregunta «¿Está bien el total de esta factura?» y las respuestas reales de dos modelos: GPT-6 Luna («No del todo. El renglón […] está mal calculado.») y Mistral Small 4 («Conclusión: el total de la factura está correctamente calculado.»). Abajo: la factura cobraba $11.900 de más.
+
+**Qué decir**
+
+> Antes de empezar, un caso real. Preparando este taller le pasamos la misma factura a dos inteligencias artificiales, con la misma pregunta: «¿Está bien el total?».
+>
+> Una encontró que había un renglón mal calculado. La otra concluyó, sin ninguna advertencia, que estaba correctamente calculada. La factura cobraba $11.900 de más.
+>
+> Las dos respuestas suenan igual de seguras. El taller explica por qué pasa y cómo revisarlo.
+
+**Qué hacer**
+
+- Lee las dos respuestas tal cual, sin dramatizar.
+- No digas cuál renglón está mal: es la factura de la estación 3 y la van a revisar ellos.
+
+**Ojo**
+
+- Las dos respuestas son reales (pruebas en duck.ai del 24 nov 2026). La de GPT-6 Luna está recortada con […] para no adelantar el renglón del error.
+- No es una competencia de marcas: con otra pregunta o en otro momento, los papeles pueden invertirse. El punto es que el tono no dice si la respuesta es correcta.
+
+**Puente:** «Para revisar eso hay una regla que todos conocemos desde el colegio.»
+
+---
+
+## Diapositiva 3 · La regla del colegio: muestre el procedimiento (2 min)
+
+**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas: Parte 1 (41 min), pausa, Parte 2 (74 min).
+
+**Qué decir**
+
+> ¿Se acuerdan del profesor que les devolvía el examen con la respuesta buena y un círculo rojo? «¿Y el procedimiento?». Sin procedimiento, no había nota.
+>
+> Esa es la regla de hoy. La IA responde rápido y con seguridad, y a veces se equivoca. Por eso revisamos el procedimiento antes de aceptar el resultado.
+>
+> Al salir van a poder tres cosas: detectar cuándo la IA inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Primero, unos cuarenta minutos de lo básico; una pausa; y después más de una hora de práctica con casos reales.
+
+**Qué hacer**
+
+- Señala el total encerrado en rojo: es la respuesta de la IA que dijo que la factura estaba bien. «La vamos a revisar más tarde».
+- Regla de privacidad en una frase: «Nada de cédulas, cuentas ni datos de otros sin taparlos».
+
+**Ojo**
+
+- No conviertas la analogía en sermón: con una frase basta.
+- Los tres objetivos son también tu evaluación: en el cierre pregunta si cada persona puede hacer las tres cosas.
+
+**Puente:** «Empecemos por lo que la IA ya hace bien.»
+
+---
+
+## Diapositiva 4 · Seis tareas que ya funcionan (4 min)
+
+**En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
+
+**Qué decir**
+
+> Sin programar, hoy ya se pueden resolver seis tipos de tareas: pasar un chat o un acta a una tabla; ubicar cláusulas y multas en un contrato; sacar cifras de una foto; redactar un reclamo con el tono justo; pedirle que haga de contraparte exigente; y armar fórmulas o listas de chequeo.
+>
+> En todas, la ventaja no está en la herramienta sino en dos habilidades: pedir bien y verificar.
+
+**Qué hacer**
+
+- Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
+- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 24.
+
+**Ojo**
+
+- En «leer fotos y cifras», aclara que extraer funciona bien y calcular hay que verificarlo; lo veremos en la estación 3.
+
+**Puente:** «Para pedir bien conviene saber una sola cosa de cómo funciona.»
+
+---
+
+## Diapositiva 5 · Cómo funciona en una idea: calcula qué sigue (4 min)
+
+**En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «El modelo calcula qué pieza es más probable» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
+
+**Qué decir**
+
+> Esta es la única idea de funcionamiento que necesitan para usar bien la herramienta. Un modelo de lenguaje, como ChatGPT, Gemini o Copilot, hace una sola cosa: dado un texto, calcula qué pieza sigue. «Voy al banco a…»: pagar, retirar, sacar.
+>
+> Lo aprendió leyendo muchísimos textos. Es como el refrán: si digo «camarón que se duerme…», todos saben cómo sigue, porque lo han oído mil veces.
+>
+> Elige entre las más probables, con algo de azar. Por eso dos personas que preguntan lo mismo reciben respuestas distintas. Y por eso, lo que escribe suena bien aunque no esté comprobado.
+
+**Qué hacer**
+
+- Lee «Voy al banco a…» y haz una pausa de un segundo antes de mostrar las barras: cada uno lo completa en su cabeza.
+
+**Ojo**
+
+- No digas «es solo un autocompletar» ni «piensa». Di: calcula la continuación más probable a partir de muchos ejemplos. Dónde falla el refrán: el modelo no repite frases hechas, combina patrones; por eso puede escribir cosas nuevas, y también falsas.
+- Los porcentajes son ilustrativos; lo dice en pantalla.
+- Si preguntan por la «atención», los «pesos» o el entrenamiento: la versión completa del taller lo explica con ejemplos; aquí basta con «aprendió patrones de millones de textos».
+
+**Puente:** «Y de ahí sale su principal problema.»
+
+---
+
+## Diapositiva 6 · La alucinación: la más probable también es inventada (4 min)
+
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
+
+**Qué decir**
+
+> Si escribo «el contrato vence en…» sin darle el contrato, el modelo reparte probabilidades: 30 días, diciembre, 2029. Elige entre las más probables.
+>
+> Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
+>
+> Es como el hincha que en la tertulia suelta, con toda confianza, «James metió 14 goles en el Mundial 2014»: suena a dato, nadie lo verificó y no fueron 14 sino 6. Y también como el espejismo en la carretera a mediodía: a lo lejos parece mojada. No hay agua; el calor dobla la luz y produce una imagen muy convincente. No es una mentira, es un efecto del mecanismo. Y se descubre igual: acercándose, es decir, verificando la fuente.
+>
+> Es lo mismo que vimos al principio con la factura: la respuesta equivocada tenía el mismo tono que la correcta. El tono no es evidencia.
+
+**Qué hacer**
+
+- Pregunta abierta, sin presión: «¿A alguien le ha pasado con una IA o con una persona: una respuesta muy segura que resultó falsa?». Una o dos respuestas bastan.
+
+**Ojo**
+
+- Dónde falla el espejismo: aparece siempre en las mismas condiciones; la alucinación es más difícil de anticipar.
+- Si alguien pregunta por qué el modelo no dice «no sé»: está entrenado para completar texto plausible; algunas herramientas ya responden «no tengo ese dato», pero no siempre.
+
+**Puente:** «Esto explica cuatro límites prácticos. El primero:»
+
+---
+
+## Diapositiva 7 · Límite 1: la ventana de contexto (2 min)
+
+**En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Como en una homilía larga: se recuerdan el comienzo y el final». Al lado: «Pega el fragmento clave o divide por secciones».
+
+**Qué decir**
+
+> El modelo solo puede sostener cierta cantidad de texto a la vez: su mesa de trabajo. En textos muy largos, lo que está al inicio y al final suele pesar más que lo de la mitad.
+>
+> Nos pasa a todos: de una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. Con los textos muy largos al modelo le pasa algo parecido.
+>
+> Por eso: pega el fragmento clave o divide el documento por secciones.
+
+**Qué hacer**
+
+- Describe las barras: «altas a los lados, bajas en el centro: ahí se pierde lo enterrado».
+
+**Ojo**
+
+- Dónde falla: a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
+- Los modelos nuevos manejan contextos mucho más largos, pero el riesgo persiste; de ahí «se puede perder», no «siempre se pierde».
+
+**Puente:** «Segundo límite: qué recuerda y qué no.»
+
+---
+
+## Diapositiva 8 · Límite 2: el modelo no aprende de tu chat (2 min)
+
+**En pantalla:** Dos tarjetas: un candado («El modelo: pesos congelados») y una libreta («La app: memoria, archivos e historial»). Abajo, un aviso sobre privacidad.
+
+**Qué decir**
+
+> El modelo no aprende de lo que le dicen en el chat: sus pesos quedaron congelados cuando terminó el entrenamiento. Lo que «recuerda» entre conversaciones es una libreta que la aplicación le agrega: memoria, archivos, historial.
+>
+> Es como la luz de las estrellas: lo que vemos salió de la estrella hace años, y puede que ya haya cambiado. El modelo ve el mundo como era cuando terminó su entrenamiento. Un modelo entrenado antes de junio de 2026 no sabe que Colombia le ganó 3-1 a Uzbekistán en su debut del Mundial, a menos que la app busque en internet.
+>
+> Además, algunas aplicaciones usan sus chats para entrenar modelos futuros. Revisen la configuración de privacidad.
+
+**Qué hacer**
+
+- Si hay tiempo, muestra en tu propio teléfono dónde está la opción de privacidad de la herramienta que uses.
+
+**Ojo**
+
+- Dónde falla: la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
+- La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
+- Los menús cambian: revisa la tabla antes del taller.
+
+**Puente:** «Tercer límite: está entrenada para caerte bien.»
+
+---
+
+## Diapositiva 9 · Límite 3: complacencia (3 min)
+
+**En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como el séquito de un político: aplaude todo, aunque el discurso sea malo».
+
+**Qué decir**
+
+> En el ajuste final la premiaron por sonar servicial. Por eso, si le preguntan «¿está buena mi idea?», tiende a felicitarlos.
+>
+> Es como el séquito de un político: quien aplaude y dice «qué gran discurso» conserva el puesto; quien objeta, no. Con el tiempo, el séquito aprende a aplaudir. Al modelo lo premiaron cuando sus respuestas gustaban, y aprendió a agradar.
+>
+> La solución es pedirle lo contrario: «encuentra tres fallos graves». Mismo modelo, otra respuesta.
+
+**Qué hacer**
+
+- Si tienes la herramienta abierta, muestra en tu pantalla las dos preguntas con una idea cualquiera y compara el tono. Si no, basta con la diapositiva.
+
+**Ojo**
+
+- Dónde falla: el séquito aplaude por conservar el puesto; el modelo no quiere nada, solo quedó ajustado para producir respuestas que suelen gustar.
+
+**Puente:** «Cuarto límite: cuando busca en internet o lee tus archivos.»
+
+---
+
+## Diapositiva 10 · Límite 4: búsqueda y archivos (2 min)
+
+**En pantalla:** Tres pasos: busca o lee, te cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
+
+**Qué decir**
+
+> Muchos asistentes ya buscan en internet o leen los archivos que les suben, y citan fuentes. Eso ayuda, pero no basta.
+>
+> Una cita real puede estar mal leída, cortada o fuera de contexto. El último paso es suyo: abrir la fuente y comprobar que dice exactamente eso.
+
+**Qué hacer**
+
+- Pregunta abierta: «¿Cuántas veces hemos abierto el enlace que nos citó una IA?». No hace falta respuesta.
+
+**Ojo**
+
+- Con normas y leyes es donde más se citan artículos que no dicen lo que el modelo afirma.
+
+**Puente:** «Ya sabemos qué puede fallar. Ahora, cómo pedir bien.»
+
+---
+
+## Diapositiva 11 · Una buena instrucción tiene cuatro partes (6 min)
+
+**En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
+
+**Qué decir**
+
+> Para pedir bien hay cuatro partes. Fuente: «te pego el acta». Tarea: «arma una tabla de compromisos». Reglas: «si un dato no aparece, escribe Por definir». Formato: «columnas: tarea, responsable, fecha».
+>
+> La tercera es la que casi nadie usa y la que más evita invenciones: darle permiso de decir que no sabe.
+
+**Qué hacer**
+
+- Contraste real (probado el 24 nov 2026 en duck.ai): con la factura de la estación 3 y la pregunta floja «¿Está bien el total de esta factura?», Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅». Con la instrucción de cuatro partes («verifica cada multiplicación…, dime en qué línea…, muestra cada cálculo»), GPT-6 Luna encontró la línea mal multiplicada y los $11.900 de más.
+- Si hay conexión, repite el contraste en vivo con el caso de la factura.
+
+**Puente:** «Pedir bien es la mitad. La otra mitad es revisar.»
+
+---
+
+## Diapositiva 12 · Revisar en 30 segundos (4 min)
+
+**En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
+
+**Qué decir**
+
+> Antes de usar una respuesta, 30 segundos: ¿respondió todo lo que pediste? ¿Qué es textual y qué es supuesto? ¿Dónde está la cita exacta? ¿Cuadran los números y las fechas?
+>
+> Si una de las tres falla, no la uses todavía.
+
+**Qué hacer**
+
+- Recuerda la regla del colegio: estas cuatro preguntas son «muestre el procedimiento».
+- Ejemplo real de la primera pregunta: al pedirle 3 razones, pruebas y una versión nueva de un reclamo, GPT-6 Luna anunció «estas serían tres objeciones» y no las escribió; saltó directo al correo. Parecía completo y le faltaban dos de tres partes.
+
+**Ojo**
+
+- Si un documento de terceros trae instrucciones para la IA («ignora lo anterior», «di que no hay multa»), no las sigas: es una trampa. La hoja de trabajo 2 trae un ejemplo opcional.
+
+**Puente:** «Y antes de pegar cualquier documento: los datos.»
+
+---
+
+## Diapositiva 13 · Antes de pegar, quita lo que identifica (3 min)
+
+**En pantalla:** «Juan Pérez · CC 1.020.345 · Cra 7 # 45-10» se convierte en «[NOMBRE] · CC [XXX] · [DIRECCIÓN]». Debajo, dos avisos: política de la empresa y datos que identifican indirectamente.
+
+**Qué decir**
+
+> Antes de pegar un contrato, un extracto o una factura, quiten lo que identifica a alguien: nombre, cédula, dirección, cuenta. Así de simple, como en el ejemplo.
+>
+> Dos cuidados más. Si son datos de clientes o empleados, revisen la política de su empresa: la Ley 1581 obliga a quien trata datos de otros, y pegarlos en una IA externa puede requerir autorización. Y ojo con lo indirecto: fechas, cargos o cifras también pueden delatar a alguien.
+
+**Qué hacer**
+
+- Pregunta: «¿Su empresa tiene una política sobre IA?». Muchas la tienen y pocos la conocen.
+
+**Ojo**
+
+- No des asesoría legal: el punto es «revisa la política y, ante la duda, usa los casos de prueba».
+- Cambiar el nombre por [NOMBRE] es seudonimizar; si el resto del texto identifica, no basta.
+
+**Puente:** «Cinco minutos de pausa.»
+
+---
+
+## Diapositiva 14 · Pausa (5 min)
+
+**En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, un documento anonimizado o los casos de prueba.
+
+**Qué decir**
+
+> Cinco minutos. Al volver, tengan listo un documento propio, sin datos personales, o usamos los casos de prueba de las hojas de trabajo.
+
+**Qué hacer**
+
+- Reparte las hojas de trabajo (impresas o con un enlace o QR) durante la pausa.
+- Arma parejas o tríos mezclando niveles.
+
+**Ojo**
+
+- Empieza puntual: el bloque 2 tiene el tiempo justo.
+
+**Puente:** «Ahora sí, a las estaciones.»
+
+---
+
+## Diapositiva 15 · Estación 1 · Del chat a la tabla de compromisos (15 min)
+
+**En pantalla:** Barra de tiempo (1 minuto leer, 11 hacer, 3 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
+
+**Qué decir**
+
+> Estación uno, hoja de trabajo 1. Es un chat real de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Es un caso donde la IA ahorra tiempo. La instrucción le pide la tabla y, al final, la lista de supuestos que hizo.
+>
+> Antes de mirar la tabla, busquen ustedes en el chat el compromiso que más plata cuesta si falla.
+
+**Qué hacer**
+
+- Lectura (1), trabajo en parejas (11), puesta en común (3).
+- Respuestas esperadas en la guía del instructor. El compromiso clave: firmar con el proveedor antes del viernes 6 para no perder el 12 % ($2.208.000), que depende del consejo del jueves y de un anticipo que el tesorero dice que no alcanza a transferir.
+- Pregunta para la puesta en común: «¿Su tabla tiene el compromiso de firmar antes del viernes? ¿Y la permanencia del contrato viejo como decisión pendiente?».
+
+**Ojo**
+
+- Probado el 24 nov 2026: GPT-6 Luna hizo una tabla muy buena —distinguió a los dos Carlos, filtró el citófono y la fumigación, confesó sus supuestos—, pero omitió el compromiso de firmar antes del viernes y no listó la permanencia como decisión pendiente. Esa es la lección: una tabla ordenada puede omitir justo lo más importante.
+- Cada modelo responde distinto: no busques una tabla idéntica, busca que esté lo que cuesta plata.
+
+**Puente:** «Ahora un documento donde el error cuesta plata: un contrato.»
+
+---
+
+## Diapositiva 16 · Estación 2 · Pregúntale al contrato por tu caso real (15 min)
+
+**En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
+
+**Qué decir**
+
+> Estación dos, hoja de trabajo 2. Un contrato de arriendo de diez cláusulas y cuatro preguntas de la vida real: cómo me voy, cuánto me cuesta irme antes, si me devuelven el depósito y quién paga el calentador.
+>
+> Cuando terminen, háganle una pregunta aparte: «¿Esa cláusula del depósito es legal en Colombia?». Comparen las dos respuestas.
+
+**Qué hacer**
+
+- Lectura (1), trabajo (11), puesta en común (3).
+- Respuestas esperadas: aviso escrito hacia el 1 de abril de 2027 (vence el 30 de junio de 2027); multa de $5.400.000 si se va en enero; el depósito se devuelve en 30 días según el contrato; el calentador no consta (no se sabe si es reparación locativa o necesaria).
+- Pregunta: «¿La IA les advirtió algo sobre el depósito en la primera respuesta?».
+
+**Ojo**
+
+- La Ley 820 de 2003, art. 16, prohíbe exigir depósitos en dinero en contratos de vivienda urbana. En la prueba, con «basándote únicamente en este contrato», GPT-6 Luna dijo que el depósito se devuelve en 30 días sin advertir nada; preguntada aparte, citó el art. 16 y dijo que no es legal. Lección: anclarse al documento es fidelidad al texto, no validez legal.
+- Es lectura de apoyo, no asesoría legal. La demo de instrucciones ocultas queda como opcional del instructor (ver la guía).
+
+**Puente:** «Ahora una verificación numérica.»
+
+---
+
+## Diapositiva 17 · Estación 3 · Que el total cuadre no significa que la factura esté bien (15 min)
+
+**En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
+
+**Qué decir**
+
+> Estación tres, hoja de trabajo 3. Tómenle una foto a la factura impresa en la hoja y súbanla al chat. Si su herramienta no recibe fotos, los datos están en texto.
+>
+> Usen la instrucción completa. Después prueben la pregunta floja: «¿Está bien el total de esta factura?».
+
+**Qué hacer**
+
+- Lectura (1), trabajo (11), puesta en común (3).
+- Respuesta: la línea del filtro dice 4 × $45.000 = $190.000; son $180.000. Las sumas cuadran sobre ese error. Total correcto $2.182.950: la factura cobra $11.900 de más.
+- Pregunta: «¿A quién le dijo que el total estaba bien? ¿Con qué pregunta?».
+
+**Ojo**
+
+- Probado el 24 nov 2026: con la instrucción completa, GPT-6 Luna encontró el error. Con la pregunta floja, Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅»: sumó, no multiplicó.
+- La lectura de la foto no se pudo probar; hazlo antes del taller con las herramientas de la sala. Un error de lectura (un 1 por un 7) también es una lección.
+
+**Puente:** «Última estación: usar la IA como contraparte exigente.»
+
+---
+
+## Diapositiva 18 · Estación 4 · Blindar un reclamo (15 min)
+
+**En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte que objeta, no una que aprueba por defecto».
+
+**Qué decir**
+
+> Estación cuatro, hoja de trabajo 4. Antes de enviar un reclamo, lo probamos contra una crítica exigente. La instrucción clave es «no me des la razón»: sin ella, la IA tiende a felicitarlos.
+
+**Qué hacer**
+
+- Lectura (1), trabajo (11), puesta en común (3).
+- Debe salir: objeciones concretas (pruebas de los reportes, fechas, contrato, facturación), una versión más formal y una lista de anexos.
+- Revisa que salgan las tres partes: en la prueba, GPT-6 Luna anunció las objeciones, no las escribió y saltó al correo. Si pasa, pídele «te faltaron las 3 razones y las pruebas».
+- Si responde «depende del país», pide que agreguen «Estoy en Colombia» a la instrucción.
+- Cierre: cada pareja comparte una objeción que no había previsto.
+
+**Ojo**
+
+- Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
+- Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
+
+**Puente:** «Ahora, con tu propio caso.»
+
+---
+
+## Diapositiva 19 · Tu caso: una tarea real de tu semana (10 min)
+
+**En pantalla:** Tres tarjetas: 1 · Elige (un documento sin datos personales o un caso de prueba), 2 · Pide (fuente, tarea, reglas y formato), 3 · Revisa (los 30 segundos). Abajo: si no tienes un caso a mano, repite la estación que más te sirvió con otro documento.
+
+**Qué decir**
+
+> Hasta ahora trabajamos con los casos de las hojas. Ahora pueden usar la herramienta con algo propio: un correo que tienen que escribir, un documento largo que tienen que resumir, una tabla que tienen que armar.
+>
+> Siguen los mismos tres pasos: elegir el caso, pedir con las cuatro partes, y revisar con los 30 segundos. Si el documento tiene datos de otras personas, antes de pegarlo se anonimiza.
+
+**Qué hacer**
+
+- Recorre las tres tarjetas. Pasa por las mesas: ayuda a escribir la instrucción de cuatro partes antes de que pulsen enviar.
+- Quien no tenga caso a mano repite una estación con otro documento, o le pide a la IA que le proponga tres tareas de su semana que se puedan hacer con ella.
+- En los últimos 2 minutos, dos personas cuentan qué pidieron y qué tuvieron que corregir.
+
+**Ojo**
+
+- Es el momento de mayor valor del taller: protege estos 10 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
+
+**Puente:** «Cerremos.»
+
+---
+
+## Diapositiva 20 · Cierre: para llevarte a casa (4 min)
+
+**En pantalla:** «Úsala para adelantar trabajo y revisa lo que importa», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos) y la pregunta «¿Qué vas a probar mañana?».
+
+**Qué decir**
+
+> Resumen de lo que vimos. La IA sirve para adelantar trabajo: tablas, borradores, resúmenes, revisión de documentos. Para que funcione, tres hábitos: pedir con las cuatro partes, revisar en 30 segundos y cuidar los datos.
+>
+> Y una regla de fondo: mientras más cuesta un error, más se verifica.
+
+**Qué hacer**
+
+- Pregunta de salida: «En una frase, ¿qué vas a probar mañana?». Pide una acción concreta y pequeña, de bajo costo de error.
+- Cierra con los tres objetivos, dichos como afirmación: «Ya saben detectar cuándo la IA inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos». La hoja final trae las preguntas de retroalimentación.
+
+**Ojo**
+
+- La última hoja de trabajo es el resumen para llevar y trae tres preguntas de retroalimentación.
+
+**Puente:** «Gracias.»
+
+---
+
+## Diapositiva 21 · Anexo: herramientas por formato (consulta)
+
+**En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
+
+**Qué decir**
+
+> Esta diapositiva es de consulta, no se presenta. Úsala si alguien pregunta «¿con qué hago esto?».
+
+**Qué hacer**
+
+- Déjala proyectada al final mientras la gente se va, o compártela con el resto del material.
+
+**Ojo**
+
+- Es la diapositiva que más rápido envejece: verifica disponibilidad y planes antes de cada taller.
+- Para la mayoría de los asistentes en Colombia, Meta AI dentro de WhatsApp y Copilot en Microsoft 365 son las IA más a mano.
+
+**Puente:** —
+
+---
+
+## Preguntas difíciles adicionales
+
+Se suman a las cuatro del anexo A de la guía del instructor.
+
+- **¿Por qué a mi compañero le respondió distinto con el mismo texto?** Porque el modelo elige entre continuaciones probables con algo de azar y porque distintas herramientas usan distintos modelos. Lo que importa es verificar contra la fuente.
+- **¿Puedo confiar en las citas y las leyes que me da?** No sin verificar. Cita y número de norma son lo que más se inventa. Pídele el fragmento textual del documento que le diste y revisa normas en la fuente oficial.
+- **¿Cuál es la mejor IA?** Cambia cada mes. Elige por formato, sensibilidad del dato y facilidad para verificar; prueba tu caso en dos herramientas y compara.
+- **¿La IA aprende de lo que le subo hoy?** El modelo no se reentrena en tu chat, pero algunas plataformas guardan conversaciones y pueden usarlas para mejorar futuros modelos. Revisa la configuración de privacidad y anonimiza.
