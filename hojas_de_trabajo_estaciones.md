@@ -163,7 +163,7 @@ Valores ficticios para practicar; qué retenciones aplican depende de cada caso.
 
 ---
 
-## Hoja 4 · Estación 4: blindar un reclamo
+## Hoja 4 · Estación 4: revisar un reclamo antes de enviarlo
 
 **Tiempo:** 1 minuto para leer · 8 para hacer · 3 para compartir.
 
@@ -204,7 +204,7 @@ Fíjate si la IA confirma «el triple» sin fuente o si lo marca como algo por v
 
 ## Para llevar
 
-### Cuatro preguntas para desarmar cualquier IA
+### Cuatro preguntas para evaluar cualquier sistema de IA
 
 1. ¿Con qué datos aprendió?
 2. ¿Qué patrón usa?

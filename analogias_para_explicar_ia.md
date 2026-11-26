@@ -196,3 +196,27 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 * Harrison y Coll, *Using Analogies in Middle and Secondary Science Classrooms: The FAR Guide* (Corwin, 2008); Treagust, Harrison y Venville (1998), *Journal of Science Teacher Education* 9(2).
 * Analogía del excursionista para el descenso del gradiente: repositorio de TU Delft (repository.tudelft.nl) y ml4a, «How neural networks are trained» (ml4a.github.io).
 * Por qué «es solo un autocompletar» no funciona: Commoncog, «The vaccine for anthropomorphism of AI» (commoncog.com/vaccine-anthropomorphism-of-ai).
+
+---
+
+## Analogías de fútbol y política (versión con ejemplos locales)
+
+Sirven para que el público reconozca el mecanismo en algo que ya conoce, con un toque de humor. **No son opinión:** se usan para explicar, y cada una dice dónde falla.
+
+**Criterio de uso**
+- De política se usan los **mecanismos** (encuestas, séquito, discursos), no personas ni partidos: el taller es para un grupo mixto y no debe volverse una discusión electoral.
+- De fútbol sí se pueden nombrar jugadores y partidos, siempre con datos que se hayan verificado.
+- Un chiste por diapositiva, como mucho, y no debe reemplazar la explicación.
+
+| Diapositiva | Concepto | Analogía | Dónde falla |
+| :-: | :-- | :-- | :-- |
+| 6 (en pantalla) | Sesgo de los datos | Una encuesta electoral solo por teléfono fijo: describe bien a quienes contestan y mal al resto del país. | La encuestadora puede darse cuenta y corregir la muestra; el modelo no corrige solo. (Alternativa: el catador de café del Huila.) |
+| 7 | Aprender bajando el error | El jugador que practica penales: cada fallo le corrige el pie. | El jugador entiende por qué falló; el modelo solo recibe cuánto se equivocó. |
+| 13 | Predecir la siguiente pieza | El narrador que dice «va a centrar» cuando Luis Díaz arranca por la banda: predice por patrones. | El narrador también se equivoca y sigue hablando con la misma seguridad. |
+| 15 | Atención | El arquero en un tiro de esquina mira al cobrador, al cabeceador y al balón, no a los 22. | El arquero decide por experiencia; el modelo aprendió de los datos qué palabras importan. |
+| 16 | Temperatura | El técnico conservador (repite la alineación) y el arriesgado (cambia el esquema). | El técnico decide; el modelo solo deja pasar opciones menos probables. |
+| 19 | Alucinación | El hincha que dice con confianza «James metió 14 goles en el Mundial 2014» (fueron 6). | El hincha lo dice por orgullo; el modelo, porque completar texto plausible es su mecanismo. |
+| 21 | Pesos congelados | Un modelo entrenado antes de junio de 2026 no sabe que Colombia le ganó 3-1 a Uzbekistán en el debut del Mundial, salvo que la app busque en internet. | La app que busca en internet le agrega los datos, pero el modelo no aprendió nada nuevo. |
+| 22 (en pantalla) | Complacencia | El séquito de un político: quien aplaude conserva el puesto. | El séquito aplaude por interés; el modelo quedó ajustado para producir respuestas que gustan. (Alternativa: el perro con galletas.) |
+
+**Datos verificados el 25 nov 2026:** Colombia 3-1 Uzbekistán en el debut del Mundial 2026 (17 de junio) y 1-0 a RD Congo, que la clasificó a dieciseisavos (prensa: RCN, El Gráfico). James Rodríguez marcó 6 goles en el Mundial 2014. **No se usaron** cifras de las encuestas de la elección presidencial de 2026: las fuentes consultadas eran parciales y no coincidían entre sí; si quieres usarlas, verifica con la Registraduría y un análisis posterior de las encuestadoras.
