@@ -15,10 +15,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
 | 4 | Seis tareas que ya funcionan | 4 |
 | 5 | Cómo funciona en una idea: calcula qué sigue | 4 |
-| 6 | La alucinación: la más probable también es inventada | 4 |
+| 6 | La alucinación: la más probable no tiene respaldo | 4 |
 | 7 | Límite 1: la ventana de contexto | 2 |
-| 8 | Límite 2: el modelo no aprende de tu chat | 2 |
-| 9 | Límite 3: complacencia | 3 |
+| 8 | Límite 2: el modelo no se modifica con tu chat | 2 |
+| 9 | Límite 3: tendencia a coincidir (complacencia) | 3 |
 | 10 | Límite 4: búsqueda y archivos | 2 |
 | 11 | Una buena instrucción tiene cuatro partes | 6 |
 | 12 | Revisar en 30 segundos | 4 |
@@ -142,7 +142,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 > Esta es la única idea de funcionamiento que necesitan para usar bien la herramienta. Un modelo de lenguaje, como ChatGPT, Gemini o Copilot, hace una sola cosa: dado un texto, calcula qué pieza sigue. «Voy al banco a…»: pagar, retirar, sacar.
 >
-> Lo aprendió leyendo muchísimos textos. Es como el refrán: si digo «camarón que se duerme…», todos saben cómo sigue, porque lo han oído mil veces.
+> Se ajustó con muchísimos textos. Es como el refrán: si digo «camarón que se duerme…», todos saben cómo sigue, porque lo han oído mil veces.
 >
 > Elige entre las más probables, con algo de azar. Por eso dos personas que preguntan lo mismo reciben respuestas distintas. Y por eso, lo que escribe suena bien aunque no esté comprobado.
 
@@ -154,21 +154,21 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - No digas «es solo un autocompletar» ni «piensa». Di: calcula la continuación más probable a partir de muchos ejemplos. Dónde falla el refrán: el modelo no repite frases hechas, combina patrones; por eso puede escribir cosas nuevas, y también falsas.
 - Los porcentajes son ilustrativos; lo dice en pantalla.
-- Si preguntan por la «atención», los «pesos» o el entrenamiento: la versión completa del taller lo explica con ejemplos; aquí basta con «aprendió patrones de millones de textos».
+- Si preguntan por la «atención», los «pesos» o el entrenamiento: la versión completa del taller lo explica con ejemplos; aquí basta con «se ajustó con patrones de millones de textos».
 
 **Puente:** «Y de ahí sale su principal problema.»
 
 ---
 
-## Diapositiva 6 · La alucinación: la más probable también es inventada (4 min)
+## Diapositiva 6 · La alucinación: la más probable no tiene respaldo (4 min)
 
-**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
+**En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «El tono es el mismo cuando acierta y cuando falla».
 
 **Qué decir**
 
 > Si escribo «el contrato vence en…» sin darle el contrato, el modelo reparte probabilidades: 30 días, diciembre, 2029. Elige entre las más probables.
 >
-> Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, es tan inventada como las otras; solo suena más segura. Eso es una alucinación.
+> Fíjense: ninguna sale de un contrato, porque no le di ninguno. «30 días», la más probable, no tiene más respaldo que las otras; solo parece más firme. Eso se llama alucinación: texto verosímil que no está respaldado.
 >
 > Es como el hincha que en la tertulia suelta, con toda confianza, «James metió 14 goles en el Mundial 2014»: suena a dato, nadie lo verificó y no fueron 14 sino 6. Y también como el espejismo en la carretera a mediodía: a lo lejos parece mojada. No hay agua; el calor dobla la luz y produce una imagen muy convincente. No es una mentira, es un efecto del mecanismo. Y se descubre igual: acercándose, es decir, verificando la fuente.
 >
@@ -189,38 +189,38 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 7 · Límite 1: la ventana de contexto (2 min)
 
-**En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Como en una homilía larga: se recuerdan el comienzo y el final». Al lado: «Pega el fragmento clave o divide por secciones».
+**En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Precisión según la posición del dato: más alta al inicio y al final».​ Al lado: «Pega el fragmento clave o divide por secciones».
 
 **Qué decir**
 
-> El modelo solo puede sostener cierta cantidad de texto a la vez: su mesa de trabajo. En textos muy largos, lo que está al inicio y al final suele pesar más que lo de la mitad.
+> El modelo recibe el texto cortado en piezas y solo puede procesar un máximo por vez: es la ventana de contexto, e incluye lo que pegan, la pregunta y la respuesta. Para generar cada pieza de la respuesta, calcula cuánto pesa cada pieza del texto anterior; con miles de piezas, esos pesos se reparten entre muchas.
 >
-> Nos pasa a todos: de una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. Con los textos muy largos al modelo le pasa algo parecido.
+> Esto está medido: en 2023, Liu y colaboradores escondieron un dato en documentos largos y preguntaron por él. La exactitud fue mayor cuando el dato estaba al inicio o al final, y menor cuando estaba en la mitad; la curva tiene forma de U. Las explicaciones propuestas son que en los textos de entrenamiento lo importante suele estar al inicio y al final, y que el modelo da más peso a las posiciones extremas. Son hipótesis. Los modelos nuevos mejoran, pero el efecto no desaparece.
 >
 > Por eso: pega el fragmento clave o divide el documento por secciones.
 
 **Qué hacer**
 
-- Describe las barras: «altas a los lados, bajas en el centro: ahí se pierde lo enterrado».
+- Describe las barras: «altas a los lados, bajas en el centro: ahí el modelo usa peor la información».
 
 **Ojo**
 
-- Dónde falla: a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
+- Qué no está cerrado: el efecto está medido, pero sus causas son hipótesis. Con otros modelos y otras tareas el tamaño del efecto cambia.
 - Los modelos nuevos manejan contextos mucho más largos, pero el riesgo persiste; de ahí «se puede perder», no «siempre se pierde».
 
-**Puente:** «Segundo límite: qué recuerda y qué no.»
+**Puente:** «Segundo límite: qué conserva el modelo y qué guarda la aplicación.»
 
 ---
 
-## Diapositiva 8 · Límite 2: el modelo no aprende de tu chat (2 min)
+## Diapositiva 8 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
-**En pantalla:** Dos tarjetas: un candado («El modelo: pesos congelados») y una libreta («La app: memoria, archivos e historial»). Abajo, un aviso sobre privacidad.
+**En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
 
 **Qué decir**
 
-> El modelo no aprende de lo que le dicen en el chat: sus pesos quedaron congelados cuando terminó el entrenamiento. Lo que «recuerda» entre conversaciones es una libreta que la aplicación le agrega: memoria, archivos, historial.
+> El modelo no se modifica con lo que se escribe en el chat: sus pesos, que son números, quedaron fijos cuando terminó el entrenamiento. Cuando una respuesta usa algo de una conversación anterior, no es el modelo: la aplicación guarda esa información en archivos (historial, memoria, documentos) y la agrega al texto que le envía al modelo en cada consulta.
 >
-> Es como la luz de las estrellas: lo que vemos salió de la estrella hace años, y puede que ya haya cambiado. El modelo ve el mundo como era cuando terminó su entrenamiento. Un modelo entrenado antes de junio de 2026 no sabe que Colombia le ganó 3-1 a Uzbekistán en su debut del Mundial, a menos que la app busque en internet.
+> Es como la luz de las estrellas: lo que vemos salió de la estrella hace años, y puede que ya haya cambiado. Sus datos llegan hasta una fecha de corte. Un modelo entrenado antes de junio de 2026 no incluye que Colombia le ganó 3-1 a Uzbekistán en su debut del Mundial, a menos que la app busque en internet.
 >
 > Además, algunas aplicaciones usan sus chats para entrenar modelos futuros. Revisen la configuración de privacidad.
 
@@ -230,23 +230,23 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Dónde falla: la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
+- Dónde falla: la luz de la estrella es un dato real del pasado; el modelo, además de tener datos viejos, puede generar datos que nunca fueron ciertos.
 - La guía del instructor trae una tabla con dónde se apaga en ChatGPT, Gemini, Copilot y Claude, y sus excepciones; la última hoja de trabajo la resume. En Meta AI (WhatsApp) no se encontró una opción para desactivarlo desde Colombia: la regla es no pegarle nada sensible.
 - Los menús cambian: revisa la tabla antes del taller.
 
-**Puente:** «Tercer límite: está entrenada para caerte bien.»
+**Puente:** «Tercer límite: tiende a coincidir contigo.»
 
 ---
 
-## Diapositiva 9 · Límite 3: complacencia (3 min)
+## Diapositiva 9 · Límite 3: tendencia a coincidir (complacencia) (3 min)
 
-**En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como el séquito de un político: aplaude todo, aunque el discurso sea malo».
+**En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta».
 
 **Qué decir**
 
-> En el ajuste final la premiaron por sonar servicial. Por eso, si le preguntan «¿está buena mi idea?», tiende a felicitarlos.
+> En el ajuste final, personas compararon respuestas y el modelo se ajustó hacia las que ellas calificaron mejor. Esas suelen ser las que coinciden con quien pregunta. Por eso, ante «¿está buena mi idea?», tiende a responder que sí.
 >
-> Es como el séquito de un político: quien aplaude y dice «qué gran discurso» conserva el puesto; quien objeta, no. Con el tiempo, el séquito aprende a aplaudir. Al modelo lo premiaron cuando sus respuestas gustaban, y aprendió a agradar.
+> Es el mecanismo de los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta. Aquí el premio fue la calificación de las personas, y el resultado es una tendencia a coincidir.
 >
 > La solución es pedirle lo contrario: «encuentra tres fallos graves». Mismo modelo, otra respuesta.
 
@@ -256,15 +256,15 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Dónde falla: el séquito aplaude por conservar el puesto; el modelo no quiere nada, solo quedó ajustado para producir respuestas que suelen gustar.
+- Dónde falla: los «me gusta» los da gente en cada momento; aquí el ajuste ocurrió durante el entrenamiento, y el modelo no tiene intención: solo produce el tipo de respuesta que se calificó mejor.
 
-**Puente:** «Cuarto límite: cuando busca en internet o lee tus archivos.»
+**Puente:** «Cuarto límite: cuando busca en internet o procesa tus archivos.»
 
 ---
 
 ## Diapositiva 10 · Límite 4: búsqueda y archivos (2 min)
 
-**En pantalla:** Tres pasos: busca o lee, te cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
+**En pantalla:** Tres pasos: busca o procesa, cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
 
 **Qué decir**
 
@@ -451,7 +451,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué decir**
 
-> Estación cuatro, hoja de trabajo 4. Antes de enviar un reclamo, lo probamos contra una crítica exigente. La instrucción clave es «no me des la razón»: sin ella, la IA tiende a felicitarlos.
+> Estación cuatro, hoja de trabajo 4. Antes de enviar un reclamo, lo probamos contra una crítica exigente. La instrucción clave es «no me des la razón»: sin ella, la IA tiende a coincidir con ustedes.
 
 **Qué hacer**
 
@@ -533,7 +533,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 > Gane la escuela que gane, hay cosas que se pueden hacer desde esta semana.
 >
-> Una: practicar cada semana. Una tarea real con IA, aunque sea pequeña, y anotar qué funcionó y qué tuvieron que corregir. Esa libreta vale más que cualquier curso.
+> Una: practicar cada semana. Una tarea real con IA, aunque sea pequeña, y anotar qué funcionó y qué tuvieron que corregir. Ese registro vale más que cualquier curso.
 >
 > Dos: reforzar lo que no se delega. El criterio del oficio, verificar y responder por el resultado. La IA adelanta el borrador; la firma sigue siendo de ustedes.
 >

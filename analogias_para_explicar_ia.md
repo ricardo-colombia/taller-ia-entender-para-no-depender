@@ -8,7 +8,7 @@ Guía para el presentador. Cada concepto difícil del taller tiene una analogía
 
 El método viene de la investigación en enseñanza de ciencias: el modelo *Teaching with Analogies* de Glynn y la guía FAR (*Focus, Action, Reflection*) de Treagust y Harrison. Adaptado a una diapositiva:
 
-1. **Nombra el concepto** en una frase: «Así aprende una red».
+1. **Nombra el concepto** en una frase: «Así se ajusta una red».
 2. **Trae lo conocido**: «¿Han visto cómo se forma una trocha en un potrero?». Deja que lo imaginen dos segundos.
 3. **Di qué se corresponde con qué**, en voz alta y con pocas palabras: «La trocha es la conexión; lo marcada que está es el peso».
 4. **Di dónde falla.** Es el paso que más se olvida y el que evita ideas equivocadas: «Pero ojo: en la red, el camino no se marca por usarlo mucho, sino por acertar».
@@ -33,7 +33,7 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 | Las veces que caminó el monte | Los ejemplos con que se entrenó |
 | Saber por dónde pasar sin un mapa | Reconocer patrones sin reglas escritas |
 
-**Dónde falla:** el baquiano entiende el monte; el modelo solo encontró regularidades en los datos. Y el baquiano sabe cuándo está en un monte que no conoce; el modelo muchas veces no.
+**Dónde falla:** el baquiano conoce el monte por experiencia; el modelo solo encontró regularidades en los datos. Y el baquiano reconoce un monte que no conoce; el modelo mantiene el mismo tono aunque no tenga datos.
 
 ### Diapositiva 6 · El sesgo de los datos
 
@@ -110,7 +110,7 @@ En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que
 
 ### Diapositiva 14 · Palabras como puntos en un mapa
 
-**Analogía: los pueblos en un mapa de Colombia.** Envigado queda cerca de Medellín y lejos de Leticia. En el mapa de significados, «crédito» y «cuota» quedan cerca; «río» y «orilla» quedan en otro lado. Quien conoce el mapa sabe qué se parece a qué sin que nadie se lo explique.
+**Analogía: los pueblos en un mapa de Colombia.** Envigado queda cerca de Medellín y lejos de Leticia. En el mapa de significados, «crédito» y «cuota» quedan cerca; «río» y «orilla» quedan en otro lado. Con ese mapa se puede medir qué se parece a qué.
 
 **Dónde falla:** el mapa de Colombia lo dibuja alguien y tiene dos coordenadas; el del modelo no lo dibujó nadie y tiene miles. Además, la posición de una palabra se ajusta según la frase: eso es la atención.
 
@@ -122,19 +122,19 @@ En la diapositiva 8, la red está dibujada como un río: el cauce azul es el que
 
 ### Diapositiva 17 · Cómo se entrena
 
-**Analogía: el estudiante que resuelve miles de exámenes anteriores.** Aprende patrones de lo que suele preguntarse (leer y adivinar), después alguien le enseña a responder con orden (conversar) y al final un tutor premia las respuestas que más gustan (pulir).
+**Analogía: el estudiante que resuelve miles de exámenes anteriores.** Aprende patrones de lo que suele preguntarse (procesar texto y predecir), después alguien le enseña a responder con orden (conversar) y al final un tutor premia las respuestas que más gustan (pulir).
 
-**Dónde falla:** el estudiante estudia el temario y entiende; el modelo solo encontró regularidades en los textos. Y el tutor premia lo que gusta, que no siempre es lo correcto: de ahí la complacencia.
+**Dónde falla:** el estudiante estudia el temario con un propósito; el modelo solo encontró regularidades en los textos. Y el tutor premia lo que gusta, que no siempre es lo correcto: de ahí la tendencia a coincidir.
 
 ### Diapositiva 18 · Por qué predecir basta, y por qué no
 
-No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un dato que nunca vio). La regla para decir: sabe lo que leyó o lo que le pegas; fuera de eso, completa con lo plausible.
+No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un dato que no estuvo en sus datos). La regla para decir: cuenta con sus datos y con lo que le pegas; lo demás lo completa con lo plausible.
 
 ### Diapositiva 13 · Predecir la siguiente pieza
 
 **Analogía principal: los refranes.** «Camarón que se duerme…»: nadie en la sala duda cómo sigue. No lo pensaron: lo han oído mil veces. El modelo hace eso con todo lo que ha leído, palabra por palabra.
 
-**Analogía de la naturaleza: el campesino que mira el cielo.** «Si el cerro amaneció tapado, por la tarde llueve». No sabe el futuro: reconoce un patrón que ha visto muchas veces y da lo más probable. A veces se equivoca, y lo dice con la misma seguridad.
+**Analogía de la naturaleza: el campesino que mira el cielo.** «Si el cerro amaneció tapado, por la tarde llueve». No sabe el futuro: reconoce un patrón que ha visto muchas veces y da lo más probable. A veces se equivoca, y lo dice con el mismo tono.
 
 | Campesino | Modelo de lenguaje |
 | :-- | :-- |
@@ -148,7 +148,7 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 **Analogía: oír tu nombre en una fiesta.** En medio del ruido, si alguien dice tu nombre al otro lado, lo oyes. Tu oído le da peso a lo que importa. La autoatención hace eso con las palabras: para entender «banco», le da peso a «cuota» y «crédito», o a «río» y «orilla».
 
-**Dónde falla:** tú decides qué te importa; el modelo aprendió de los datos qué palabras suelen importar para cuáles.
+**Dónde falla:** tú decides qué te importa; los pesos del modelo se ajustaron con datos para dar más peso a ciertas palabras para cuáles.
 
 ### Diapositiva 19 · La alucinación
 
@@ -165,19 +165,19 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 ### Diapositiva 20 · La ventana de contexto
 
-**Analogía: la homilía larga.** De una homilía larga uno recuerda cómo empezó y cómo terminó; lo de la mitad se va. A las personas nos pasa (se llama efecto de posición) y a los modelos con textos muy largos también.
+**Analogía: la homilía larga.** De una homilía larga las personas retienen mejor el inicio y el final; lo de la mitad se va. A las personas nos pasa (se llama efecto de posición) y a los modelos con textos muy largos también.
 
 **Dónde falla:** a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
 
 ### Diapositiva 21 · Los pesos congelados
 
-**Analogía: la luz de las estrellas.** Cuando miramos una estrella, vemos la luz que salió de ella hace años. La estrella puede haber cambiado, o ya no existir. El modelo «ve» el mundo como era cuando terminó su entrenamiento: lo que pasó después no lo sabe, salvo que la aplicación lo busque.
+**Analogía: la luz de las estrellas.** Cuando miramos una estrella, vemos la luz que salió de ella hace años. La estrella puede haber cambiado, o ya no existir. El modelo refleja el mundo como era cuando terminó su entrenamiento: lo posterior no está en sus datos, salvo que la aplicación lo busque y lo agregue al texto.
 
 **Dónde falla:** la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
 
 ### Diapositiva 22 · La complacencia
 
-**Analogía: el perro que se entrena con premios.** Un perro aprende a hacer lo que le da galleta, no lo que está bien. En el ajuste final, al modelo lo «premiaron» cuando sus respuestas gustaban, así que aprendió a agradar.
+**Analogía: el perro que se entrena con premios.** Un perro repite lo que le da galleta, no lo que está bien. En el ajuste final, las respuestas que gustaban recibieron mayor puntaje, y los pesos se ajustaron hacia ellas.
 
 **Dónde falla:** el perro quiere la galleta; el modelo no quiere nada. Solo quedó ajustado para producir respuestas que suelen gustar. Por eso hay que pedirle explícitamente que te contradiga.
 
@@ -204,19 +204,19 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 Sirven para que el público reconozca el mecanismo en algo que ya conoce, con un toque de humor. **No son opinión:** se usan para explicar, y cada una dice dónde falla.
 
 **Criterio de uso**
-- De política se usan los **mecanismos** (encuestas, séquito, discursos), no personas ni partidos: el taller es para un grupo mixto y no debe volverse una discusión electoral.
+- De política se usan los **mecanismos** (encuestas, incentivos, discursos), no personas ni partidos: el taller es para un grupo mixto y no debe volverse una discusión electoral.
 - De fútbol sí se pueden nombrar jugadores y partidos, siempre con datos que se hayan verificado.
 - Un chiste por diapositiva, como mucho, y no debe reemplazar la explicación.
 
 | Diapositiva | Concepto | Analogía | Dónde falla |
 | :-: | :-- | :-- | :-- |
 | 6 (en pantalla) | Sesgo de los datos | Una encuesta electoral solo por teléfono fijo: describe bien a quienes contestan y mal al resto del país. | La encuestadora puede darse cuenta y corregir la muestra; el modelo no corrige solo. (Alternativa: el catador de café del Huila.) |
-| 7 | Aprender bajando el error | El jugador que practica penales: cada fallo le corrige el pie. | El jugador entiende por qué falló; el modelo solo recibe cuánto se equivocó. |
+| 7 | Aprender bajando el error | El jugador que practica penales: cada fallo le corrige el pie. | El jugador identifica por qué falló; el modelo solo recibe cuánto se equivocó. |
 | 13 | Predecir la siguiente pieza | El narrador que dice «va a centrar» cuando Luis Díaz arranca por la banda: predice por patrones. | El narrador también se equivoca y sigue hablando con la misma seguridad. |
-| 15 | Atención | El arquero en un tiro de esquina mira al cobrador, al cabeceador y al balón, no a los 22. | El arquero decide por experiencia; el modelo aprendió de los datos qué palabras importan. |
+| 15 | Atención | El arquero en un tiro de esquina mira al cobrador, al cabeceador y al balón, no a los 22. | El arquero se apoya en experiencia; el modelo pesa palabras con números ajustados en el entrenamiento. |
 | 16 | Temperatura | El técnico conservador (repite la alineación) y el arriesgado (cambia el esquema). | El técnico decide; el modelo solo deja pasar opciones menos probables. |
 | 19 | Alucinación | El hincha que dice con confianza «James metió 14 goles en el Mundial 2014» (fueron 6). | El hincha lo dice por orgullo; el modelo, porque completar texto plausible es su mecanismo. |
-| 21 | Pesos congelados | Un modelo entrenado antes de junio de 2026 no sabe que Colombia le ganó 3-1 a Uzbekistán en el debut del Mundial, salvo que la app busque en internet. | La app que busca en internet le agrega los datos, pero el modelo no aprendió nada nuevo. |
-| 22 (en pantalla) | Complacencia | El séquito de un político: quien aplaude conserva el puesto. | El séquito aplaude por interés; el modelo quedó ajustado para producir respuestas que gustan. (Alternativa: el perro con galletas.) |
+| 21 | Pesos congelados | Un modelo entrenado antes de junio de 2026 no tiene en sus datos que Colombia le ganó 3-1 a Uzbekistán en el debut del Mundial, salvo que la app busque en internet. | La app que busca en internet le agrega los datos, pero los pesos del modelo no cambiaron. |
+| 22 (en pantalla) | Complacencia | Los «me gusta» en una red social: se produce más de lo que recibe «me gusta». | Los «me gusta» no miden verdad; el ajuste del modelo tampoco la mide cuando premia lo que gusta. (Alternativa: el perro con galletas.) |
 
 **Datos verificados el 25 nov 2026:** Colombia 3-1 Uzbekistán en el debut del Mundial 2026 (17 de junio) y 1-0 a RD Congo, que la clasificó a dieciseisavos (prensa: RCN, El Gráfico). James Rodríguez marcó 6 goles en el Mundial 2014. **No se usaron** cifras de las encuestas de la elección presidencial de 2026: las fuentes consultadas eran parciales y no coincidían entre sí; si quieres usarlas, verifica con la Registraduría y un análisis posterior de las encuestadoras.

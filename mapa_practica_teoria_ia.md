@@ -31,7 +31,7 @@ Para pasar de "pedir cosas al azar" a **usar la IA con criterio y control**, con
 
 ### 3. Pesos Congelados vs. Memoria y Contexto de la App
 * **Qué es *high-level*:** Durante el uso cotidiano, los parámetros internos (pesos) del modelo base están congelados: el modelo no se reentrena contigo en cada chat. Sin embargo, las aplicaciones pueden añadir **memoria guardada**, **archivos de proyecto** o **búsqueda externa**, y algunas plataformas pueden usar conversaciones para futuros entrenamientos según tu configuración de privacidad.
-* **Para qué sirve en la práctica:** Aclara por qué una herramienta puede recordar preferencias o documentos de un proyecto sin que el modelo "aprenda" en su núcleo, y recuerda la regla de privacidad: **no subas cédulas, claves, cuentas ni datos sensibles sin anonimizar**.
+* **Para qué sirve en la práctica:** Aclara por qué una herramienta puede conservar preferencias o documentos de un proyecto (la app los guarda como archivos y los agrega al texto) sin que cambien los pesos del modelo, y recuerda la regla de privacidad: **no subas cédulas, claves, cuentas ni datos sensibles sin anonimizar**.
 
 ### 4. Multimodalidad y Límites del Cálculo
 * **Qué es *high-level*:** Internamente, distintos tipos de información (texto, imagen, audio, código) se representan mediante números para que la red los procese, pero en la práctica los sistemas combinan módulos especializados (visión, transcripción, ejecución de código o herramientas). Ver una imagen no equivale a hacer aritmética exacta de memoria.

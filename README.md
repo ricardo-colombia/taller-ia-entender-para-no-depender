@@ -25,7 +25,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Parte 1 (61 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo aprende (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo lee, escribe y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Parte 1 (61 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
 - **Pausa (5 min, diapositiva 25).**
 - **Parte 2 (54 min, diapositivas 26–35):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
 - **Anexo (diapositiva 36):** herramientas por formato, para consulta.
