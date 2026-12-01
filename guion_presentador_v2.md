@@ -6,7 +6,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 22: cuatro estaciones de 15 min, «Tu caso» de 7, dos diapositivas sobre el futuro de 5 y cierre de 2) · Anexo de consulta (23).
+**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 24: cuatro estaciones de 15 min, «Tu caso» de 4, dos diapositivas sobre roles y tareas de 4, dos sobre el futuro de 4 y cierre de 2) · Anexo de consulta (25).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
@@ -28,11 +28,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 16 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
 | 17 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
 | 18 | Estación 4 · Blindar un reclamo | 15 |
-| 19 | Tu caso: una tarea real de tu semana | 7 |
-| 20 | Tres escuelas sobre el futuro de la IA | 2 |
-| 21 | Cómo prepararte para el cambio | 3 |
-| 22 | Cierre: para llevarte a casa | 2 |
-| 23 | Anexo: herramientas por formato | consulta |
+| 19 | Tu caso: una tarea real de tu semana | 4 |
+| 20 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 21 | Roles comunes: qué se apoya hoy en IA | 2 |
+| 22 | Tres escuelas sobre el futuro de la IA | 2 |
+| 23 | Cómo prepararte para el cambio | 2 |
+| 24 | Cierre: para llevarte a casa | 2 |
+| 25 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -470,7 +472,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 19 · Tu caso: una tarea real de tu semana (7 min)
+## Diapositiva 19 · Tu caso: una tarea real de tu semana (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Elige (un documento sin datos personales o un caso de prueba), 2 · Pide (fuente, tarea, reglas y formato), 3 · Revisa (los 30 segundos). Abajo: si no tienes un caso a mano, repite la estación que más te sirvió con otro documento.
 
@@ -488,13 +490,76 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Es el momento de mayor valor del taller: protege estos 7 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
+- Es el momento de mayor valor del taller: protege estos 4 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
 
-**Puente:** «Antes de cerrar: hacia dónde va esto.»
+**Puente:** «Veamos cómo se aplica esto a los cargos de una empresa.»
 
 ---
 
-## Diapositiva 20 · Tres escuelas sobre el futuro de la IA (2 min)
+## Diapositiva 20 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+
+**En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
+
+**Qué decir**
+
+> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
+>
+> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
+>
+> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
+>
+> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
+>
+> El método tiene cuatro pasos: listar las tareas del rol, marcar cuáles son repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
+
+**Qué hacer**
+
+- Pide a una persona del público que nombre un cargo de su empresa y escribe en una pizarra sus cinco tareas principales.
+- Pregunta cuáles son repetitivas y con reglas claras: esas son las primeras candidatas.
+
+**Ojo**
+
+- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
+- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
+- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
+- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren.
+
+**Puente:** «Veamos los mismos pasos en otros cargos comunes.»
+
+---
+
+## Diapositiva 21 · Roles comunes: qué se apoya hoy en IA (2 min)
+
+**En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
+
+**Qué decir**
+
+> Mismo método, otros cargos. En atención al cliente: responder preguntas frecuentes, clasificar solicitudes y resumir conversaciones. Siguen en la persona los reclamos delicados y los acuerdos.
+>
+> Auxiliar contable: leer facturas, digitarlas, conciliar y preparar borradores. Sigue en la persona el criterio contable y la firma. Ventas: investigar clientes, redactar correos y propuestas, resumir llamadas; sigue la relación y la negociación.
+>
+> Recursos humanos: filtrar hojas de vida, redactar ofertas, responder dudas sobre políticas; siguen las entrevistas y la decisión de contratar. Analista de reportes: consolidar datos y hacer borradores de informes; sigue qué preguntar y cómo interpretar.
+>
+> Fíjense en el patrón: la IA toma la parte repetitiva y con reglas; la persona conserva el criterio, el trato y la responsabilidad. Cuánto se puede automatizar en un cargo concreto lo dice su lista de tareas, no su nombre.
+>
+> Para esta semana: escojan un cargo de su empresa, hagan la lista de tareas y marquen cuáles son repetitivas. Hay una hoja de trabajo para eso (mapeo_roles_a_ia.md).
+
+**Qué hacer**
+
+- Reparte la hoja de mapeo de roles o pídeles que dibujen tres columnas: tarea, repetitiva sí o no, herramienta.
+- Si hay poco tiempo, que lo hagan en casa y compartan el resultado.
+
+**Ojo**
+
+- Las tareas son ejemplos comunes, no una medición de la empresa de nadie.
+- Para cada tarea que se automatice, pregunta quién revisa el resultado y qué pasa si se equivoca: ese costo del error decide cuánto delegar.
+- Evita el tono de alarma: es un ejercicio de análisis de tareas.
+
+**Puente:** «Gane quien gane, hay cosas por hacer.»
+
+---
+
+## Diapositiva 22 · Tres escuelas sobre el futuro de la IA (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -525,7 +590,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 21 · Cómo prepararte para el cambio (3 min)
+## Diapositiva 23 · Cómo prepararte para el cambio (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -555,7 +620,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 22 · Cierre: para llevarte a casa (2 min)
+## Diapositiva 24 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Úsala para adelantar trabajo y revisa lo que importa», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -578,7 +643,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 23 · Anexo: herramientas por formato (consulta)
+## Diapositiva 25 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

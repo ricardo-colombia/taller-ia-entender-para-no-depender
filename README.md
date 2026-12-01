@@ -15,6 +15,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **`guia_instructor_taller_ia.md`**: Logística, agenda, respuestas esperadas de las estaciones y sus variantes difíciles, diseño para distintos cerebros y preguntas difíciles del público.
 - **`analisis_adversario_taller_ia.md`**: Revisión crítica de la presentación y el contenido: errores, riesgos en sala, gaps y su estado.
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
+- **`mapeo_roles_a_ia.md`**: Hoja de trabajo para dividir un cargo en tareas, clasificarlas y asignar una categoría de herramienta de IA; incluye el ejemplo de secretaría y otros roles comunes.
 - **`conversiones_ia_modalidades.md`**: Mapa de herramientas según formato de entrada y salida (Audio, Imagen, 3D y Texto).
 - **`ejemplos/`**: Material de los casos (la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat) y `red_neuronal_luz.py`, que reproduce los números reales de las diapositivas 9 a 11.
 - **`archivo/`**: Versiones anteriores, que no deben proyectarse (la presentación web de 16 diapositivas).
@@ -25,7 +26,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Parte 1 (61 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Parte 1 (57 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
 - **Pausa (5 min, diapositiva 25).**
-- **Parte 2 (54 min, diapositivas 26–35):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
+- **Parte 2 (58 min, diapositivas 26–37):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, dos diapositivas para mapear cargos a tareas y herramientas de IA (`mapeo_roles_a_ia.md`), las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
 - **Anexo (diapositiva 36):** herramientas por formato, para consulta.

@@ -6,7 +6,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 = 61 min (diapositivas 1 a 24) · Pausa = 5 min (25) · Parte 2 = 54 min (26 a 35: instrucción, revisión y datos, cuatro estaciones de 10 min, dos diapositivas sobre el futuro y el cierre) · Anexo de consulta (36).
+**Tiempos (120 min):** Parte 1 = 57 min (diapositivas 1 a 24) · Pausa = 5 min (25) · Parte 2 = 58 min (26 a 37: instrucción, revisión y datos, cuatro estaciones de 10 min, dos diapositivas sobre roles y tareas, dos sobre el futuro y el cierre) · Anexo de consulta (38).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
@@ -16,11 +16,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 4 | Seis tareas que ya funcionan | 2 |
 | 5 | Con más casos, un médico gana experiencia y un modelo se ajusta | 2 |
 | 6 | El sesgo: quien no está en los datos | 2 |
-| 7 | Aprender es bajar el error | 4 |
-| 8 | Neuronas y redes | 4 |
+| 7 | Aprender es bajar el error | 3 |
+| 8 | Neuronas y redes | 3 |
 | 9 | Una neurona aprende a prender la luz | 3 |
 | 10 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
-| 11 | Dos neuronas en el medio lo resuelven | 3 |
+| 11 | Dos neuronas en el medio lo resuelven | 2 |
 | 12 | A gran escala: lo mismo, con más pesos | 2 |
 | 13 | Un modelo de lenguaje predice la siguiente pieza | 3 |
 | 14 | Cada palabra se vuelve un punto en un mapa | 2 |
@@ -33,7 +33,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 21 | Límite 2: el modelo no se modifica con tu chat | 2 |
 | 22 | Límite 3: tendencia a coincidir (complacencia) | 2 |
 | 23 | Límite 4: búsqueda y archivos | 2 |
-| 24 | Cuatro preguntas para evaluar cualquier sistema de IA | 4 |
+| 24 | Cuatro preguntas para evaluar cualquier sistema de IA | 3 |
 | 25 | Pausa | 5 |
 | 26 | Una buena instrucción tiene cuatro partes | 3 |
 | 27 | Revisar en 30 segundos | 2 |
@@ -42,10 +42,12 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 30 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
 | 31 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
 | 32 | Estación 4 · Blindar un reclamo | 10 |
-| 33 | Tres escuelas sobre el futuro de la IA | 2 |
-| 34 | Cómo prepararte para el cambio | 3 |
-| 35 | Cierre: para llevarte a casa | 2 |
-| 36 | Anexo: herramientas por formato | consulta |
+| 33 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 34 | Roles comunes: qué se apoya hoy en IA | 2 |
+| 35 | Tres escuelas sobre el futuro de la IA | 2 |
+| 36 | Cómo prepararte para el cambio | 3 |
+| 37 | Cierre: para llevarte a casa | 2 |
+| 38 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -199,7 +201,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 7 · Aprender es bajar el error (4 min)
+## Diapositiva 7 · Aprender es bajar el error (3 min)
 
 **En pantalla:** El perfil de una montaña: gotas de agua que bajan desde la cima, una laguna a mitad del cerro («parece el fondo y no lo es») y el fondo del valle. Abajo, la correspondencia: altura → error, bajar → ajustar los pesos, fondo → modelo calibrado, y la fórmula para curiosos.
 
@@ -224,7 +226,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 8 · Neuronas y redes (4 min)
+## Diapositiva 8 · Neuronas y redes (3 min)
 
 **En pantalla:** A la izquierda una neurona: precio, barrio y fachada entran con líneas de distinto grosor a una suma que decide. A la derecha una red dibujada como un río: un cauce hondo en azul (pesos grandes) y cauces secos punteados (pesos pequeños). «Los pesos no se fijaron a mano».
 
@@ -306,7 +308,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 11 · Dos neuronas en el medio lo resuelven (3 min)
+## Diapositiva 11 · Dos neuronas en el medio lo resuelven (2 min)
 
 **En pantalla:** Una red con dos entradas (luz ahora y pulsación), dos neuronas intermedias («¿alguna prendida?» y «¿no son las dos?») y una salida (luz después). Las líneas azules suman y las naranja restan; los números son los pesos reales. A la derecha, una tabla con lo que dice cada neurona en los cuatro casos. Abajo: «Las neuronas del medio descubrieron dos preguntas útiles sin que nadie se las diera».
 
@@ -644,7 +646,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Cuatro preguntas para evaluar cualquier sistema de IA (4 min)
+## Diapositiva 24 · Cuatro preguntas para evaluar cualquier sistema de IA (3 min)
 
 **En pantalla:** Cuatro tarjetas con icono: ¿con qué datos se entrenó?, ¿qué patrón usa?, ¿qué entrega exactamente?, ¿dónde falla y cuánto cuesta? Abajo, la regla de verificación.
 
@@ -856,11 +858,74 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
 - Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
 
-**Puente:** «Antes de cerrar: hacia dónde va esto.»
+**Puente:** «Veamos cómo se aplica esto a los cargos de una empresa.»
 
 ---
 
-## Diapositiva 33 · Tres escuelas sobre el futuro de la IA (2 min)
+## Diapositiva 33 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+
+**En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
+
+**Qué decir**
+
+> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
+>
+> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
+>
+> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
+>
+> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
+>
+> El método tiene cuatro pasos: listar las tareas del rol, marcar cuáles son repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
+
+**Qué hacer**
+
+- Pide a una persona del público que nombre un cargo de su empresa y escribe en una pizarra sus cinco tareas principales.
+- Pregunta cuáles son repetitivas y con reglas claras: esas son las primeras candidatas.
+
+**Ojo**
+
+- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
+- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
+- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
+- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren.
+
+**Puente:** «Veamos los mismos pasos en otros cargos comunes.»
+
+---
+
+## Diapositiva 34 · Roles comunes: qué se apoya hoy en IA (2 min)
+
+**En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
+
+**Qué decir**
+
+> Mismo método, otros cargos. En atención al cliente: responder preguntas frecuentes, clasificar solicitudes y resumir conversaciones. Siguen en la persona los reclamos delicados y los acuerdos.
+>
+> Auxiliar contable: leer facturas, digitarlas, conciliar y preparar borradores. Sigue en la persona el criterio contable y la firma. Ventas: investigar clientes, redactar correos y propuestas, resumir llamadas; sigue la relación y la negociación.
+>
+> Recursos humanos: filtrar hojas de vida, redactar ofertas, responder dudas sobre políticas; siguen las entrevistas y la decisión de contratar. Analista de reportes: consolidar datos y hacer borradores de informes; sigue qué preguntar y cómo interpretar.
+>
+> Fíjense en el patrón: la IA toma la parte repetitiva y con reglas; la persona conserva el criterio, el trato y la responsabilidad. Cuánto se puede automatizar en un cargo concreto lo dice su lista de tareas, no su nombre.
+>
+> Para esta semana: escojan un cargo de su empresa, hagan la lista de tareas y marquen cuáles son repetitivas. Hay una hoja de trabajo para eso (mapeo_roles_a_ia.md).
+
+**Qué hacer**
+
+- Reparte la hoja de mapeo de roles o pídeles que dibujen tres columnas: tarea, repetitiva sí o no, herramienta.
+- Si hay poco tiempo, que lo hagan en casa y compartan el resultado.
+
+**Ojo**
+
+- Las tareas son ejemplos comunes, no una medición de la empresa de nadie.
+- Para cada tarea que se automatice, pregunta quién revisa el resultado y qué pasa si se equivoca: ese costo del error decide cuánto delegar.
+- Evita el tono de alarma: es un ejercicio de análisis de tareas.
+
+**Puente:** «Gane quien gane, hay cosas por hacer.»
+
+---
+
+## Diapositiva 35 · Tres escuelas sobre el futuro de la IA (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -891,7 +956,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 34 · Cómo prepararte para el cambio (3 min)
+## Diapositiva 36 · Cómo prepararte para el cambio (3 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -921,7 +986,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 35 · Cierre: para llevarte a casa (2 min)
+## Diapositiva 37 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Saber cómo funciona permite decidir cuánto confiar», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -944,7 +1009,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 36 · Anexo: herramientas por formato (consulta)
+## Diapositiva 38 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

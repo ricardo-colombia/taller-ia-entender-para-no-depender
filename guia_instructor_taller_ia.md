@@ -70,7 +70,7 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 | Cierre | 33 | 2 | Tres ideas, compromiso y comprobación de objetivos. |
 | Anexo | 34 | — | Herramientas por formato (consulta). |
 
-Parte 1 = 61 min, pausa 5, parte 2 = 54 min (incluye dos diapositivas sobre el futuro de la IA, de 2 y 3 minutos, antes del cierre; para ganar esos 5 minutos se recortó 1 minuto en las diapositivas 4, 6, 7, 19 y 24). **Cambio de tiempos:** al agregar el ejemplo de la red y las cinco diapositivas de modelos de lenguaje, las estaciones pasaron de 12 a 10 minutos.
+Parte 1 = 57 min, pausa 5, parte 2 = 58 min (incluye dos diapositivas de roles y tareas, de 2 minutos cada una, antes de las dos del futuro; para ganar esos 4 minutos se recortó 1 minuto en las diapositivas 7, 8, 11 y 24 de la versión completa y la de 61 minutos pasó a 57) (incluye dos diapositivas sobre el futuro de la IA, de 2 y 3 minutos, antes del cierre; para ganar esos 5 minutos se recortó 1 minuto en las diapositivas 4, 6, 7, 19 y 24). **Cambio de tiempos:** al agregar el ejemplo de la red y las cinco diapositivas de modelos de lenguaje, las estaciones pasaron de 12 a 10 minutos.
 
 **Si vas atrasado:** salta la 12 (la escala) y la 16 (una pieza a la vez y temperatura): son 4 minutos y no rompen el hilo. Después recorta en las diapositivas 20 a 23 (los límites), nunca en la 24. La estación 4 puede hacerse como demo en pantalla.
 
