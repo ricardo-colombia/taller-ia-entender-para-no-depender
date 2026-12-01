@@ -6,17 +6,17 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 = 66 min (diapositivas 1 a 24) · Pausa = 5 min (25) · Parte 2 = 49 min (26 a 33) · Anexo de consulta (34).
+**Tiempos (120 min):** Parte 1 = 61 min (diapositivas 1 a 24) · Pausa = 5 min (25) · Parte 2 = 54 min (26 a 35: instrucción, revisión y datos, cuatro estaciones de 10 min, dos diapositivas sobre el futuro y el cierre) · Anexo de consulta (36).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
 | 2 | Misma factura, dos respuestas | 3 |
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
-| 4 | Seis tareas que ya funcionan | 3 |
+| 4 | Seis tareas que ya funcionan | 2 |
 | 5 | Un médico y una IA aprenden acumulando casos | 2 |
-| 6 | El sesgo: quien no está en los datos | 3 |
-| 7 | Aprender es bajar el error | 5 |
+| 6 | El sesgo: quien no está en los datos | 2 |
+| 7 | Aprender es bajar el error | 4 |
 | 8 | Neuronas y redes | 4 |
 | 9 | Una neurona aprende a prender la luz | 3 |
 | 10 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
@@ -28,12 +28,12 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 16 | Escribe una pieza a la vez | 2 |
 | 17 | Cómo se entrena: leer, conversar y pulir | 3 |
 | 18 | Predecir bien obliga a aprender, pero lo que no vio lo inventa | 2 |
-| 19 | La alucinación: la más probable también es inventada | 4 |
+| 19 | La alucinación: la más probable también es inventada | 3 |
 | 20 | Límite 1: la ventana de contexto | 2 |
 | 21 | Límite 2: el modelo no aprende de tu chat | 2 |
 | 22 | Límite 3: complacencia | 2 |
 | 23 | Límite 4: búsqueda y archivos | 2 |
-| 24 | Cuatro preguntas para evaluar cualquier sistema de IA | 5 |
+| 24 | Cuatro preguntas para evaluar cualquier sistema de IA | 4 |
 | 25 | Pausa | 5 |
 | 26 | Una buena instrucción tiene cuatro partes | 3 |
 | 27 | Revisar en 30 segundos | 2 |
@@ -42,8 +42,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 30 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
 | 31 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
 | 32 | Estación 4 · Blindar un reclamo | 10 |
-| 33 | Cierre: para llevarte a casa | 2 |
-| 34 | Anexo: herramientas por formato | consulta |
+| 33 | Tres escuelas sobre el futuro de la IA | 2 |
+| 34 | Cómo prepararte para el cambio | 3 |
+| 35 | Cierre: para llevarte a casa | 2 |
+| 36 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -122,7 +124,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 4 · Seis tareas que ya funcionan (3 min)
+## Diapositiva 4 · Seis tareas que ya funcionan (2 min)
 
 **En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
 
@@ -169,7 +171,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 6 · El sesgo: quien no está en los datos (3 min)
+## Diapositiva 6 · El sesgo: quien no está en los datos (2 min)
 
 **En pantalla:** Una nube de puntos verdes (empleados de nómina) y un punto naranja lejos de la nube (independiente con buenos ingresos). Al pie: «Como una encuesta solo por teléfono fijo: refleja a quienes contestan, no al país».
 
@@ -197,7 +199,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 7 · Aprender es bajar el error (5 min)
+## Diapositiva 7 · Aprender es bajar el error (4 min)
 
 **En pantalla:** El perfil de una montaña: gotas de agua que bajan desde la cima, una laguna a mitad del cerro («parece el fondo y no lo es») y el fondo del valle. Abajo, la correspondencia: altura → error, bajar → ajustar los pesos, fondo → modelo calibrado, y la fórmula para curiosos.
 
@@ -517,7 +519,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 19 · La alucinación: la más probable también es inventada (4 min)
+## Diapositiva 19 · La alucinación: la más probable también es inventada (3 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «Suena igual de segura cuando acierta que cuando se equivoca».
 
@@ -642,7 +644,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Cuatro preguntas para evaluar cualquier sistema de IA (5 min)
+## Diapositiva 24 · Cuatro preguntas para evaluar cualquier sistema de IA (4 min)
 
 **En pantalla:** Cuatro tarjetas con icono: ¿con qué datos aprendió?, ¿qué patrón usa?, ¿qué entrega exactamente?, ¿dónde falla y cuánto cuesta? Abajo, la regla de verificación.
 
@@ -854,11 +856,72 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
 - Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
 
+**Puente:** «Antes de cerrar: hacia dónde va esto.»
+
+---
+
+## Diapositiva 33 · Tres escuelas sobre el futuro de la IA (2 min)
+
+**En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
+
+**Qué decir**
+
+> Para cerrar, una pregunta que todos se hacen: ¿hacia dónde va esto? Entre quienes la construyen y quienes la estudian hay tres posturas.
+>
+> Primera: llega pronto. Dario Amodei, de Anthropic, y Sam Altman, de OpenAI, dicen que el progreso sigue y que en pocos años la IA hará trabajo de nivel experto en muchos campos.
+>
+> Segunda: falta algo más. Yann LeCun, que dejó Meta para fundar AMI Labs, y Gary Marcus sostienen que los modelos de lenguaje solos no alcanzan: les faltan modelos del mundo físico y más confiabilidad.
+>
+> Tercera: tecnología normal. Arvind Narayanan y Sayash Kapoor, de Princeton, dicen que la IA avanza, pero que se adopta despacio, durante décadas, como pasó con la electricidad. Lo que frena no es la capacidad, es que las empresas, las leyes y las costumbres tardan en cambiar.
+>
+> Es como las quinielas antes de un Mundial: tres hinchadas con los mismos datos y pronósticos distintos, y nadie ha visto el partido. No hace falta elegir bandera: las tres coinciden en que conviene saber usarla y revisarla.
+
+**Qué hacer**
+
+- Lee cada tarjeta con el nombre de quien la defiende, sin tomar partido.
+- Si preguntan «¿quién tiene razón?»: nadie lo sabe todavía. Son pronósticos, no hechos.
+
+**Ojo**
+
+- Las posturas se resumen de declaraciones públicas hasta noviembre de 2026 (Amodei en Davos, enero de 2026; la salida de LeCun de Meta y AMI Labs; «AI as Normal Technology» de Narayanan y Kapoor). Las verifiqué solo con prensa y artículos secundarios: antes del taller confirma las frases y fechas con las fuentes originales, porque cambian rápido.
+- Dónde falla la analogía de la quiniela: en un Mundial el resultado se conoce en un mes; aquí el partido dura años y los jugadores cambian de camiseta.
+- No metas política partidista ni juzgues a las personas: se explican las ideas.
+
+**Puente:** «Gane quien gane, hay cosas por hacer.»
+
+---
+
+## Diapositiva 34 · Cómo prepararte para el cambio (3 min)
+
+**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
+
+**Qué decir**
+
+> Gane la escuela que gane, hay cosas que se pueden hacer desde esta semana.
+>
+> Una: practicar cada semana. Una tarea real con IA, aunque sea pequeña, y anotar qué funcionó y qué tuvieron que corregir. Esa libreta vale más que cualquier curso.
+>
+> Dos: reforzar lo que no se delega. El criterio del oficio, verificar y responder por el resultado. La IA adelanta el borrador; la firma sigue siendo de ustedes.
+>
+> Tres: seguir el tema sin ruido. Una o dos fuentes confiables y quince minutos al mes. Las herramientas cambian cada pocos meses; los hábitos de revisión, no.
+>
+> Y un truco: cada tres meses repitan la misma tarea con la herramienta nueva y comparen. Así ven el cambio con sus propios casos, no con titulares.
+
+**Qué hacer**
+
+- Pide que cada persona escriba en una nota la tarea que va a repetir esta semana.
+- Muestra cómo anotar: fecha, qué pidió, qué corrigió.
+
+**Ojo**
+
+- Evita el tono de alarma («sobrevivir», «reemplazo»): es preparación práctica, no miedo.
+- No prometas lo que va a pasar con el empleo de nadie: di que no se sabe y que estos hábitos sirven en cualquiera de las tres posturas.
+
 **Puente:** «Cerremos.»
 
 ---
 
-## Diapositiva 33 · Cierre: para llevarte a casa (2 min)
+## Diapositiva 35 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Saber cómo funciona permite decidir cuánto confiar», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -881,7 +944,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 34 · Anexo: herramientas por formato (consulta)
+## Diapositiva 36 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

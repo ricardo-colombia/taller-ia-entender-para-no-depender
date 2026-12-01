@@ -3,7 +3,7 @@
 * **Duración total:** 120 minutos (55 de fundamentos + 5 de pausa + 60 de práctica con casos reales).
 * **Tono:** cercano, conversacional y aterrizado al contexto colombiano, con rigor conceptual sin tecnicismos innecesarios.
 * **Objetivos (diapositiva 3):** al salir, cada participante puede **evaluar** cualquier IA con 4 preguntas, **pedirle** bien con 4 partes y **verificar** lo que entrega en 30 segundos.
-* **Presentación:** `taller_ia_entender_para_no_depender.pptx` (34 diapositivas, diseño asertivo-evidencial; ver abajo).
+* **Presentación:** `taller_ia_entender_para_no_depender.pptx` (36 diapositivas, diseño asertivo-evidencial; ver abajo).
 * **Guion completo:** `guion_presentador_taller_ia.md`, el mismo que traen las notas del presentador. Esta guía no lo repite: aquí está la logística, las respuestas esperadas y las claves de las variantes difíciles.
 * **Analogías:** `analogias_para_explicar_ia.md` explica cada concepto difícil con una analogía de la naturaleza o la vida diaria, siguiendo un método de cinco pasos que siempre dice dónde falla la analogía. Las frases ya están en las notas de cada diapositiva.
 * **Hojas de trabajo:** `hojas_de_trabajo_estaciones.pdf` (para imprimir) y `.md` (para compartir por enlace). Una hoja por estación más el resumen para llevar.
@@ -17,7 +17,7 @@ Paradigma **asertivo-evidencial** (Michael Alley) con los principios de aprendiz
 
 * **El título afirma la idea** en una frase completa ("Sin tu contrato, la respuesta más probable también es inventada"). Si alguien solo lee los títulos, se lleva el taller.
 * **El cuerpo es la evidencia visual:** un gráfico, un ejemplo o un dato. Sin viñetas.
-* **Una idea por diapositiva.** Por eso son 34 y no 17: cada una dura entre 2 y 5 minutos.
+* **Una idea por diapositiva.** Por eso son 36 y no 17: cada una dura entre 2 y 5 minutos.
 * **Poco texto en pantalla (17 a 64 palabras con título incluido) y letra de cuerpo de 20 a 26 pt.** La explicación se dice; si está escrita y además se dice, el público procesa peor ambas (principio de redundancia).
 * **Lo que hay que copiar va en papel:** los casos y las instrucciones de las estaciones están en las hojas de trabajo, no en la proyección.
 
@@ -30,7 +30,7 @@ Paradigma **asertivo-evidencial** (Michael Alley) con los principios de aprendiz
 3. **Imprime las hojas de trabajo** o prepara un enlace o QR al `.md` o al PDF. La hoja 3 trae la factura ficticia impresa para que la fotografíen; también está en `ejemplos/factura_ejemplo_estacion3.png`.
 4. **Revisa la sala:** contraste y tamaño de letra desde la última fila, con el proyector real.
 5. **Pregunta en la inscripción** si alguien necesita un ajuste: subtítulos, material previo, ubicación cerca de la pantalla.
-6. **Revisa la diapositiva 34** (anexo de herramientas): es la que más rápido envejece.
+6. **Revisa la diapositiva 36** (anexo de herramientas): es la que más rápido envejece.
 
 ## Cómo evitar que tus chats se usen para entrenar
 
@@ -70,7 +70,7 @@ Revisado en las páginas de ayuda oficiales el 24 nov 2026. Los nombres de los m
 | Cierre | 33 | 2 | Tres ideas, compromiso y comprobación de objetivos. |
 | Anexo | 34 | — | Herramientas por formato (consulta). |
 
-Parte 1 = 66 min, pausa 5, parte 2 = 49 min. **Cambio de tiempos:** al agregar el ejemplo de la red y las cinco diapositivas de modelos de lenguaje, las estaciones pasaron de 12 a 10 minutos.
+Parte 1 = 61 min, pausa 5, parte 2 = 54 min (incluye dos diapositivas sobre el futuro de la IA, de 2 y 3 minutos, antes del cierre; para ganar esos 5 minutos se recortó 1 minuto en las diapositivas 4, 6, 7, 19 y 24). **Cambio de tiempos:** al agregar el ejemplo de la red y las cinco diapositivas de modelos de lenguaje, las estaciones pasaron de 12 a 10 minutos.
 
 **Si vas atrasado:** salta la 12 (la escala) y la 16 (una pieza a la vez y temperatura): son 4 minutos y no rompen el hilo. Después recorta en las diapositivas 20 a 23 (los límites), nunca en la 24. La estación 4 puede hacerse como demo en pantalla.
 

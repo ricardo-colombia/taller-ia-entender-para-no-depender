@@ -6,7 +6,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 20: cuatro estaciones de 15 min, «Tu caso» de 10 y cierre de 4) · Anexo de consulta (21).
+**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 22: cuatro estaciones de 15 min, «Tu caso» de 7, dos diapositivas sobre el futuro de 5 y cierre de 2) · Anexo de consulta (23).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
@@ -28,9 +28,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 16 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
 | 17 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
 | 18 | Estación 4 · Blindar un reclamo | 15 |
-| 19 | Tu caso: una tarea real de tu semana | 10 |
-| 20 | Cierre: para llevarte a casa | 4 |
-| 21 | Anexo: herramientas por formato | consulta |
+| 19 | Tu caso: una tarea real de tu semana | 7 |
+| 20 | Tres escuelas sobre el futuro de la IA | 2 |
+| 21 | Cómo prepararte para el cambio | 3 |
+| 22 | Cierre: para llevarte a casa | 2 |
+| 23 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -468,7 +470,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 19 · Tu caso: una tarea real de tu semana (10 min)
+## Diapositiva 19 · Tu caso: una tarea real de tu semana (7 min)
 
 **En pantalla:** Tres tarjetas: 1 · Elige (un documento sin datos personales o un caso de prueba), 2 · Pide (fuente, tarea, reglas y formato), 3 · Revisa (los 30 segundos). Abajo: si no tienes un caso a mano, repite la estación que más te sirvió con otro documento.
 
@@ -486,13 +488,74 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Es el momento de mayor valor del taller: protege estos 10 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
+- Es el momento de mayor valor del taller: protege estos 7 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
+
+**Puente:** «Antes de cerrar: hacia dónde va esto.»
+
+---
+
+## Diapositiva 20 · Tres escuelas sobre el futuro de la IA (2 min)
+
+**En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
+
+**Qué decir**
+
+> Para cerrar, una pregunta que todos se hacen: ¿hacia dónde va esto? Entre quienes la construyen y quienes la estudian hay tres posturas.
+>
+> Primera: llega pronto. Dario Amodei, de Anthropic, y Sam Altman, de OpenAI, dicen que el progreso sigue y que en pocos años la IA hará trabajo de nivel experto en muchos campos.
+>
+> Segunda: falta algo más. Yann LeCun, que dejó Meta para fundar AMI Labs, y Gary Marcus sostienen que los modelos de lenguaje solos no alcanzan: les faltan modelos del mundo físico y más confiabilidad.
+>
+> Tercera: tecnología normal. Arvind Narayanan y Sayash Kapoor, de Princeton, dicen que la IA avanza, pero que se adopta despacio, durante décadas, como pasó con la electricidad. Lo que frena no es la capacidad, es que las empresas, las leyes y las costumbres tardan en cambiar.
+>
+> Es como las quinielas antes de un Mundial: tres hinchadas con los mismos datos y pronósticos distintos, y nadie ha visto el partido. No hace falta elegir bandera: las tres coinciden en que conviene saber usarla y revisarla.
+
+**Qué hacer**
+
+- Lee cada tarjeta con el nombre de quien la defiende, sin tomar partido.
+- Si preguntan «¿quién tiene razón?»: nadie lo sabe todavía. Son pronósticos, no hechos.
+
+**Ojo**
+
+- Las posturas se resumen de declaraciones públicas hasta noviembre de 2026 (Amodei en Davos, enero de 2026; la salida de LeCun de Meta y AMI Labs; «AI as Normal Technology» de Narayanan y Kapoor). Las verifiqué solo con prensa y artículos secundarios: antes del taller confirma las frases y fechas con las fuentes originales, porque cambian rápido.
+- Dónde falla la analogía de la quiniela: en un Mundial el resultado se conoce en un mes; aquí el partido dura años y los jugadores cambian de camiseta.
+- No metas política partidista ni juzgues a las personas: se explican las ideas.
+
+**Puente:** «Gane quien gane, hay cosas por hacer.»
+
+---
+
+## Diapositiva 21 · Cómo prepararte para el cambio (3 min)
+
+**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
+
+**Qué decir**
+
+> Gane la escuela que gane, hay cosas que se pueden hacer desde esta semana.
+>
+> Una: practicar cada semana. Una tarea real con IA, aunque sea pequeña, y anotar qué funcionó y qué tuvieron que corregir. Esa libreta vale más que cualquier curso.
+>
+> Dos: reforzar lo que no se delega. El criterio del oficio, verificar y responder por el resultado. La IA adelanta el borrador; la firma sigue siendo de ustedes.
+>
+> Tres: seguir el tema sin ruido. Una o dos fuentes confiables y quince minutos al mes. Las herramientas cambian cada pocos meses; los hábitos de revisión, no.
+>
+> Y un truco: cada tres meses repitan la misma tarea con la herramienta nueva y comparen. Así ven el cambio con sus propios casos, no con titulares.
+
+**Qué hacer**
+
+- Pide que cada persona escriba en una nota la tarea que va a repetir esta semana.
+- Muestra cómo anotar: fecha, qué pidió, qué corrigió.
+
+**Ojo**
+
+- Evita el tono de alarma («sobrevivir», «reemplazo»): es preparación práctica, no miedo.
+- No prometas lo que va a pasar con el empleo de nadie: di que no se sabe y que estos hábitos sirven en cualquiera de las tres posturas.
 
 **Puente:** «Cerremos.»
 
 ---
 
-## Diapositiva 20 · Cierre: para llevarte a casa (4 min)
+## Diapositiva 22 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Úsala para adelantar trabajo y revisa lo que importa», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -515,7 +578,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 21 · Anexo: herramientas por formato (consulta)
+## Diapositiva 23 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 
