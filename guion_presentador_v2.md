@@ -6,35 +6,38 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 13) · Pausa = 5 min (14) · Parte 2 · Practicar con casos = 74 min (15 a 24: cuatro estaciones de 15 min, «Tu caso» de 4, dos diapositivas sobre roles y tareas de 4, dos sobre el futuro de 4 y cierre de 2) · Anexo de consulta (25).
+**Tiempos (120 min):** Parte 1 · Lo básico = 41 min (diapositivas 1 a 16) · Pausa = 5 min (17) · Parte 2 · Practicar con casos = 74 min (18 a 27: cuatro estaciones de 15 min, «Tu caso» de 4, dos diapositivas sobre roles y tareas de 4, dos sobre el futuro de 4 y cierre de 2) · Anexo de consulta (28).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
 | 2 | Misma factura, dos respuestas | 3 |
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
-| 4 | Seis tareas que ya funcionan | 4 |
-| 5 | Cómo funciona en una idea: calcula qué sigue | 4 |
-| 6 | La alucinación: la más probable no tiene respaldo | 4 |
-| 7 | Límite 1: la ventana de contexto | 2 |
-| 8 | Límite 2: el modelo no se modifica con tu chat | 2 |
-| 9 | Límite 3: tendencia a coincidir (complacencia) | 3 |
-| 10 | Límite 4: búsqueda y archivos | 2 |
-| 11 | Una buena instrucción tiene cuatro partes | 6 |
-| 12 | Revisar en 30 segundos | 4 |
-| 13 | Antes de pegar, quita lo que identifica | 3 |
-| 14 | Pausa | 5 |
-| 15 | Estación 1 · Del chat a la tabla de compromisos | 15 |
-| 16 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
-| 17 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
-| 18 | Estación 4 · Blindar un reclamo | 15 |
-| 19 | Tu caso: una tarea real de tu semana | 4 |
-| 20 | Del rol a las tareas: ejemplo de una secretaría | 2 |
-| 21 | Roles comunes: qué se apoya hoy en IA | 2 |
-| 22 | Tres escuelas sobre el futuro de la IA | 2 |
-| 23 | Cómo prepararte para el cambio | 2 |
-| 24 | Cierre: para llevarte a casa | 2 |
-| 25 | Anexo: herramientas por formato | consulta |
+| 4 | Seis tareas que ya funcionan | 3 |
+| 5 | ¿Qué es ser inteligente? | 3 |
+| 6 | Cómo funciona en una idea: calcula qué sigue | 3 |
+| 7 | La alucinación: la más probable no tiene respaldo | 3 |
+| 8 | Límite 1: la ventana de contexto | 2 |
+| 9 | Límite 2: el modelo no se modifica con tu chat | 2 |
+| 10 | Límite 3: tendencia a coincidir (complacencia) | 2 |
+| 11 | Límite 4: búsqueda y archivos | 2 |
+| 12 | Una buena instrucción tiene cuatro partes | 5 |
+| 13 | Pedir bien es un proceso: cada versión corrige un fallo | 2 |
+| 14 | Cuatro técnicas para pedir mejor, con su cuándo | 2 |
+| 15 | Revisar en 30 segundos | 3 |
+| 16 | Antes de pegar, quita lo que identifica | 2 |
+| 17 | Pausa | 5 |
+| 18 | Estación 1 · Del chat a la tabla de compromisos | 15 |
+| 19 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
+| 20 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
+| 21 | Estación 4 · Blindar un reclamo | 15 |
+| 22 | Tu caso: una tarea real de tu semana | 4 |
+| 23 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 24 | Roles comunes: qué se apoya hoy en IA | 2 |
+| 25 | Tres escuelas sobre el futuro de la IA | 2 |
+| 26 | Cómo prepararte para el cambio | 2 |
+| 27 | Cierre: para llevarte a casa | 2 |
+| 28 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -97,7 +100,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Esa es la regla de hoy. La IA responde rápido y con seguridad, y a veces se equivoca. Por eso revisamos el procedimiento antes de aceptar el resultado.
 >
-> Al salir van a poder tres cosas: detectar cuándo la IA inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Primero, unos cuarenta minutos de lo básico; una pausa; y después más de una hora de práctica con casos reales.
+> Al salir van a poder tres cosas: detectar cuándo la IA genera algo sin respaldo, ponerla a trabajar con instrucciones claras y cuidar sus datos y los de otros. Primero, unos cuarenta minutos de lo básico; una pausa; y después más de una hora de práctica con casos reales.
 
 **Qué hacer**
 
@@ -113,7 +116,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 4 · Seis tareas que ya funcionan (4 min)
+## Diapositiva 4 · Seis tareas que ya funcionan (3 min)
 
 **En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
 
@@ -126,7 +129,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
-- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 24.
+- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 27.
 
 **Ojo**
 
@@ -136,7 +139,41 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 5 · Cómo funciona en una idea: calcula qué sigue (4 min)
+## Diapositiva 5 · ¿Qué es ser inteligente? (3 min)
+
+**En pantalla:** Tres tarjetas: 1 · Aprender (mejorar con la experiencia, sin que alguien escriba cada regla), 2 · Resolver (razonar y resolver problemas, también los nuevos), 3 · Adaptarse (cambiar de método cuando cambia el entorno). Abajo: ser bueno en una tarea no es serlo en todas, ni sentir, ni ser consciente.
+
+**Qué decir**
+
+> Antes de ver cómo funciona, una palabra que usamos todo el tiempo: inteligencia. Ahora la pregunta: ¿qué significa ser inteligente? Díganme una frase cada uno, en voz baja; van a salir respuestas distintas y está bien: no hay una sola definición.
+>
+> Las definiciones más citadas coinciden en tres capacidades. Una: aprender de la experiencia, mejorar con los casos vividos sin que nadie escriba cada regla. Dos: razonar y resolver problemas, incluso problemas que no se habían visto antes. Tres: adaptarse, cambiar de método cuando cambia el entorno.
+>
+> Por ejemplo, una declaración de 52 investigadores en 1994 describe la inteligencia como una capacidad general que incluye razonar, planear, resolver problemas, comprender ideas complejas y aprender de la experiencia. Y una definición muy usada en inteligencia artificial, de Legg y Hutter (2007), dice: la capacidad de lograr objetivos en una variedad amplia de entornos.
+>
+> Hay otras miradas, como las inteligencias múltiples o la inteligencia emocional; se discuten, y no hace falta resolverlas hoy.
+>
+> Lo que sí conviene separar: inteligencia no es lo mismo que sentir, ni que ser consciente, ni que tener sabiduría o buen juicio. Lo que se mide en un modelo de IA son tareas: qué hace bien y qué hace mal. Y ser bueno en una tarea no implica serlo en todas: un portero excelente puede ser un mal delantero. Con los modelos pasa igual: resumen y traducen muy bien, y fallan en cosas que parecen simples. En un estudio de 2023 con consultores de BCG se le llamó «frontera irregular».
+>
+> Con esa vara en la mano, veamos cómo se ajusta un modelo.
+
+**Qué hacer**
+
+- Pide a dos o tres personas una definición en una frase y anota las palabras clave; casi siempre coinciden con las tres tarjetas.
+- Si alguien pregunta «¿entonces la IA es inteligente?», responde: tiene capacidades fuertes en ciertas tareas y débiles en otras; la palabra sola no dice cuáles.
+
+**Ojo**
+
+- No entres en debate filosófico ni en el coeficiente intelectual: no cabe en 3 minutos.
+- Las dos citas (declaración de 1994 y Legg y Hutter 2007) y el estudio de la «frontera irregular» (Dell’Acqua y colaboradores, 2023) están de memoria: confirma los datos antes del taller.
+- No hay consenso científico sobre cómo medir la conciencia; di que lo que se evalúa en los modelos son tareas, no experiencias.
+- Evita decir que la IA «piensa», «entiende» o «sabe»: di «calcula», «predice», «tiene buen desempeño en tal tarea».
+
+**Puente:** «Con esa vara, veamos cómo se ajusta un modelo.»
+
+---
+
+## Diapositiva 6 · Cómo funciona en una idea: calcula qué sigue (3 min)
 
 **En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «El modelo calcula qué pieza es más probable» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
@@ -162,7 +199,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 6 · La alucinación: la más probable no tiene respaldo (4 min)
+## Diapositiva 7 · La alucinación: la más probable no tiene respaldo (3 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «El tono es el mismo cuando acierta y cuando falla».
 
@@ -189,7 +226,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 7 · Límite 1: la ventana de contexto (2 min)
+## Diapositiva 8 · Límite 1: la ventana de contexto (2 min)
 
 **En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Precisión según la posición del dato: más alta al inicio y al final».​ Al lado: «Pega el fragmento clave o divide por secciones».
 
@@ -214,7 +251,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 8 · Límite 2: el modelo no se modifica con tu chat (2 min)
+## Diapositiva 9 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
 **En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
 
@@ -240,7 +277,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 9 · Límite 3: tendencia a coincidir (complacencia) (3 min)
+## Diapositiva 10 · Límite 3: tendencia a coincidir (complacencia) (2 min)
 
 **En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta».
 
@@ -264,7 +301,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 10 · Límite 4: búsqueda y archivos (2 min)
+## Diapositiva 11 · Límite 4: búsqueda y archivos (2 min)
 
 **En pantalla:** Tres pasos: busca o procesa, cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
 
@@ -286,7 +323,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 11 · Una buena instrucción tiene cuatro partes (6 min)
+## Diapositiva 12 · Una buena instrucción tiene cuatro partes (5 min)
 
 **En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
 
@@ -305,7 +342,70 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 12 · Revisar en 30 segundos (4 min)
+## Diapositiva 13 · Pedir bien es un proceso: cada versión corrige un fallo (2 min)
+
+**En pantalla:** Tabla de cuatro versiones de una instrucción para describir un producto a partir de su ficha técnica: qué se agrega en cada una y qué fallo corrige (fuente, longitud, enfoque, formato). Abajo: cada ajuste responde a un fallo de la respuesta anterior.
+
+**Qué decir**
+
+> Pocas veces la primera instrucción es la mejor. Mírenlo con un caso: describir un producto a partir de su ficha técnica, para vender una silla de oficina.
+>
+> Versión uno: la tarea y la ficha técnica, separada con marcas. Resultado: un texto largo. Versión dos: se agrega «máximo 50 palabras». Ahora cabe, pero habla de cosas que no importan. Versión tres: se dice para quién es, minoristas de muebles, y en qué centrarse, los materiales. Faltan las dimensiones. Versión cuatro: se pide una tabla de dimensiones en pulgadas y todo en HTML.
+>
+> La idea: no se reescribe todo. Se lee la respuesta, se identifica qué falló y se agrega una frase que corrige ese fallo. Es lo mismo que hacen con un practicante nuevo: la primera entrega rara vez sale perfecta.
+>
+> Y sirve igual para un correo, un informe o un acta.
+
+**Qué hacer**
+
+- Muestra las cuatro versiones una por una; si hay conexión, corre la versión 1 y la 4 con una ficha real y compara.
+- Pregunta: ¿qué le agregarían ustedes a la versión 4?
+
+**Ojo**
+
+- El ejemplo viene del tutorial «Prompting» de la Semana 7 del curso de Modelos avanzados de PLN (MAIA, Universidad de los Andes), con la silla de oficina y los pasos adaptados. Las instrucciones del tutorial están en español y se pueden copiar.
+- Cada versión cambia el resultado, pero no hay garantía de que la cuarta sea perfecta: revisa siempre (diapositiva de revisión en 30 segundos).
+- Los textos de ejemplo no incluyen datos personales; si usas una ficha real, anonimiza primero.
+
+**Puente:** «Además de iterar, hay cuatro técnicas que conviene conocer.»
+
+---
+
+## Diapositiva 14 · Cuatro técnicas para pedir mejor, con su cuándo (2 min)
+
+**En pantalla:** Tabla de cuatro técnicas (delimitar, dividir en pasos, dar ejemplos, pedir el razonamiento) con qué es cada una y cuándo sirve. Abajo: sin ejemplos funciona para lo común; con ironía o contexto raro puede fallar.
+
+**Qué decir**
+
+> Cuatro técnicas, todas de la literatura sobre cómo escribir instrucciones.
+>
+> Delimitar: separar con marcas el texto a procesar de las instrucciones, para que no se mezclen. Sirve cuando pegan un documento largo.
+>
+> Dividir en pasos: en vez de «tradúceme y resúmeme y dame un JSON», listar «uno, traduce; dos, lista los verbos; tres, entrega un JSON con estas llaves». Sirve para tareas con varias partes.
+>
+> Dar ejemplos, lo que en inglés se llama few-shot: antes de su caso, mostrar dos o tres ejemplos de entrada y salida. Sirve cuando el formato o el criterio es particular. Los ejemplos van dentro del texto que se envía; el modelo no se vuelve a entrenar.
+>
+> Pedir el razonamiento: «muestra cada paso antes de la respuesta final». Sirve para cálculos y decisiones que van a verificar, porque pueden leer el procedimiento. Es la idea de «muestre el procedimiento» del colegio.
+>
+> Y un contraste: pedir sin ejemplos, lo que se llama zero-shot, funciona para lo común, como decir si una reseña es positiva o negativa. Con una reseña irónica, como «maravilloso, me tocó empeñar la casa para comprarlo», puede equivocarse. Ahí ayudan los ejemplos.
+
+**Qué hacer**
+
+- Pide que cada persona escoja una técnica para probar en «Tu caso» o en la estación.
+- Si hay tiempo, pide a alguien una reseña irónica para ver si el modelo se equivoca.
+
+**Ojo**
+
+- Orígenes: few-shot (Brown y colaboradores, 2020, el artículo de GPT-3), razonamiento paso a paso (Wei y colaboradores, 2022) y la taxonomía de técnicas de Sahoo y colaboradores (2024), que cita el tutorial. Están de memoria: confirma antes del taller.
+- El texto de razonamiento ayuda a verificar, pero no demuestra que sea el proceso interno real del modelo. Muchos modelos recientes ya razonan por dentro y no siempre necesitan que se les pida.
+- Pedir razonamiento no elimina errores: sigue la revisión de 30 segundos.
+- Evita decir que el modelo «aprende» de los ejemplos: se ajusta con el texto que recibe; no se modifica.
+
+**Puente:** «Pedir bien es la mitad. La otra mitad es revisar.»
+
+---
+
+## Diapositiva 15 · Revisar en 30 segundos (3 min)
 
 **En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
@@ -328,7 +428,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 13 · Antes de pegar, quita lo que identifica (3 min)
+## Diapositiva 16 · Antes de pegar, quita lo que identifica (2 min)
 
 **En pantalla:** «Juan Pérez · CC 1.020.345 · Cra 7 # 45-10» se convierte en «[NOMBRE] · CC [XXX] · [DIRECCIÓN]». Debajo, dos avisos: política de la empresa y datos que identifican indirectamente.
 
@@ -351,7 +451,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 14 · Pausa (5 min)
+## Diapositiva 17 · Pausa (5 min)
 
 **En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, un documento anonimizado o los casos de prueba.
 
@@ -372,7 +472,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 15 · Estación 1 · Del chat a la tabla de compromisos (15 min)
+## Diapositiva 18 · Estación 1 · Del chat a la tabla de compromisos (15 min)
 
 **En pantalla:** Barra de tiempo (1 minuto leer, 11 hacer, 3 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
 
@@ -397,7 +497,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 16 · Estación 2 · Pregúntale al contrato por tu caso real (15 min)
+## Diapositiva 19 · Estación 2 · Pregúntale al contrato por tu caso real (15 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -422,7 +522,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 17 · Estación 3 · Que el total cuadre no significa que la factura esté bien (15 min)
+## Diapositiva 20 · Estación 3 · Que el total cuadre no significa que la factura esté bien (15 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
 
@@ -447,7 +547,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 18 · Estación 4 · Blindar un reclamo (15 min)
+## Diapositiva 21 · Estación 4 · Blindar un reclamo (15 min)
 
 **En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte que objeta, no una que aprueba por defecto».
 
@@ -472,7 +572,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 19 · Tu caso: una tarea real de tu semana (4 min)
+## Diapositiva 22 · Tu caso: una tarea real de tu semana (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Elige (un documento sin datos personales o un caso de prueba), 2 · Pide (fuente, tarea, reglas y formato), 3 · Revisa (los 30 segundos). Abajo: si no tienes un caso a mano, repite la estación que más te sirvió con otro documento.
 
@@ -490,13 +590,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Es el momento de mayor valor del taller: protege estos 4 minutos si vas atrasado y recorta en las diapositivas 7 a 9.
+- Es el momento de mayor valor del taller: protege estos 4 minutos si vas atrasado y recorta en las diapositivas 8 a 10.
 
 **Puente:** «Veamos cómo se aplica esto a los cargos de una empresa.»
 
 ---
 
-## Diapositiva 20 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+## Diapositiva 23 · Del rol a las tareas: ejemplo de una secretaría (2 min)
 
 **En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
 
@@ -510,25 +610,29 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
 >
-> El método tiene cuatro pasos: listar las tareas del rol, marcar cuáles son repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
+> Una palabra que van a oír: «agente». Es un programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas, como el calendario o el correo, dentro de límites que usted fija. No es una persona; es una automatización que decide el siguiente paso con base en instrucciones.
+>
+> El método tiene cuatro pasos y está resumido abajo en la diapositiva siguiente: listar las tareas del rol, marcar las repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
 
 **Qué hacer**
 
-- Pide a una persona del público que nombre un cargo de su empresa y escribe en una pizarra sus cinco tareas principales.
-- Pregunta cuáles son repetitivas y con reglas claras: esas son las primeras candidatas.
+- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; lo trabajan en «Tu caso» o en casa con la hoja mapeo_roles_a_ia.md.
+- Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
 
 **Ojo**
 
 - Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
 - Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
 - Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
-- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren.
+- Ejemplos de categorías con productos reales de voz para agendar citas (según una guía de CloudTalk de julio de 2026, que es de un proveedor y no es neutral): Smith.ai, Retell AI, Bland AI, Vapi. Menciónalos solo como ejemplos y verifica disponibilidad y precio antes del taller.
+- Datos personales en Colombia: la Ley 1581 de 2012 exige autorización previa, expresa e informada del titular para tratar sus datos, y la Superintendencia de Industria y Comercio (SIC) ha dicho que aplica también a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias; no es asesoría legal: confirma con el texto de la SIC o con un abogado.
+- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren. La columna «A futuro cercano» es expectativa, no hecho.
 
 **Puente:** «Veamos los mismos pasos en otros cargos comunes.»
 
 ---
 
-## Diapositiva 21 · Roles comunes: qué se apoya hoy en IA (2 min)
+## Diapositiva 24 · Roles comunes: qué se apoya hoy en IA (2 min)
 
 **En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
 
@@ -542,11 +646,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Fíjense en el patrón: la IA toma la parte repetitiva y con reglas; la persona conserva el criterio, el trato y la responsabilidad. Cuánto se puede automatizar en un cargo concreto lo dice su lista de tareas, no su nombre.
 >
-> Para esta semana: escojan un cargo de su empresa, hagan la lista de tareas y marquen cuáles son repetitivas. Hay una hoja de trabajo para eso (mapeo_roles_a_ia.md).
+> Para llevarlo a la práctica, los cuatro pasos: uno, listar las tareas del cargo; dos, marcar cuáles son repetitivas y con reglas claras; tres, elegir una herramienta por tarea y quién revisa; cuatro, probar con una sola tarea durante dos semanas y medir tiempo y errores. La hoja mapeo_roles_a_ia.md trae la plantilla.
 
 **Qué hacer**
 
-- Reparte la hoja de mapeo de roles o pídeles que dibujen tres columnas: tarea, repetitiva sí o no, herramienta.
+- Muestra los cuatro pasos de la franja inferior y pide que escojan un cargo para «Tu caso».
 - Si hay poco tiempo, que lo hagan en casa y compartan el resultado.
 
 **Ojo**
@@ -554,12 +658,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Las tareas son ejemplos comunes, no una medición de la empresa de nadie.
 - Para cada tarea que se automatice, pregunta quién revisa el resultado y qué pasa si se equivoca: ese costo del error decide cuánto delegar.
 - Evita el tono de alarma: es un ejercicio de análisis de tareas.
+- Antes de automatizar una tarea con datos de clientes: autorización de datos (Ley 1581), y avisar al cliente que habla con una IA es buena práctica (no verifiqué que la ley lo exija).
 
 **Puente:** «Gane quien gane, hay cosas por hacer.»
 
 ---
 
-## Diapositiva 22 · Tres escuelas sobre el futuro de la IA (2 min)
+## Diapositiva 25 · Tres escuelas sobre el futuro de la IA (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -590,7 +695,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 23 · Cómo prepararte para el cambio (2 min)
+## Diapositiva 26 · Cómo prepararte para el cambio (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -620,7 +725,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Cierre: para llevarte a casa (2 min)
+## Diapositiva 27 · Cierre: para llevarte a casa (2 min)
 
 **En pantalla:** «Úsala para adelantar trabajo y revisa lo que importa», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos) y la pregunta «¿Qué vas a probar mañana?».
 
@@ -633,7 +738,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pregunta de salida: «En una frase, ¿qué vas a probar mañana?». Pide una acción concreta y pequeña, de bajo costo de error.
-- Cierra con los tres objetivos, dichos como afirmación: «Ya saben detectar cuándo la IA inventa algo, ponerla a trabajar con instrucciones claras y cuidar sus datos». La hoja final trae las preguntas de retroalimentación.
+- Cierra con los tres objetivos, dichos como afirmación: «Ya saben detectar cuándo la IA genera algo sin respaldo, ponerla a trabajar con instrucciones claras y cuidar sus datos». La hoja final trae las preguntas de retroalimentación.
 
 **Ojo**
 
@@ -643,7 +748,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 25 · Anexo: herramientas por formato (consulta)
+## Diapositiva 28 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

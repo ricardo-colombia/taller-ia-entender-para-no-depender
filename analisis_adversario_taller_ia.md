@@ -272,3 +272,30 @@ La presentación pasa de 25 a **34 diapositivas** (9 nuevas) para explicar *cóm
 | N3 | Con otras semillas la red del pulsador intercambia los papeles de las neuronas o no converge. | El ejemplo usa la semilla 6, reproducible; la guía lo avisa por si alguien lo corre y ve otros números. |
 | N4 | «Aprende patrones» puede sonar a que «entiende». | Cada analogía nueva dice dónde falla; la diapositiva 18 separa lo que leyó de lo que inventa. |
 | N5 | El deck no se ha abierto en PowerPoint ni en Google Slides (solo LibreOffice). | Revisarlo una vez antes del taller. La copia de Drive está desactualizada: se usa solo el archivo del repositorio. |
+
+## 18. Revisión adversaria: diapositivas de roles y tareas (1 dic 2026)
+
+| # | Hallazgo | Qué se hizo |
+| :-- | :-- | :-- |
+| R1 | El método (4 pasos) estaba solo en las notas: el público no podía replicar el ejercicio. | La franja inferior de la segunda diapositiva lo muestra: lista tareas, marca las repetitivas, una herramienta por tarea, prueba una sola. |
+| R2 | 2 minutos por diapositiva no alcanzan para el ejercicio que proponían las notas. | Las notas piden elegir un cargo en silencio y trabajarlo en «Tu caso» o en casa; la franja de «Tu caso» ofrece mapear un cargo. |
+| R3 | «Agente» se usaba sin definirse. | Definido en las notas y en la hoja (con «asistente» y «escalar a una persona»). |
+| R4 | Faltaba el riesgo legal de datos personales (Colombia). | Notas y hoja citan la Ley 1581 de 2012 y la Circular Externa 002 de 2024 de la SIC, marcadas como fuentes secundarias y sin ser asesoría legal. |
+| R5 | Sin ejemplos reales de herramientas, la tabla es abstracta. | La hoja y las notas citan cuatro productos de voz de una guía de proveedor (con la advertencia de que no es neutral). Las diapositivas siguen con categorías. |
+| R6 | «A futuro cercano» se podía leer como promesa. | Las notas lo marcan como expectativa. |
+| R7 | Las tablas se podían leer como «se reemplazan cargos». | La columna «Sigue en la persona», las notas y la hoja dicen que hoy se automatizan tareas, no cargos completos. |
+
+**Pendiente:** verificar productos, precios y la redacción de la Circular antes del taller; revisar las diapositivas en PowerPoint.
+
+
+## 19. Ampliación: «¿Qué es ser inteligente?» (1 dic 2026)
+
+Se agrega la diapositiva 5 en las dos versiones (la completa pasa a 39 y la simple a 26), después de «Seis tareas que ya funcionan».
+
+| # | Riesgo | Mitigación |
+| :-- | :-- | :-- |
+| I1 | Que derive en debate filosófico. | Tres capacidades en pantalla y 3 minutos; las notas dicen que no se entra en coeficiente intelectual ni en filosofía. |
+| I2 | Que «inteligente» sugiera que la IA piensa o siente. | El pie de la diapositiva separa inteligencia de sentir y de ser consciente; las notas piden hablar de tareas y desempeño. |
+| I3 | Citas de memoria (declaración de 1994, Legg y Hutter 2007, «frontera irregular» de 2023). | Marcadas en las notas para confirmar antes del taller. |
+| I4 | Tiempo: se recortó 1 minuto en tres diapositivas de la versión completa (13, 15, 17) y en tres de la simple (5, 6, 11). | Las duraciones quedan en 120 min. |
+| I5 | Cambia la numeración de todas las diapositivas posteriores. | Se actualizaron guiones, notas, guía, analogías y README. Este documento conserva la numeración anterior en las secciones 1 a 18. |

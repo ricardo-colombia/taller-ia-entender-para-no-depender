@@ -2,6 +2,12 @@
 
 Para pasar de la idea a la práctica: un cargo no se reemplaza de una vez; se divide en tareas y cada tarea se evalúa por separado. Esta hoja acompaña las diapositivas «Del rol a las tareas» y «Roles comunes».
 
+## Palabras que van a oír
+
+- **Asistente:** herramienta que responde o redacta cuando alguien se lo pide (un chat).
+- **Agente:** programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas (calendario, correo, hojas de cálculo) dentro de límites que tú fijas. Es una automatización, no una persona.
+- **Escalar a una persona:** regla que hace que el caso pase a alguien cuando la herramienta no puede o no debe resolverlo.
+
 ## Método en cuatro pasos
 
 1. **Lista las tareas del rol.** Pregunta a quien lo hace qué hizo la semana pasada, tarea por tarea. Sirve cualquier lista, aunque sea de diez líneas.
@@ -37,6 +43,18 @@ Para pasar de la idea a la práctica: un cargo no se reemplaza de una vez; se di
 | Recursos humanos | Filtrar hojas de vida, redactar ofertas, responder dudas de políticas | Entrevistas, decisión de contratar |
 | Analista de reportes | Consolidar datos, borradores de informes, gráficos | Qué preguntar, interpretar |
 | Compras / logística | Comparar cotizaciones, resumir contratos, seguimiento de pedidos | Negociar con proveedores, decidir |
+
+## Ejemplos de herramientas (verifica antes de usar)
+
+Una guía de CloudTalk (julio de 2026, de un proveedor, no neutral) menciona como asistentes de voz para agendar citas a Smith.ai, Retell AI, Bland AI y Vapi. Para las demás categorías (chatbot sobre WhatsApp Business, transcripción de reuniones, lectura de facturas) busca opciones vigentes: los nombres y precios cambian cada pocos meses. Pide siempre una prueba con tus propios casos antes de pagar.
+
+## Antes de automatizar una tarea con datos de clientes
+
+- [ ] ¿Tienes autorización de los titulares para tratar sus datos? La Ley 1581 de 2012 exige autorización previa, expresa e informada; la SIC ha dicho que también aplica a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias: confirma con la SIC o con un abogado.
+- [ ] ¿Se le avisa al cliente que habla con una IA? Es buena práctica (no verifiqué que la ley lo exija).
+- [ ] ¿Hay un camino claro para pasar el caso a una persona?
+- [ ] ¿Quién revisa los resultados y con qué frecuencia?
+- [ ] ¿Qué se mide? Tiempo por tarea, errores, quejas.
 
 ## Advertencias
 

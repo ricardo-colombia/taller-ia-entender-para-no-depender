@@ -3,12 +3,12 @@
 Materiales completos para un taller práctico de 2 horas sobre fundamentos de Inteligencia Artificial, pensamiento crítico y aplicaciones reales.
 
 ## Dos versiones
-- **Versión 1 (completa, 36 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
-- **Versión 2 (sencilla, 23 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, revisión en 30 segundos, cuidado de datos, 4 estaciones de 15 minutos, 7 minutos para trabajar con un caso propio y dos diapositivas finales: las tres escuelas sobre el futuro de la IA y qué hacer para prepararse.
+- **Versión 1 (completa, 41 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
+- **Versión 2 (sencilla, 28 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, cómo pedir mejor (iterar y cuatro técnicas), revisión en 30 segundos, cuidado de datos, 4 estaciones de 15 minutos, 7 minutos para trabajar con un caso propio y dos diapositivas finales: las tres escuelas sobre el futuro de la IA y qué hacer para prepararse.
 
 ## Contenido del repositorio
 - **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 (41 min de lo básico, pausa de 5, 74 min de práctica y cierre). Usa las mismas hojas de trabajo; en la versión 2 cada estación dura 15 minutos (1 leer, 11 hacer, 3 compartir).
-- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 36 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
+- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 41 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
 - **`analogias_para_explicar_ia.md`**: Analogías de la naturaleza y la vida diaria para explicar cada concepto sin matemáticas (río, agua en la montaña, refranes, espejismo…), con qué se corresponde con qué y dónde falla cada una.
@@ -17,7 +17,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **`mapa_practica_teoria_ia.md`**: Documento base con las 6 capacidades reales, los 6 principios *high-level* y el método de 4 pasos para pedir y auditar.
 - **`mapeo_roles_a_ia.md`**: Hoja de trabajo para dividir un cargo en tareas, clasificarlas y asignar una categoría de herramienta de IA; incluye el ejemplo de secretaría y otros roles comunes.
 - **`conversiones_ia_modalidades.md`**: Mapa de herramientas según formato de entrada y salida (Audio, Imagen, 3D y Texto).
-- **`ejemplos/`**: Material de los casos (la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat) y `red_neuronal_luz.py`, que reproduce los números reales de las diapositivas 9 a 11.
+- **`ejemplos/`**: Material de los casos (la factura ficticia de la estación 3 en imagen, para fotografiarla o subirla al chat) y `red_neuronal_luz.py`, que reproduce los números reales de las diapositivas 10 a 12.
 - **`archivo/`**: Versiones anteriores, que no deben proyectarse (la presentación web de 16 diapositivas).
 
 ## Cómo usar la presentación en Google Slides
@@ -26,7 +26,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Parte 1 (57 min, diapositivas 1–24):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
-- **Pausa (5 min, diapositiva 25).**
-- **Parte 2 (58 min, diapositivas 26–37):** instrucción de 4 partes, revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, dos diapositivas para mapear cargos a tareas y herramientas de IA (`mapeo_roles_a_ia.md`), las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
-- **Anexo (diapositiva 36):** herramientas por formato, para consulta.
+- **Parte 1 (53 min, diapositivas 1–25):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, qué significa ser inteligente, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Pausa (5 min, diapositiva 26).**
+- **Parte 2 (62 min, diapositivas 27–40):** instrucción de 4 partes, dos diapositivas sobre cómo pedir mejor (iterar por versiones y cuatro técnicas, basadas en el tutorial de prompting de la Semana 7 de MAIA), revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, dos diapositivas para mapear cargos a tareas y herramientas de IA (`mapeo_roles_a_ia.md`), las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
+- **Anexo (diapositiva 41):** herramientas por formato, para consulta.
