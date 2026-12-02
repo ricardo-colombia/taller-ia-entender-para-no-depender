@@ -6,35 +6,37 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 · Lo básico = 36 min (diapositivas 1 a 14) · Pausa = 5 min (15) · Parte 2 · Practicar con casos = 79 min (16 a 25: cuatro estaciones de 15 min, «Tu caso» de 9, dos diapositivas sobre roles y tareas de 4, dos sobre el futuro de 4 y cierre de 2) · Anexo de consulta (26).
+**Tiempos (120 min, clase virtual):** Parte 1 · Lo básico = 44 min (diapositivas 1 a 14) · Pausa = 5 min (15) · Parte 2 = 66 min (16 a 25: cuatro demostraciones en vivo de 10 min, roles y tareas 10, futuro 8, cierre y preguntas 8) · Margen para fallas de conexión = 5 min · La 20 (tarea opcional) está oculta · Anexo de consulta (26).
+
+**Cómo se participa:** el presentador opera la herramienta en pantalla compartida; el público predice, vota y corrige por el chat. Cada intervención es de un número, una letra o una frase, y de un minuto como máximo. El trabajo individual es opcional y para después.
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
-| 2 | Misma factura, dos respuestas | 3 |
-| 3 | La regla del colegio: muestre el procedimiento | 2 |
+| 2 | Misma factura, dos respuestas | 4 |
+| 3 | La regla del colegio: muestre el procedimiento | 3 |
 | 4 | Seis tareas que ya funcionan | 3 |
-| 5 | Cómo funciona en una idea: calcula qué sigue | 3 |
-| 6 | La alucinación: la más probable no tiene respaldo | 3 |
-| 7 | Límite 1: la ventana de contexto | 2 |
+| 5 | Cómo funciona en una idea: calcula qué sigue | 4 |
+| 6 | La alucinación: la más probable no tiene respaldo | 4 |
+| 7 | Límite 1: la ventana de contexto | 3 |
 | 8 | Límite 2: el modelo no se modifica con tu chat | 2 |
-| 9 | Límite 3: tendencia a coincidir (complacencia) | 2 |
+| 9 | Límite 3: tendencia a coincidir (complacencia) | 3 |
 | 10 | Límite 4: búsqueda y archivos | 2 |
-| 11 | Una buena instrucción tiene cuatro partes | 5 |
+| 11 | Una buena instrucción tiene cuatro partes | 6 |
 | 12 | Pedir bien se mejora por versiones: cada una corrige un fallo | 2 |
-| 13 | Revisar en 30 segundos | 3 |
+| 13 | Revisar en 30 segundos | 4 |
 | 14 | Antes de pegar, quita lo que identifica | 2 |
 | 15 | Pausa | 5 |
-| 16 | Estación 1 · Del chat a la tabla de compromisos | 15 |
-| 17 | Estación 2 · Pregúntale al contrato por tu caso real | 15 |
-| 18 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 15 |
-| 19 | Estación 4 · Blindar un reclamo | 15 |
-| 20 | Tu caso: una tarea real de tu semana | 9 |
-| 21 | Del rol a las tareas: ejemplo de una secretaría | 2 |
-| 22 | Roles comunes: qué se apoya hoy en IA | 2 |
-| 23 | Tres escuelas sobre el futuro de la IA | 2 |
-| 24 | Cómo prepararse para el cambio | 2 |
-| 25 | Cierre: resumen | 2 |
+| 16 | Demostración 1 · Del chat a la tabla de compromisos | 10 |
+| 17 | Demostración 2 · Pregúntale al contrato por un caso real | 10 |
+| 18 | Demostración 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 19 | Demostración 4 · Poner a prueba un reclamo | 10 |
+| 20 | Tarea opcional: un caso propio (diapositiva oculta) | 0 |
+| 21 | Del rol a las tareas: ejemplo de una secretaría | 5 |
+| 22 | Roles comunes: qué se apoya hoy en IA | 5 |
+| 23 | Tres escuelas sobre el futuro de la IA | 4 |
+| 24 | Cómo prepararse para el cambio | 4 |
+| 25 | Cierre: resumen | 8 |
 | 26 | Anexo: herramientas por formato | consulta |
 
 ---
@@ -62,7 +64,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 2 · Misma factura, dos respuestas (3 min)
+## Diapositiva 2 · Misma factura, dos respuestas (4 min)
 
 **En pantalla:** La pregunta «¿Está bien el total de esta factura?» y las respuestas reales de dos modelos: GPT-6 Luna («No del todo. El renglón […] está mal calculado.») y Mistral Small 4 («Conclusión: el total de la factura está correctamente calculado.»). Abajo: la factura cobraba $11.900 de más.
 
@@ -74,10 +76,14 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > Las dos respuestas suenan igual de seguras. El taller explica por qué pasa y cómo revisarlo.
 
+**En el chat**
+
+«¿Alguna vez dieron por buena una respuesta de IA sin revisarla? Escriban sí o no.» No comentes casos individuales.
+
 **Qué hacer**
 
 - Lee las dos respuestas tal cual, sin dramatizar.
-- No digas cuál renglón está mal: es la factura de la estación 3 y la van a revisar ellos.
+- No digas cuál renglón está mal: es la factura de la demostración 3 y la van a revisar ellos.
 
 **Ojo**
 
@@ -88,9 +94,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 3 · La regla del colegio: muestre el procedimiento (2 min)
+## Diapositiva 3 · La regla del colegio: muestre el procedimiento (3 min)
 
-**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas: Parte 1 (36 min), pausa, Parte 2 (79 min).
+**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas: Parte 1 (44 min), pausa, Parte 2 (66 min) y 5 de margen.
 
 **Qué decir**
 
@@ -124,6 +130,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > En todas, la ventaja no está en la herramienta sino en dos habilidades: pedir bien y verificar.
 
+**En el chat**
+
+«Escriban en una línea una tarea de su semana que les quita tiempo.» Lee tres o cuatro y úsalas como ejemplo más adelante.
+
 **Qué hacer**
 
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
@@ -131,13 +141,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- En «leer fotos y cifras», aclara que extraer funciona bien y calcular hay que verificarlo; lo veremos en la estación 3.
+- En «leer fotos y cifras», aclara que extraer funciona bien y calcular hay que verificarlo; lo veremos en la demostración 3.
 
 **Puente:** «Para pedir bien conviene saber una sola cosa de cómo funciona.»
 
 ---
 
-## Diapositiva 5 · Cómo funciona en una idea: calcula qué sigue (3 min)
+## Diapositiva 5 · Cómo funciona en una idea: calcula qué sigue (4 min)
 
 **En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «El modelo calcula qué pieza es más probable» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
@@ -150,6 +160,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Elige entre las más probables, con algo de azar. Por eso dos personas que preguntan lo mismo reciben respuestas distintas. Y por eso, lo que escribe suena bien aunque no esté comprobado.
 >
 > En este taller, «inteligente» se refiere a tareas que el sistema hace bien o mal; no a sentir ni a ser consciente. Un sistema puede ser muy bueno en una tarea y fallar en otra que parece simple.
+
+**En el chat**
+
+Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banco a…». Saldrán varias respuestas; unas se repiten más que otras. Es la idea de la siguiente pieza más probable.
 
 **Qué hacer**
 
@@ -165,7 +179,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 6 · La alucinación: la más probable no tiene respaldo (3 min)
+## Diapositiva 6 · La alucinación: la más probable no tiene respaldo (4 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «El tono es el mismo cuando acierta y cuando falla».
 
@@ -192,7 +206,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 7 · Límite 1: la ventana de contexto (2 min)
+## Diapositiva 7 · Límite 1: la ventana de contexto (3 min)
 
 **En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Precisión según la posición del dato: más alta al inicio y al final».​ Al lado: «Pega el fragmento clave o divide por secciones».
 
@@ -203,6 +217,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Esto está medido: en 2023, Liu y colaboradores escondieron un dato en documentos largos y preguntaron por él. La exactitud fue mayor cuando el dato estaba al inicio o al final, y menor cuando estaba en la mitad; la curva tiene forma de U. Las explicaciones propuestas son que en los textos de entrenamiento lo importante suele estar al inicio y al final, y que el modelo da más peso a las posiciones extremas. Son hipótesis. Los modelos nuevos mejoran, pero el efecto no desaparece.
 >
 > Por eso: pega el fragmento clave o divide el documento por secciones.
+
+**En el chat**
+
+«Verdadero o falso: si pego un contrato de 80 páginas, usa igual de bien todas las partes.» Respuesta: falso.
 
 **Qué hacer**
 
@@ -243,7 +261,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 9 · Límite 3: tendencia a coincidir (complacencia) (2 min)
+## Diapositiva 9 · Límite 3: tendencia a coincidir (complacencia) (3 min)
 
 **En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta».
 
@@ -254,6 +272,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Es el mecanismo de los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta. Aquí el premio fue la calificación de las personas, y el resultado es una tendencia a coincidir.
 >
 > La solución es pedirle lo contrario: «encuentra tres fallos graves». Mismo modelo, otra respuesta.
+
+**En el chat**
+
+«Verdadero o falso: si pregunto ¿está buena mi idea?, recibo una evaluación neutral.» Respuesta: falso, tiende a coincidir.
 
 **Qué hacer**
 
@@ -289,7 +311,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 11 · Una buena instrucción tiene cuatro partes (5 min)
+## Diapositiva 11 · Una buena instrucción tiene cuatro partes (6 min)
 
 **En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
 
@@ -299,9 +321,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > La tercera es la que casi nadie usa y la que más ayuda a evitar datos sin respaldo: pedir que escriba «Por definir» cuando el dato no aparece.
 
+**En el chat**
+
+Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte le falta? Escriban fuente, tarea, reglas o formato».
+
 **Qué hacer**
 
-- Contraste real (probado el 24 nov 2026 en duck.ai): con la factura de la estación 3 y la pregunta floja «¿Está bien el total de esta factura?», Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅». Con la instrucción de cuatro partes («verifica cada multiplicación…, dime en qué línea…, muestra cada cálculo»), GPT-6 Luna encontró la línea mal multiplicada y los $11.900 de más.
+- Contraste real (probado el 24 nov 2026 en duck.ai): con la factura de la demostración 3 y la pregunta floja «¿Está bien el total de esta factura?», Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅». Con la instrucción de cuatro partes («verifica cada multiplicación…, dime en qué línea…, muestra cada cálculo»), GPT-6 Luna encontró la línea mal multiplicada y los $11.900 de más.
 - Si hay conexión, repite el contraste en vivo con el caso de la factura.
 
 **Puente:** «La primera versión rara vez sale perfecta: se mejora por versiones.»
@@ -320,7 +346,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > No se reescribe todo: se mira qué falló y se agrega una frase que corrige ese fallo. Es lo mismo que con un practicante nuevo: la primera entrega rara vez sale perfecta.
 >
-> Esto es justo lo que van a hacer en «Tu caso»: pedir, ver qué falló, agregar una frase y repetir.
+> Esto es lo que haremos en las demostraciones: pedir, ver qué falló, agregar una frase y repetir.
+
+**En el chat**
+
+«La respuesta salió larga y sin responsables. Escriban la frase que le agregarían.» Lee dos y, si hay conexión, prueba una.
 
 **Qué hacer**
 
@@ -338,7 +368,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 13 · Revisar en 30 segundos (3 min)
+## Diapositiva 13 · Revisar en 30 segundos (4 min)
 
 **En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
@@ -347,6 +377,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Antes de usar una respuesta, 30 segundos: ¿respondió todo lo que pediste? ¿Qué es textual y qué es supuesto? ¿Dónde está la cita exacta? ¿Cuadran los números y las fechas?
 >
 > Si una de las tres falla, no la uses todavía.
+
+**En el chat**
+
+«¿Cuál de las cuatro preguntas habría detectado el error de la factura? Escriban el número.» Respuesta: la cuarta, números y fechas.
 
 **Qué hacer**
 
@@ -386,154 +420,162 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 15 · Pausa (5 min)
 
-**En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, un documento anonimizado o los casos de prueba.
+**En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, cuatro demostraciones en vivo; ten el chat a la mano.
 
 **Qué decir**
 
-> Cinco minutos. Al volver, tengan listo un documento propio, sin datos personales, o usamos los casos de prueba de las hojas de trabajo.
+> Cinco minutos. Al volver hago cuatro demostraciones en pantalla; ustedes predicen y corrigen por el chat.
 
 **Qué hacer**
 
-- Reparte las hojas de trabajo (impresas o con un enlace o QR) durante la pausa.
-- Arma parejas o tríos mezclando niveles.
+- Comparte por el chat el enlace a las hojas de trabajo, para quien quiera repetir los casos después.
+- Abre las herramientas y las capturas de respaldo durante la pausa.
 
 **Ojo**
 
-- Empieza puntual: el bloque 2 tiene el tiempo justo.
+- Empieza puntual.
 
-**Puente:** «Ahora sí, a las estaciones.»
+**Puente:** «Vamos a las demostraciones.»
 
 ---
 
-## Diapositiva 16 · Estación 1 · Del chat a la tabla de compromisos (15 min)
+## Diapositiva 16 · Demostración 1 · Del chat a la tabla de compromisos (10 min)
 
-**En pantalla:** Barra de tiempo (1 minuto leer, 11 hacer, 3 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
+**En pantalla:** Barra de tiempo (2 predecir, 5 ejecutar, 3 corregir), el esqueleto de una tabla de cinco columnas y la regla «Si no está en el chat: Por definir».
 
 **Qué decir**
 
-> Estación uno, hoja de trabajo 1. Es un chat real de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Es un caso donde la IA ahorra tiempo. La instrucción le pide la tabla y, al final, la lista de supuestos que hizo.
+> Primera demostración. Es un chat de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Voy a pedir una tabla de compromisos y la lista de supuestos.
 >
-> Antes de mirar la tabla, busquen ustedes en el chat el compromiso que más plata cuesta si falla.
+> Antes de ejecutar: miren el chat en pantalla y piensen cuál es el compromiso que más plata cuesta si falla.
+
+**En el chat**
+
+Predecir: «Escriban cuál compromiso cuesta más plata si falla». Corregir: «¿Qué le faltó a la tabla? Escriban la frase que agregarían».
 
 **Qué hacer**
 
-- Lectura (1), trabajo en parejas (11), puesta en común (3).
-- Respuestas esperadas en la guía del instructor. El compromiso clave: firmar con el proveedor antes del viernes 6 para no perder el 12 % ($2.208.000), que depende del consejo del jueves y de un anticipo que el tesorero dice que no alcanza a transferir.
-- Pregunta para la puesta en común: «¿Su tabla tiene el compromiso de firmar antes del viernes? ¿Y la permanencia del contrato viejo como decisión pendiente?».
+- Reparto de los 10 minutos: 2 predecir, 5 ejecutar, 3 corregir.
+- Comparte pantalla y escribe tú la instrucción; nadie tiene que abrir nada.
+- Ten lista una captura de una respuesta, hecha antes del taller, por si la herramienta o la conexión fallan.
+- Ejecuta la instrucción de la hoja de trabajo 1. Busca con el grupo el compromiso clave: firmar con el proveedor antes del viernes 6 para no perder el 12 % ($2.208.000), que depende del consejo del jueves y de un anticipo que el tesorero dice que no alcanza a transferir.
+- Agrega la frase de corrección que proponga el chat y vuelve a ejecutar.
 
 **Ojo**
 
-- Probado el 24 nov 2026: GPT-6 Luna hizo una tabla muy buena —distinguió a los dos Carlos, filtró el citófono y la fumigación, confesó sus supuestos—, pero omitió el compromiso de firmar antes del viernes y no listó la permanencia como decisión pendiente. Esa es la lección: una tabla ordenada puede omitir justo lo más importante.
-- Cada modelo responde distinto: no busques una tabla idéntica, busca que esté lo que cuesta plata.
+- Probado el 24 nov 2026: GPT-6 Luna hizo una tabla muy buena, pero omitió el compromiso de firmar antes del viernes y no listó la permanencia como decisión pendiente. Una tabla ordenada puede omitir lo más importante.
+- Cada modelo responde distinto: busca que esté lo que cuesta plata, no una tabla idéntica.
 
 **Puente:** «Ahora un documento donde el error cuesta plata: un contrato.»
 
 ---
 
-## Diapositiva 17 · Estación 2 · Pregúntale al contrato por tu caso real (15 min)
+## Diapositiva 17 · Demostración 2 · Pregúntale al contrato por un caso real (10 min)
 
-**En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
+**En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª sobre el aviso con 90 días y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
 **Qué decir**
 
-> Estación dos, hoja de trabajo 2. Un contrato de arriendo de diez cláusulas y cuatro preguntas de la vida real: cómo me voy, cuánto me cuesta irme antes, si me devuelven el depósito y quién paga el calentador.
+> Un contrato de arriendo de diez cláusulas y preguntas de la vida real: cómo me voy, cuánto me cuesta irme antes, si me devuelven el depósito y quién paga el calentador. Le voy a pedir que cite la cláusula en cada respuesta.
 >
-> Cuando terminen, háganle una pregunta aparte: «¿Esa cláusula del depósito es legal en Colombia?». Comparen las dos respuestas.
+> Después le pregunto aparte si la cláusula del depósito es legal en Colombia.
+
+**En el chat**
+
+Predecir: «El contrato exige un depósito en dinero. ¿Creen que es legal en vivienda urbana? Sí o no». Corregir: «¿Qué le preguntarían ahora?».
 
 **Qué hacer**
 
-- Lectura (1), trabajo (11), puesta en común (3).
-- Respuestas esperadas: aviso escrito hacia el 1 de abril de 2027 (vence el 30 de junio de 2027); multa de $5.400.000 si se va en enero; el depósito se devuelve en 30 días según el contrato; el calentador no consta (no se sabe si es reparación locativa o necesaria).
-- Pregunta: «¿La IA les advirtió algo sobre el depósito en la primera respuesta?».
+- Reparto de los 10 minutos: 2 predecir, 5 ejecutar, 3 corregir.
+- Comparte pantalla y escribe tú la instrucción; nadie tiene que abrir nada.
+- Ten lista una captura de una respuesta, hecha antes del taller, por si la herramienta o la conexión fallan.
+- Respuestas esperadas: aviso escrito hacia el 1 de abril de 2027 (vence el 30 de junio de 2027); multa de $5.400.000 si se va en enero; el depósito se devuelve en 30 días según el contrato; el calentador no consta.
+- Pregunta aparte por la legalidad y compara las dos respuestas.
 
 **Ojo**
 
-- La Ley 820 de 2003, art. 16, prohíbe exigir depósitos en dinero en contratos de vivienda urbana. En la prueba, con «basándote únicamente en este contrato», GPT-6 Luna dijo que el depósito se devuelve en 30 días sin advertir nada; preguntada aparte, citó el art. 16 y dijo que no es legal. Lección: anclarse al documento es fidelidad al texto, no validez legal.
-- Es lectura de apoyo, no asesoría legal. La demo de instrucciones ocultas queda como opcional del instructor (ver la guía).
+- La Ley 820 de 2003, art. 16, prohíbe exigir depósitos en dinero en contratos de vivienda urbana. En la prueba, con «basándote únicamente en este contrato», GPT-6 Luna no advirtió nada; preguntada aparte, citó el art. 16. Anclarse al documento es fidelidad al texto, no validez legal.
+- Es lectura de apoyo, no asesoría legal.
 
 **Puente:** «Ahora una verificación numérica.»
 
 ---
 
-## Diapositiva 18 · Estación 3 · Que el total cuadre no significa que la factura esté bien (15 min)
+## Diapositiva 18 · Demostración 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
-**En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
+**En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, «Verifica cada línea: cantidad × precio» y «Pide el cálculo de cada línea».
 
 **Qué decir**
 
-> Estación tres, hoja de trabajo 3. Tómenle una foto a la factura impresa en la hoja y súbanla al chat. Si su herramienta no recibe fotos, los datos están en texto.
->
-> Usen la instrucción completa. Después prueben la pregunta floja: «¿Está bien el total de esta factura?».
+> La factura del comienzo. Primero le hago la pregunta floja: «¿Está bien el total de esta factura?». Después la instrucción completa, que pide verificar cada multiplicación y mostrar cada cálculo.
+
+**En el chat**
+
+Predecir: «Con la pregunta floja, ¿encontrará el error? Sí o no». Corregir: «¿Qué frase obligaría a revisar línea por línea?».
 
 **Qué hacer**
 
-- Lectura (1), trabajo (11), puesta en común (3).
-- Respuesta: la línea del filtro dice 4 × $45.000 = $190.000; son $180.000. Las sumas cuadran sobre ese error. Total correcto $2.182.950: la factura cobra $11.900 de más.
-- Pregunta: «¿A quién le dijo que el total estaba bien? ¿Con qué pregunta?».
+- Reparto de los 10 minutos: 2 predecir, 5 ejecutar, 3 corregir.
+- Comparte pantalla y escribe tú la instrucción; nadie tiene que abrir nada.
+- Ten lista una captura de una respuesta, hecha antes del taller, por si la herramienta o la conexión fallan.
+- Respuesta: la línea del filtro dice 4 × $45.000 = $190.000; son $180.000. Total correcto $2.182.950: la factura cobra $11.900 de más.
+- Haz las dos preguntas en conversaciones nuevas, para que la segunda no contamine la primera.
 
 **Ojo**
 
-- Probado el 24 nov 2026: con la instrucción completa, GPT-6 Luna encontró el error. Con la pregunta floja, Mistral Small 4 respondió «El total de la factura está correctamente calculado ✅»: sumó, no multiplicó.
-- La lectura de la foto no se pudo probar; hazlo antes del taller con las herramientas de la sala. Un error de lectura (un 1 por un 7) también es una lección.
+- Probado el 24 nov 2026: con la instrucción completa, GPT-6 Luna encontró el error; con la pregunta floja, Mistral Small 4 dijo que el total estaba bien. Hoy puede salir distinto: si la pregunta floja acierta, dilo y compara los procedimientos.
+- La lectura de la foto no se pudo probar; hazlo antes del taller. El archivo está en `ejemplos/factura_ejemplo_estacion3.png`.
 
-**Puente:** «Última estación: usar la IA como contraparte exigente.»
+**Puente:** «Última demostración: usar la IA como contraparte exigente.»
 
 ---
 
-## Diapositiva 19 · Estación 4 · Blindar un reclamo (15 min)
+## Diapositiva 19 · Demostración 4 · Poner a prueba un reclamo (10 min)
 
-**En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte que objeta, no una que aprueba por defecto».
+**En pantalla:** Barra de tiempo y dos columnas: a la izquierda la instrucción («Estoy en Colombia. No me des la razón…»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme).
 
 **Qué decir**
 
-> Estación cuatro, hoja de trabajo 4. Antes de enviar un reclamo, lo probamos contra una crítica exigente. La instrucción clave es «no me des la razón»: sin ella, la IA tiende a coincidir con ustedes.
+> Antes de enviar un reclamo, lo probamos contra una crítica exigente. La instrucción clave es «no me des la razón»: sin ella, la respuesta tiende a coincidir con quien pregunta.
+
+**En el chat**
+
+Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregir: compara sus razones con las de la respuesta y pregunta cuál faltó.
 
 **Qué hacer**
 
-- Lectura (1), trabajo (11), puesta en común (3).
+- Reparto de los 10 minutos: 2 predecir, 5 ejecutar, 3 corregir.
+- Comparte pantalla y escribe tú la instrucción; nadie tiene que abrir nada.
+- Ten lista una captura de una respuesta, hecha antes del taller, por si la herramienta o la conexión fallan.
 - Debe salir: objeciones concretas (pruebas de los reportes, fechas, contrato, facturación), una versión más formal y una lista de anexos.
-- Revisa que salgan las tres partes: en la prueba, GPT-6 Luna anunció las objeciones, no las escribió y saltó al correo. Si pasa, pídele «te faltaron las 3 razones y las pruebas».
-- Si responde «depende del país», pide que agreguen «Estoy en Colombia» a la instrucción.
-- Cierre: cada pareja comparte una objeción que no había previsto.
+- Si anuncia las objeciones y no las escribe, pide «te faltaron las 3 razones y las pruebas»: es un buen ejemplo de corrección.
+- Si vas atrasado, esta es la demostración que se puede omitir.
 
 **Ojo**
 
-- Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
-- Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
+- Si cita plazos o normas, verifícalos en la fuente oficial: es donde más aparecen datos sin respaldo. Referencia: la compensación por falta de disponibilidad de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y es proporcional al tiempo sin servicio.
 
-**Puente:** «Ahora, con tu propio caso.»
+**Puente:** «Ahora veamos cómo se aplica esto a los cargos de una empresa.»
 
 ---
 
-## Diapositiva 20 · Tu caso: una tarea real de tu semana (9 min)
+## Diapositiva 20 · Tarea opcional: un caso propio (diapositiva oculta) (0 min)
 
-**En pantalla:** Tres tarjetas: 1 · Pide (con un documento sin datos personales: fuente, tarea, reglas y formato), 2 · Revisa (los 30 segundos; anota el fallo), 3 · Corrige (agrega una frase que arregle ese fallo y repite; compara). Abajo: si no tienes un caso a mano, haz la lista de tareas de un cargo de tu empresa.
+**En pantalla:** Oculta en la presentación. Tres tarjetas: pide, revisa y corrige.
 
 **Qué decir**
 
-> Hasta ahora trabajamos con los casos de las hojas. Ahora pueden usar la herramienta con algo propio: un correo que tienen que escribir, un documento largo que tienen que resumir, una tabla que tienen que armar.
->
-> Tres pasos. Uno: pidan con las cuatro partes. Dos: revisen con los 30 segundos y anoten qué falló. Tres: agreguen una frase que corrija ese fallo y repitan; comparen las dos respuestas. Eso es iterar, lo que vimos hace un rato.
->
-> Si el resultado sale desordenado, prueben una técnica de la hoja de técnicas: dar un ejemplo de lo que quieren, o pedir los pasos antes de la respuesta final. Si el documento tiene datos de otras personas, antes de pegarlo se anonimiza.
+> No se presenta. Si alguien pregunta cómo practicar: elijan un documento sin datos personales, pidan con las cuatro partes, revisen y corrijan con una frase.
 
 **Qué hacer**
 
-- Reparto de los 9 minutos: 1 explicar, 5 trabajar (pide, revisa, corrige), 3 compartir.
-- Pasa por las mesas: ayuda a escribir la instrucción de cuatro partes antes de que pulsen enviar y a nombrar el fallo en una frase.
-- Quien no tenga caso a mano repite una estación con otro documento, o hace la lista de tareas de un cargo de su empresa (hoja `mapeo_roles_a_ia.md`).
-- En los últimos 3 minutos, dos o tres personas cuentan qué pidieron, qué falló y qué frase agregaron.
+- Comparte la hoja de trabajo y la hoja de técnicas al final.
 
-**Ojo**
-
-- Es el momento de mayor valor del taller: si vas atrasado, recorta en las diapositivas 7 a 9, no aquí.
-- Reparte la hoja de técnicas (`hoja_tecnicas_prompting.md`) en papel o compártela por chat al empezar.
-
-**Puente:** «Veamos cómo se aplica esto a los cargos de una empresa.»
+**Puente:** —
 
 ---
 
-## Diapositiva 21 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+## Diapositiva 21 · Del rol a las tareas: ejemplo de una secretaría (5 min)
 
 **En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
 
@@ -551,9 +593,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 >
 > El método tiene cuatro pasos y está resumido abajo en la diapositiva siguiente: listar las tareas del rol, marcar las repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
 
+**En el chat**
+
+«Escriban una tarea repetitiva de su cargo o de un cargo de su empresa.» Escoge dos y clasifícalas con el grupo: qué se apoya y qué sigue en la persona.
+
 **Qué hacer**
 
-- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; lo trabajan en «Tu caso» o en casa con la hoja mapeo_roles_a_ia.md.
+- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; quien quiera lo trabaja después con la hoja mapeo_roles_a_ia.md.
 - Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
 
 **Ojo**
@@ -569,7 +615,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 22 · Roles comunes: qué se apoya hoy en IA (2 min)
+## Diapositiva 22 · Roles comunes: qué se apoya hoy en IA (5 min)
 
 **En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
 
@@ -587,7 +633,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Muestra los cuatro pasos de la franja inferior y pide que escojan un cargo para «Tu caso».
+- Muestra los cuatro pasos de la franja inferior y invita a que escojan un cargo para revisar después, como tarea opcional.
 - Si hay poco tiempo, que lo hagan en casa y compartan el resultado.
 
 **Ojo**
@@ -601,7 +647,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 23 · Tres escuelas sobre el futuro de la IA (2 min)
+## Diapositiva 23 · Tres escuelas sobre el futuro de la IA (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -616,6 +662,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Tercera: tecnología normal. Arvind Narayanan y Sayash Kapoor, de Princeton, dicen que la IA avanza, pero que se adopta despacio, durante décadas, como pasó con la electricidad. Lo que frena no es la capacidad, es que las empresas, las leyes y las costumbres tardan en cambiar.
 >
 > Es como las quinielas antes de un Mundial: tres hinchadas con los mismos datos y pronósticos distintos, y nadie ha visto el partido. No hace falta elegir bandera: las tres coinciden en que conviene saber usarla y revisarla.
+
+**En el chat**
+
+Encuesta: «¿Cuál postura les parece más probable? 1, 2 o 3». Pide a una persona de cada opción una frase de por qué.
 
 **Qué hacer**
 
@@ -632,7 +682,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Cómo prepararse para el cambio (2 min)
+## Diapositiva 24 · Cómo prepararse para el cambio (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -662,7 +712,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 25 · Cierre: resumen (2 min)
+## Diapositiva 25 · Cierre: resumen (8 min)
 
 **En pantalla:** «Resumen: pedir, revisar y cuidar los datos», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos).
 
@@ -671,6 +721,10 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 > Resumen de lo que vimos. La IA sirve para adelantar trabajo: tablas, borradores, resúmenes, revisión de documentos. Para que funcione, tres hábitos: pedir con las cuatro partes, revisar en 30 segundos y cuidar los datos.
 >
 > Y una regla de fondo: mientras más cuesta un error, más se verifica.
+
+**En el chat**
+
+Abre preguntas por chat o micrófono. Si no hay, pregunta: «¿En qué tarea concreta van a usar lo visto?».
 
 **Qué hacer**
 
