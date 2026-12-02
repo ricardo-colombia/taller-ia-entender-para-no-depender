@@ -244,9 +244,9 @@ Cada pregunta que no puedas responder es una razón para verificar más.
 - **Bajo costo de error** (borradores, ideas, estructuras): itera rápido.
 - **Alto costo de error** (impuestos, contratos, salud, decisiones legales): la IA arma el borrador; tú verificas y decides.
 
-### Mi compromiso
+### Siguiente paso
 
-Lo primero que voy a probar mañana: ______________________________________________
+Tarea en la que voy a usar lo visto: ______________________________________________
 
 ### Tres preguntas para mejorar el taller
 

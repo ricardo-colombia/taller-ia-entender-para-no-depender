@@ -48,8 +48,8 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 36 | Del rol a las tareas: ejemplo de una secretaría | 2 |
 | 37 | Roles comunes: qué se apoya hoy en IA | 2 |
 | 38 | Tres escuelas sobre el futuro de la IA | 2 |
-| 39 | Cómo prepararte para el cambio | 3 |
-| 40 | Cierre: para llevarte a casa | 2 |
+| 39 | Cómo prepararse para el cambio | 3 |
+| 40 | Cierre: resumen | 2 |
 | 41 | Anexo: herramientas por formato | consulta |
 
 ---
@@ -1061,19 +1061,19 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 39 · Cómo prepararte para el cambio (3 min)
+## Diapositiva 39 · Cómo prepararse para el cambio (3 min)
 
-**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Sigue sin ruido (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
+**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
 **Qué decir**
 
-> Gane la escuela que gane, hay cosas que se pueden hacer desde esta semana.
+> Con cualquiera de las tres posturas hay cosas que se pueden hacer.
 >
 > Una: practicar cada semana. Una tarea real con IA, aunque sea pequeña, y anotar qué funcionó y qué tuvieron que corregir. Ese registro vale más que cualquier curso.
 >
 > Dos: reforzar lo que no se delega. El criterio del oficio, verificar y responder por el resultado. La IA adelanta el borrador; la firma sigue siendo de ustedes.
 >
-> Tres: seguir el tema sin ruido. Una o dos fuentes confiables y quince minutos al mes. Las herramientas cambian cada pocos meses; los hábitos de revisión, no.
+> Tres: informarse. Una o dos fuentes confiables y quince minutos al mes. Las herramientas cambian cada pocos meses, así que conviene revisar de nuevo cada cierto tiempo.
 >
 > Y un truco: cada tres meses repitan la misma tarea con la herramienta nueva y comparen. Así ven el cambio con sus propios casos, no con titulares.
 
@@ -1091,9 +1091,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 40 · Cierre: para llevarte a casa (2 min)
+## Diapositiva 40 · Cierre: resumen (2 min)
 
-**En pantalla:** «Saber cómo funciona permite decidir cuánto confiar», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú) y la pregunta «¿Qué vas a probar mañana?».
+**En pantalla:** «Resumen: tres ideas sobre cuánto confiar», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú).
 
 **Qué decir**
 
@@ -1103,7 +1103,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Qué hacer**
 
-- Pregunta de salida: «En una frase, ¿qué vas a probar mañana?». Pide una acción concreta y pequeña, de bajo costo de error.
+- Pregunta en qué tarea concreta van a usar lo visto; que sea pequeña y de bajo costo de error.
 - Cierra con los tres objetivos de la diapositiva 3, dichos como afirmación: «Ya saben detectar cuándo la IA genera algo sin respaldo, ponerla a trabajar con instrucciones claras y cuidar sus datos». La hoja final trae las preguntas de retroalimentación.
 
 **Ojo**
