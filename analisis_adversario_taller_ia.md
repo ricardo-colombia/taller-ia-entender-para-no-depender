@@ -299,3 +299,24 @@ Se agrega la diapositiva 5 en las dos versiones (la completa pasa a 39 y la simp
 | I3 | Citas de memoria (declaración de 1994, Legg y Hutter 2007, «frontera irregular» de 2023). | Marcadas en las notas para confirmar antes del taller. |
 | I4 | Tiempo: se recortó 1 minuto en tres diapositivas de la versión completa (13, 15, 17) y en tres de la simple (5, 6, 11). | Las duraciones quedan en 120 min. |
 | I5 | Cambia la numeración de todas las diapositivas posteriores. | Se actualizaron guiones, notas, guía, analogías y README. Este documento conserva la numeración anterior en las secciones 1 a 18. |
+
+
+## 20. Revisión adversaria: ¿demasiadas cosas mezcladas? (2 dic 2026)
+
+Datos: la versión 2 tiene 28 diapositivas y 8 temas (por qué revisar, tareas, inteligencia, funcionamiento y límites, cómo pedir, revisar y privacidad, práctica, roles y futuro). La versión 1 tiene 41 diapositivas y llega a la primera estación después de ~67 minutos de exposición (53 + pausa 5 + 9). Se comprobó con un script: ninguna diapositiva supera 120 palabras por minuto en «Qué decir» (el máximo es 118), así que el problema no es la velocidad de habla sino la cantidad de ideas distintas. Las referencias «diapositiva N» de los guiones apuntan a la diapositiva correcta tras la renumeración.
+
+| # | Hallazgo | Gravedad | Propuesta |
+| :-- | :-- | :-: | :-- |
+| M1 | «Cuatro» en todo: 4 partes de la instrucción, 4 versiones, 4 técnicas, 4 límites, 4 preguntas (v1), 4 pasos del método de roles, 4 estaciones. El público no distingue cuál es cuál. | Alta | Una sola lista de «cuatro» por tema; renombrar o reducir las demás (por ejemplo, «dos técnicas» y «el método»). |
+| M2 | Tres esquemas para pedir bien se solapan (4 partes, iterar, 4 técnicas). | Alta | Una sola línea: instrucción de 4 partes → iterar por versiones. Las técnicas pasan a una hoja o anexo. |
+| M3 | El contenido nuevo no se practica: las hojas de las estaciones no piden iterar, dar ejemplos ni mapear roles. Lo que no se practica se olvida. | Alta | Hacer que «Tu caso» sea el ejercicio de iterar (versión 1, ver el fallo, versión 2) y mover ahí el mapeo de tareas. |
+| M4 | El ejemplo de la silla de oficina no se parece a los casos del taller (acta, contrato, factura, reclamo). | Media | Reescribir las cuatro versiones con un caso de las estaciones (por ejemplo, el resumen de un acta). |
+| M5 | Después de las estaciones, con la energía baja, hay ~14 minutos y 7 diapositivas de temas distintos (tu caso, dos de roles, dos del futuro, cierre). | Alta | Fusionar roles y futuro en una sola conversación de ~4 minutos o dejar el futuro como lectura. |
+| M6 | En la versión 2, la diapositiva de inteligencia (3 min) no cambia ninguna acción del público. | Media | Dejarla solo en la versión 1; en la 2, una frase en la diapositiva de funcionamiento. |
+| M7 | Dos decks que reciben cada cambio dos veces: ya hubo tres renumeraciones masivas con reemplazos automáticos. | Media | Declarar la v2 como base y la v1 como v2 + un módulo «por dentro» (diapositivas de neuronas y atención). |
+| M8 | Citas de memoria acumuladas (Brown 2020, Wei 2022, Sahoo 2024, Liu 2023, declaración de 1994, Legg y Hutter 2007, Dell'Acqua 2023) ante un público de ingenieros y economistas. | Media | Verificarlas todas o quitarlas de las diapositivas y dejarlas solo en las notas. |
+| M9 | Quedó una frase con lenguaje humanizante en `guion_presentador_v2.md` (diapositiva 12: «la que más evita invenciones… decir que no sabe»). | Baja | Cambiarla por «pedir que indique cuándo no tiene el dato». |
+
+**Recomendación de recorte para la versión 2 (sin perder tiempo):** quitar la inteligencia (-3 min), fusionar las diapositivas 13 y 14 en una sola de iteración (-2 min), llevar las técnicas a una hoja, y pasar esos 5 minutos a «Tu caso» (de 4 a 9 min) como ejercicio de iterar. Resultado: 26 diapositivas, un solo esquema para pedir y práctica real del contenido nuevo.
+
+**Aplicado a la versión 2 (2 dic 2026):** se quitó la diapositiva de inteligencia (queda una frase en las notas de la diapositiva 5); las dos de prompting se fusionaron en la diapositiva 12, con el caso del acta (M2, M4); las técnicas pasaron a `hoja_tecnicas_prompting.md`; «Tu caso» pasó a 9 minutos como ejercicio de iterar (M3, solo para iterar: el mapeo de roles queda como alternativa); se corrigió la frase de M9. La versión 2 queda en 26 diapositivas: Parte 1 = 36, pausa = 5, Parte 2 = 79. Siguen abiertos M1, M5, M7, M8 y la versión completa.

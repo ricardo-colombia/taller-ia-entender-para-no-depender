@@ -193,7 +193,7 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 ---
 
-### Diapositivas 28 y 29 · Pedir bien: iterar y técnicas (versión completa; en la versión 2, 13 y 14)
+### Diapositivas 28 y 29 · Pedir bien: iterar y técnicas (versión completa; en la versión 2, la 12)
 
 **Analogía: el practicante nuevo.** La primera entrega de un practicante rara vez sale perfecta: se le dice «más corto», «para el gerente, no para el cliente», «agrega la tabla». Cada comentario corrige un fallo concreto de la entrega anterior; no se le pide empezar de cero. Con una IA es igual: se lee la respuesta, se identifica qué falló y se agrega una frase que lo corrige.
 
