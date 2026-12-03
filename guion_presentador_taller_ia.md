@@ -6,51 +6,52 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min):** Parte 1 = 53 min (diapositivas 1 a 25) · Pausa = 5 min (26) · Parte 2 = 62 min (27 a 40: instrucción, dos diapositivas sobre cómo pedir mejor, revisión y datos, cuatro estaciones de 10 min, dos diapositivas sobre roles y tareas, dos sobre el futuro y el cierre) · Anexo de consulta (41).
+**Tiempos (120 min):** Parte 1 = 54 min (diapositivas 1 a 26) · Pausa = 5 min (27) · Parte 2 = 61 min (28 a 41: instrucción, dos diapositivas sobre cómo pedir mejor, revisión y datos, cuatro estaciones de 10 min, dos diapositivas sobre roles y tareas, dos sobre el futuro y el cierre) · Anexo de consulta (42).
 
 | Diap. | Tema | Min |
 | :-: | :-- | :-: |
 | 1 | Portada | 2 |
 | 2 | Misma factura, dos respuestas | 3 |
 | 3 | La regla del colegio: muestre el procedimiento | 2 |
-| 4 | Seis tareas que ya funcionan | 2 |
-| 5 | ¿Qué es ser inteligente? | 3 |
-| 6 | Con más casos, un médico gana experiencia y un modelo se ajusta | 2 |
-| 7 | El sesgo: quien no está en los datos | 2 |
-| 8 | Aprender es bajar el error | 2 |
-| 9 | Neuronas y redes | 2 |
-| 10 | Una neurona aprende a prender la luz | 2 |
-| 11 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
-| 12 | Dos neuronas en el medio lo resuelven | 2 |
-| 13 | A gran escala: lo mismo, con más pesos | 2 |
-| 14 | Un modelo de lenguaje predice la siguiente pieza | 2 |
-| 15 | Cada palabra se vuelve un punto en un mapa | 2 |
-| 16 | La atención: el modelo calcula cuánto pesa cada palabra para las demás | 2 |
-| 17 | Escribe una pieza a la vez | 2 |
-| 18 | Cómo se entrena: leer, conversar y pulir | 2 |
-| 19 | Predecir bien exige capturar hechos y patrones; sin el dato, completa con algo plausible | 2 |
-| 20 | La alucinación: la más probable no tiene respaldo | 2 |
-| 21 | Límite 1: la ventana de contexto | 2 |
-| 22 | Límite 2: el modelo no se modifica con tu chat | 2 |
-| 23 | Límite 3: tendencia a coincidir (complacencia) | 2 |
-| 24 | Límite 4: búsqueda y archivos | 2 |
-| 25 | Cuatro preguntas para evaluar cualquier sistema de IA | 3 |
-| 26 | Pausa | 5 |
-| 27 | Una buena instrucción tiene cuatro partes | 3 |
-| 28 | Pedir bien es un proceso: cada versión corrige un fallo | 2 |
-| 29 | Cuatro técnicas para pedir mejor, con su cuándo | 2 |
-| 30 | Revisar en 30 segundos | 2 |
-| 31 | Antes de pegar, quita lo que identifica | 2 |
-| 32 | Estación 1 · Del chat a la tabla de compromisos | 10 |
-| 33 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
-| 34 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
-| 35 | Estación 4 · Blindar un reclamo | 10 |
-| 36 | Del rol a las tareas: ejemplo de una secretaría | 2 |
-| 37 | Roles comunes: qué se apoya hoy en IA | 2 |
-| 38 | Tres escuelas sobre el futuro de la IA | 2 |
-| 39 | Cómo prepararse para el cambio | 3 |
-| 40 | Cierre: resumen | 2 |
-| 41 | Anexo: herramientas por formato | consulta |
+| 4 | Un computador ejecuta instrucciones; ahora se pueden dar en lenguaje natural | 3 |
+| 5 | Seis tareas que ya funcionan | 2 |
+| 6 | ¿Qué es ser inteligente? | 2 |
+| 7 | Con más casos, un médico gana experiencia y un modelo se ajusta | 2 |
+| 8 | El sesgo: quien no está en los datos | 2 |
+| 9 | Aprender es bajar el error | 2 |
+| 10 | Neuronas y redes | 2 |
+| 11 | Una neurona aprende a prender la luz | 2 |
+| 12 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
+| 13 | Dos neuronas en el medio lo resuelven | 2 |
+| 14 | A gran escala: lo mismo, con más pesos | 2 |
+| 15 | Un modelo de lenguaje predice la siguiente pieza | 2 |
+| 16 | Cada palabra se vuelve un punto en un mapa | 2 |
+| 17 | La atención: el modelo calcula cuánto pesa cada palabra para las demás | 2 |
+| 18 | Escribe una pieza a la vez | 2 |
+| 19 | Cómo se entrena: leer, conversar y pulir | 2 |
+| 20 | Predecir bien exige capturar hechos y patrones; sin el dato, completa con algo plausible | 2 |
+| 21 | La alucinación: la más probable no tiene respaldo | 2 |
+| 22 | Límite 1: la ventana de contexto | 2 |
+| 23 | Límite 2: el modelo no se modifica con tu chat | 2 |
+| 24 | Límite 3: tendencia a coincidir (complacencia) | 2 |
+| 25 | Límite 4: búsqueda y archivos | 2 |
+| 26 | Cuatro preguntas para evaluar cualquier sistema de IA | 2 |
+| 27 | Pausa | 5 |
+| 28 | Una buena instrucción tiene cuatro partes | 3 |
+| 29 | Pedir bien es un proceso: cada versión corrige un fallo | 2 |
+| 30 | Cuatro técnicas para pedir mejor, con su cuándo | 2 |
+| 31 | Revisar en 30 segundos | 2 |
+| 32 | Antes de pegar, quita lo que identifica | 2 |
+| 33 | Estación 1 · Del chat a la tabla de compromisos | 10 |
+| 34 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
+| 35 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 36 | Estación 4 · Blindar un reclamo | 10 |
+| 37 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 38 | Roles comunes: qué se apoya hoy en IA | 2 |
+| 39 | Tres escuelas sobre el futuro de la IA | 2 |
+| 40 | Cómo prepararse para el cambio | 2 |
+| 41 | Cierre: resumen | 2 |
+| 42 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -129,7 +130,36 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 4 · Seis tareas que ya funcionan (2 min)
+## Diapositiva 4 · Un computador ejecuta instrucciones; ahora se pueden dar en lenguaje natural (3 min)
+
+**En pantalla:** Tabla de cuatro formas de dar instrucciones a un computador (binario, código, ventanas y botones, lenguaje natural) y quién puede usar cada una. Abajo: el lenguaje natural admite varias lecturas; hay que explicar bien y revisar.
+
+**Qué decir**
+
+> Antes de hablar de IA, volvamos a lo básico: ¿qué es un computador? Una máquina que recibe datos, ejecuta instrucciones sobre ellos, guarda y entrega un resultado. ¿Para qué sirve? Para hacer, rápido y sin cansarse, lo que se le indique: sumar una nómina, guardar un contrato, mostrar un video.
+>
+> Lo que ha cambiado es la forma de darle las instrucciones. El procesador ejecuta binario, ceros y unos. Escribir así es muy difícil, y por eso aparecieron los lenguajes de programación: se escribe código y un programa lo traduce a binario. Después llegaron las ventanas y los botones: cualquiera puede usar el computador, pero solo hace las opciones que alguien programó antes.
+>
+> La capa nueva es el lenguaje natural: escribir o hablar como hablamos. Un modelo de lenguaje procesa la frase y genera una respuesta, un texto, una tabla o incluso código que el computador ejecuta. Una persona que no programa ya puede pedir cosas que antes requerían un programador.
+>
+> Con una diferencia importante: el código es exacto; una frase en español admite varias lecturas, y la respuesta puede no ser lo que se quería, o traer datos sin respaldo. Por eso hoy vemos dos habilidades: explicar bien lo que se necesita y revisar lo que sale.
+
+**Qué hacer**
+
+- Dibuja o señala la secuencia: entrada, instrucciones, resultado.
+- Retoma una o dos respuestas del chat cuando llegues a la instrucción de cuatro partes.
+
+**Ojo**
+
+- Es una simplificación: entre el binario y los lenguajes actuales hubo otros pasos (ensamblador, líneas de comandos), y los asistentes de voz anteriores ya aceptaban frases, con órdenes limitadas.
+- No digas que el computador «entiende» u «obedece»: un modelo procesa el texto y genera una respuesta; por debajo el computador sigue ejecutando binario.
+- Para que la respuesta se convierta en acciones (enviar un correo, mover archivos) la aplicación tiene que tener esa función y los permisos.
+
+**Puente:** «Veamos qué tareas ya se pueden pedir así.»
+
+---
+
+## Diapositiva 5 · Seis tareas que ya funcionan (2 min)
 
 **En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
 
@@ -142,7 +172,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
-- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 25.
+- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 26.
 
 **Ojo**
 
@@ -152,7 +182,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 5 · ¿Qué es ser inteligente? (3 min)
+## Diapositiva 6 · ¿Qué es ser inteligente? (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Aprender (mejorar con la experiencia, sin que alguien escriba cada regla), 2 · Resolver (razonar y resolver problemas, también los nuevos), 3 · Adaptarse (cambiar de método cuando cambia el entorno). Abajo: ser bueno en una tarea no es serlo en todas, ni sentir, ni ser consciente.
 
@@ -186,7 +216,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 6 · Con más casos, un médico gana experiencia y un modelo se ajusta (2 min)
+## Diapositiva 7 · Con más casos, un médico gana experiencia y un modelo se ajusta (2 min)
 
 **En pantalla:** Una fila de pacientes que lleva a un estetoscopio («ojo clínico») y una fila de documentos que lleva a un cubo («modelo»).
 
@@ -210,7 +240,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 7 · El sesgo: quien no está en los datos (2 min)
+## Diapositiva 8 · El sesgo: quien no está en los datos (2 min)
 
 **En pantalla:** Una nube de puntos verdes (empleados de nómina) y un punto naranja lejos de la nube (independiente con buenos ingresos). Al pie: «Como una encuesta solo por teléfono fijo: refleja a quienes contestan, no al país».
 
@@ -238,7 +268,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 8 · Aprender es bajar el error (2 min)
+## Diapositiva 9 · Aprender es bajar el error (2 min)
 
 **En pantalla:** El perfil de una montaña: gotas de agua que bajan desde la cima, una laguna a mitad del cerro («parece el fondo y no lo es») y el fondo del valle. Abajo, la correspondencia: altura → error, bajar → ajustar los pesos, fondo → modelo calibrado, y la fórmula para curiosos.
 
@@ -263,7 +293,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 9 · Neuronas y redes (2 min)
+## Diapositiva 10 · Neuronas y redes (2 min)
 
 **En pantalla:** A la izquierda una neurona: precio, barrio y fachada entran con líneas de distinto grosor a una suma que decide. A la derecha una red dibujada como un río: un cauce hondo en azul (pesos grandes) y cauces secos punteados (pesos pequeños). «Los pesos no se fijaron a mano».
 
@@ -292,7 +322,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 10 · Una neurona aprende a prender la luz (2 min)
+## Diapositiva 11 · Una neurona aprende a prender la luz (2 min)
 
 **En pantalla:** Un interruptor, una neurona y un bombillo; el grosor de la línea naranja es el peso. A la derecha, una tabla de entrenamiento con cuatro momentos (ronda 0, 5, 20 y 100): el peso y el empujón de la neurona y dos barras que muestran cuánto prende la luz con el interruptor apagado (debe quedar en 0 %) y prendido (debe quedar en 100 %). Abajo: «La regla no se programó: el peso se ajustó bajando el error».
 
@@ -314,13 +344,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Ojo**
 
 - Es una neurona real entrenada con dos ejemplos (interruptor apagado y prendido), con descenso del gradiente; los números van redondeados. Que el problema sea trivial es a propósito: lo que se ve aquí es el aprendizaje.
-- Los técnicos le dicen «sesgo» (bias) al empujón. No uses esa palabra para no confundirla con el sesgo de los datos de la diapositiva 7.
+- Los técnicos le dicen «sesgo» (bias) al empujón. No uses esa palabra para no confundirla con el sesgo de los datos de la diapositiva 8.
 
 **Puente:** «Eso era fácil. ¿Y si el interruptor cambia la luz cada vez que se pulsa?»
 
 ---
 
-## Diapositiva 11 · Pulsar para cambiar la luz: una neurona no alcanza (2 min)
+## Diapositiva 12 · Pulsar para cambiar la luz: una neurona no alcanza (2 min)
 
 **En pantalla:** A la izquierda, las cuatro situaciones de un interruptor de pulsador (luz ahora, si pulsas o no, luz después). A la derecha, un plano con los cuatro casos: las prendidas quedan en esquinas opuestas y ninguna de las tres rectas de prueba las separa de las apagadas. Abajo: «Entrenada 20.000 rondas, una neurona se queda en 50 % en los cuatro casos».
 
@@ -345,7 +375,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 12 · Dos neuronas en el medio lo resuelven (2 min)
+## Diapositiva 13 · Dos neuronas en el medio lo resuelven (2 min)
 
 **En pantalla:** Una red con dos entradas (luz ahora y pulsación), dos neuronas intermedias («¿alguna prendida?» y «¿no son las dos?») y una salida (luz después). Las líneas azules suman y las naranja restan; los números son los pesos reales. A la derecha, una tabla con lo que dice cada neurona en los cuatro casos. Abajo: «Las neuronas del medio descubrieron dos preguntas útiles sin que nadie se las diera».
 
@@ -362,7 +392,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Señala la línea azul (suma) y la naranja (resta). Recorre la tabla fila por fila; la última es la que demuestra el punto.
-- Si preguntan cómo supo cuáles preguntas: es la misma bajada del agua de la diapositiva 8, pero con nueve números a la vez.
+- Si preguntan cómo supo cuáles preguntas: es la misma bajada del agua de la diapositiva 9, pero con nueve números a la vez.
 
 **Ojo**
 
@@ -374,7 +404,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 13 · A gran escala: lo mismo, con más pesos (2 min)
+## Diapositiva 14 · A gran escala: lo mismo, con más pesos (2 min)
 
 **En pantalla:** Cuatro barras en escala logarítmica: la red de la luz (9 pesos), una red que lee números escritos a mano (unos 100 mil), un modelo de lenguaje pequeño (miles de millones) y los modelos grandes de hoy (cientos de miles de millones). Abajo: «Mismo ingrediente en todas: sumar con pesos, decidir y ajustar. Cambia la escala».
 
@@ -398,7 +428,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 14 · Un modelo de lenguaje predice la siguiente pieza (2 min)
+## Diapositiva 15 · Un modelo de lenguaje predice la siguiente pieza (2 min)
 
 **En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «Transformer» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
@@ -424,7 +454,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 15 · Cada palabra se vuelve un punto en un mapa (2 min)
+## Diapositiva 16 · Cada palabra se vuelve un punto en un mapa (2 min)
 
 **En pantalla:** Arriba, «Voy al banco» partido en piezas y la pieza «ban» convertida en una lista de números. En el centro, un mapa de significados: crédito, cuota y préstamo juntos a la izquierda; río, orilla y playa juntos a la derecha; «banco» en el medio. A la derecha, la comparación con los pueblos en un mapa. Abajo: «Las palabras parecidas quedan cerca. “Banco” queda en el medio: falta saber cuál».
 
@@ -449,7 +479,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 16 · La atención: el modelo calcula cuánto pesa cada palabra para las demás (2 min)
+## Diapositiva 17 · La atención: el modelo calcula cuánto pesa cada palabra para las demás (2 min)
 
 **En pantalla:** Dos frases con la palabra «banco»: «Pagué la cuota en el banco» y «Me senté en el banco del parque». Bajo cada palabra, una barra muestra cuánto pesa para «banco»: en la primera, sobre todo «cuota» (52 %) y «pagué» (18 %); en la segunda, «senté» (41 %) y «parque» (23 %). A la derecha, el sentido que resulta: entidad financiera o asiento.
 
@@ -477,7 +507,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 17 · Escribe una pieza a la vez (2 min)
+## Diapositiva 18 · Escribe una pieza a la vez (2 min)
 
 **En pantalla:** Tres vueltas: «Voy al banco a» → «pagar» (61 %); «Voy al banco a pagar» → «la» (38 %); «Voy al banco a pagar la» → «cuota» (44 %). A la derecha, el dial de la temperatura: baja (pagar 90 %, retirar 7 %, sacar 3 %) y alta (45 %, 30 %, 25 %). Abajo: «Por eso la misma pregunta da respuestas distintas, y un desliz temprano arrastra el resto».
 
@@ -504,7 +534,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 18 · Cómo se entrena: leer, conversar y pulir (2 min)
+## Diapositiva 19 · Cómo se entrena: leer, conversar y pulir (2 min)
 
 **En pantalla:** Tres tarjetas: 1) Procesar y predecir, con «El que madruga, Dios lo…»; 2) Ajuste para conversar, con «Pregunta → respuesta útil»; 3) Pulir con preferencias, con «Gusta ≠ es correcta». Abajo: «Ni la gramática ni los hechos se programaron: salieron de predecir millones de veces».
 
@@ -524,15 +554,15 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Los textos de entrenamiento incluyen mucho de internet, con sus errores y sus sesgos (diapositiva 7).
+- Los textos de entrenamiento incluyen mucho de internet, con sus errores y sus sesgos (diapositiva 8).
 - La etapa 3 se conoce como aprendizaje por refuerzo con retroalimentación humana; no hace falta el nombre.
-- Al terminar el entrenamiento los pesos quedan congelados: por eso no se modifica con tu chat (diapositiva 22).
+- Al terminar el entrenamiento los pesos quedan congelados: por eso no se modifica con tu chat (diapositiva 23).
 
 **Puente:** «Con eso, ¿por qué funciona, y dónde se rompe?»
 
 ---
 
-## Diapositiva 19 · Predecir bien exige capturar hechos y patrones; sin el dato, completa con algo plausible (2 min)
+## Diapositiva 20 · Predecir bien exige capturar hechos y patrones; sin el dato, completa con algo plausible (2 min)
 
 **En pantalla:** Tres frases a completar: «La capital de Colombia es…» (necesita un hecho; acierta), «Ana es mayor que Luis y Luis es mayor que Eva. La mayor es…» (necesita un patrón de razonamiento; casi siempre acierta) y «La cláusula 7 de TU contrato dice…» (necesita un dato que no estuvo en sus datos; genera algo verosímil sin respaldo). Abajo: «Cuenta con sus datos y con lo que le pegas; lo demás lo completa».
 
@@ -558,7 +588,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 20 · La alucinación: la más probable no tiene respaldo (2 min)
+## Diapositiva 21 · La alucinación: la más probable no tiene respaldo (2 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «El tono es el mismo cuando acierta y cuando falla».
 
@@ -585,7 +615,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 21 · Límite 1: la ventana de contexto (2 min)
+## Diapositiva 22 · Límite 1: la ventana de contexto (2 min)
 
 **En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Precisión según la posición del dato: más alta al inicio y al final».​ Al lado: «Pega el fragmento clave o divide por secciones».
 
@@ -610,7 +640,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 22 · Límite 2: el modelo no se modifica con tu chat (2 min)
+## Diapositiva 23 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
 **En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
 
@@ -636,7 +666,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 23 · Límite 3: tendencia a coincidir (complacencia) (2 min)
+## Diapositiva 24 · Límite 3: tendencia a coincidir (complacencia) (2 min)
 
 **En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta».
 
@@ -661,7 +691,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 24 · Límite 4: búsqueda y archivos (2 min)
+## Diapositiva 25 · Límite 4: búsqueda y archivos (2 min)
 
 **En pantalla:** Tres pasos: busca o procesa, cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
 
@@ -683,7 +713,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 25 · Cuatro preguntas para evaluar cualquier sistema de IA (3 min)
+## Diapositiva 26 · Cuatro preguntas para evaluar cualquier sistema de IA (2 min)
 
 **En pantalla:** Cuatro tarjetas con icono: ¿con qué datos se entrenó?, ¿qué patrón usa?, ¿qué entrega exactamente?, ¿dónde falla y cuánto cuesta? Abajo, la regla de verificación.
 
@@ -702,14 +732,14 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
-- Es la síntesis del bloque 1. Si vas atrasado, recorta en las diapositivas 21 a 24, no aquí.
+- Es la síntesis del bloque 1. Si vas atrasado, recorta en las diapositivas 22 a 25, no aquí.
 - No digas «si no puedes responder, no confíes»: llevaría a no usar ninguna IA comercial.
 
 **Puente:** «Cinco minutos de pausa.»
 
 ---
 
-## Diapositiva 26 · Pausa (5 min)
+## Diapositiva 27 · Pausa (5 min)
 
 **En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, un documento anonimizado o los casos de prueba.
 
@@ -730,7 +760,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 27 · Una buena instrucción tiene cuatro partes (3 min)
+## Diapositiva 28 · Una buena instrucción tiene cuatro partes (3 min)
 
 **En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
 
@@ -753,7 +783,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 28 · Pedir bien es un proceso: cada versión corrige un fallo (2 min)
+## Diapositiva 29 · Pedir bien es un proceso: cada versión corrige un fallo (2 min)
 
 **En pantalla:** Tabla de cuatro versiones de una instrucción para describir un producto a partir de su ficha técnica: qué se agrega en cada una y qué fallo corrige (fuente, longitud, enfoque, formato). Abajo: cada ajuste responde a un fallo de la respuesta anterior.
 
@@ -782,7 +812,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 29 · Cuatro técnicas para pedir mejor, con su cuándo (2 min)
+## Diapositiva 30 · Cuatro técnicas para pedir mejor, con su cuándo (2 min)
 
 **En pantalla:** Tabla de cuatro técnicas (delimitar, dividir en pasos, dar ejemplos, pedir el razonamiento) con qué es cada una y cuándo sirve. Abajo: sin ejemplos funciona para lo común; con ironía o contexto raro puede fallar.
 
@@ -816,7 +846,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 30 · Revisar en 30 segundos (2 min)
+## Diapositiva 31 · Revisar en 30 segundos (2 min)
 
 **En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
@@ -839,7 +869,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 31 · Antes de pegar, quita lo que identifica (2 min)
+## Diapositiva 32 · Antes de pegar, quita lo que identifica (2 min)
 
 **En pantalla:** «Juan Pérez · CC 1.020.345 · Cra 7 # 45-10» se convierte en «[NOMBRE] · CC [XXX] · [DIRECCIÓN]». Debajo, dos avisos: política de la empresa y datos que identifican indirectamente.
 
@@ -862,7 +892,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 32 · Estación 1 · Del chat a la tabla de compromisos (10 min)
+## Diapositiva 33 · Estación 1 · Del chat a la tabla de compromisos (10 min)
 
 **En pantalla:** Barra de tiempo (1 minuto leer, 7 hacer, 2 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
 
@@ -887,7 +917,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 33 · Estación 2 · Pregúntale al contrato por tu caso real (10 min)
+## Diapositiva 34 · Estación 2 · Pregúntale al contrato por tu caso real (10 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -912,7 +942,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 34 · Estación 3 · Que el total cuadre no significa que la factura esté bien (10 min)
+## Diapositiva 35 · Estación 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
 
@@ -937,7 +967,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 35 · Estación 4 · Blindar un reclamo (10 min)
+## Diapositiva 36 · Estación 4 · Blindar un reclamo (10 min)
 
 **En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte que objeta, no una que aprueba por defecto».
 
@@ -962,7 +992,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 36 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+## Diapositiva 37 · Del rol a las tareas: ejemplo de una secretaría (2 min)
 
 **En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
 
@@ -998,7 +1028,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 37 · Roles comunes: qué se apoya hoy en IA (2 min)
+## Diapositiva 38 · Roles comunes: qué se apoya hoy en IA (2 min)
 
 **En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
 
@@ -1030,7 +1060,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 38 · Tres escuelas sobre el futuro de la IA (2 min)
+## Diapositiva 39 · Tres escuelas sobre el futuro de la IA (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -1061,7 +1091,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 39 · Cómo prepararse para el cambio (3 min)
+## Diapositiva 40 · Cómo prepararse para el cambio (2 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -1091,7 +1121,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 40 · Cierre: resumen (2 min)
+## Diapositiva 41 · Cierre: resumen (2 min)
 
 **En pantalla:** «Resumen: tres ideas sobre cuánto confiar», tres ideas con icono (datos → sesgos, probabilidad → verifica, costo del error → decide tú).
 
@@ -1114,7 +1144,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 41 · Anexo: herramientas por formato (consulta)
+## Diapositiva 42 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

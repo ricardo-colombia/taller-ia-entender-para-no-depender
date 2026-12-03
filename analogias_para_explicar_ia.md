@@ -24,7 +24,7 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 
 ## Las analogías, concepto por concepto
 
-### Diapositiva 5 · ¿Qué es ser inteligente?
+### Diapositiva 6 · ¿Qué es ser inteligente?
 
 **Analogía: el portero y el delantero.** Un portero excelente puede ser un mal delantero. Ser muy bueno en una posición no es serlo en todas. Con los modelos pasa igual: resumen y traducen muy bien y fallan en cosas que parecen simples, y la palabra «inteligente» sola no dice en cuáles.
 
@@ -34,7 +34,7 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 
 ---
 
-### Diapositiva 6 · Aprender de casos acumulados
+### Diapositiva 7 · Aprender de casos acumulados
 
 **Analogía: el baquiano.** El guía que conoce el monte no tiene un mapa en la cabeza: lo ha caminado mil veces. Sabe por dónde se puede pasar en invierno porque lo vio muchas veces, no porque alguien se lo explicara.
 
@@ -45,7 +45,7 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 
 **Dónde falla:** el baquiano conoce el monte por experiencia; el modelo solo encontró regularidades en los datos. Y el baquiano reconoce un monte que no conoce; el modelo mantiene el mismo tono aunque no tenga datos.
 
-### Diapositiva 7 · El sesgo de los datos
+### Diapositiva 8 · El sesgo de los datos
 
 **Analogía: el catador que solo ha probado café del Huila.** Un catador que se formó solo con café del Huila juzga un buen café de Nariño como «raro» o «defectuoso». No es mala intención: su paladar se hizo con una sola tierra.
 
@@ -56,7 +56,7 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 
 **Dónde falla:** el catador puede darse cuenta y probar otros cafés por su cuenta; el modelo no corrige su sesgo solo: alguien tiene que cambiar los datos.
 
-### Diapositiva 8 · Aprender es bajar el error
+### Diapositiva 9 · Aprender es bajar el error
 
 **Analogía principal: el agua que baja la montaña.** El agua no sabe dónde queda el mar. En cada punto solo hace una cosa: ir hacia donde el terreno baja. Paso a paso termina en el fondo del valle. Entrenar un modelo es eso: en cada ronda, mover cada perilla un poquito hacia donde el error baja.
 
@@ -71,9 +71,9 @@ El método viene de la investigación en enseñanza de ciencias: el modelo *Teac
 
 **Dónde falla:** la montaña está quieta; el «terreno» del error cambia con los ejemplos que se usan en cada ronda. Y el agua no tiene perillas: la analogía muestra la dirección, no cómo se calcula.
 
-Esta analogía está dibujada en la diapositiva 8: la montaña, las gotas, la laguna y el fondo del valle, con la correspondencia escrita abajo.
+Esta analogía está dibujada en la diapositiva 9: la montaña, las gotas, la laguna y el fondo del valle, con la correspondencia escrita abajo.
 
-### Diapositiva 9 · Las conexiones se forman solas (pesos)
+### Diapositiva 10 · Las conexiones se forman solas (pesos)
 
 **Analogía principal: el río que se abre camino.** Queremos llevar agua de un punto a otro y no sabemos por dónde. Botamos el agua hacia allá. La mayoría no llega, pero un poquito sí. Por donde sí llegó, el agua vuelve a pasar y va tallando el cauce. Por donde dejó de pasar, se seca y se tapa de monte. Con el tiempo queda un río, y nadie lo diseñó.
 
@@ -85,13 +85,13 @@ Esta analogía está dibujada en la diapositiva 8: la montaña, las gotas, la la
 | El cauce que se seca | La conexión que se debilita |
 | El río que nadie diseñó | «Ninguna regla escrita a mano» |
 
-En la diapositiva 9, la red está dibujada como un río: el cauce azul es el que se talló; los punteados, los que se secaron.
+En la diapositiva 10, la red está dibujada como un río: el cauce azul es el que se talló; los punteados, los que se secaron.
 
 **Variante: la trocha en el potrero.** Nadie la diseña: se marca de tanto pasar por donde es más fácil, y la que nadie usa se tapa de pasto. **Variante: las hormigas arrieras.** El camino que lleva a la comida se refuerza con su rastro; el que no lleva a nada se borra.
 
-**Dónde falla, y es importante decirlo:** en el río y la trocha, el cauce se hace por donde pasa más agua o más gente. En la red, la conexión se refuerza por acertar, no por usarse: después de cada ejemplo, el error le dice a cada conexión si debe crecer o encogerse (eso es el agua bajando la montaña de la diapositiva 8). Y en la red no hay un solo río: hay millones de cauces que se tallan a la vez.
+**Dónde falla, y es importante decirlo:** en el río y la trocha, el cauce se hace por donde pasa más agua o más gente. En la red, la conexión se refuerza por acertar, no por usarse: después de cada ejemplo, el error le dice a cada conexión si debe crecer o encogerse (eso es el agua bajando la montaña de la diapositiva 9). Y en la red no hay un solo río: hay millones de cauces que se tallan a la vez.
 
-### Diapositiva 9 · La neurona (umbral)
+### Diapositiva 10 · La neurona (umbral)
 
 **Analogía: la quebrada que se crece.** A una quebrada le llegan varios caños. Con poca lluvia no pasa nada. Cuando la suma de lo que traen los caños supera la orilla, se desborda. Unos caños aportan mucho, otros casi nada.
 
@@ -104,43 +104,43 @@ En la diapositiva 9, la red está dibujada como un río: el cauce azul es el que
 
 **Dónde falla:** la quebrada no se ajusta; en la neurona, lo grande de cada «caño» cambia con el entrenamiento.
 
-### Diapositiva 9 · Las capas
+### Diapositiva 10 · Las capas
 
 **Analogía: reconocer un pájaro.** Primero vemos manchas y líneas; después, pico, alas y cola; al final, «es un barranquero». Las primeras capas captan detalles sueltos, las siguientes los combinan y la última da el nombre.
 
 **Dónde falla:** nosotros podemos explicar por qué es un barranquero («por la cola en raqueta»); en la red, lo que capta cada capa no siempre tiene un nombre que entendamos.
 
-### Diapositivas 10 a 12 · Una red de verdad (la luz y el interruptor)
+### Diapositivas 11 a 13 · Una red de verdad (la luz y el interruptor)
 
-**Analogía para la diapositiva 11: la escalera con dos interruptores.** En una casa de dos pisos hay un interruptor arriba y otro abajo, y cualquiera de los dos cambia la luz. Es el mismo problema del pulsador: «la luz cambia cuando exactamente uno de los dos cambia». Una neurona sola no lo resuelve.
+**Analogía para la diapositiva 12: la escalera con dos interruptores.** En una casa de dos pisos hay un interruptor arriba y otro abajo, y cualquiera de los dos cambia la luz. Es el mismo problema del pulsador: «la luz cambia cuando exactamente uno de los dos cambia». Una neurona sola no lo resuelve.
 
-**Analogía para la diapositiva 12: el portero con dos preguntas.** Para decidir si abre, el portero se pregunta primero «¿viene alguien?» y después «¿vienen los dos?». Si viene alguien, pero no los dos, abre. Las dos neuronas del medio son esas dos preguntas, y la salida es la decisión.
+**Analogía para la diapositiva 13: el portero con dos preguntas.** Para decidir si abre, el portero se pregunta primero «¿viene alguien?» y después «¿vienen los dos?». Si viene alguien, pero no los dos, abre. Las dos neuronas del medio son esas dos preguntas, y la salida es la decisión.
 
 **Dónde falla:** al portero se las dio el administrador; la red las encontró sola, ajustando nueve números con ejemplos. Y en una red grande las preguntas del medio rara vez se pueden poner en palabras tan claras.
 
-### Diapositiva 15 · Palabras como puntos en un mapa
+### Diapositiva 16 · Palabras como puntos en un mapa
 
 **Analogía: los pueblos en un mapa de Colombia.** Envigado queda cerca de Medellín y lejos de Leticia. En el mapa de significados, «crédito» y «cuota» quedan cerca; «río» y «orilla» quedan en otro lado. Con ese mapa se puede medir qué se parece a qué.
 
 **Dónde falla:** el mapa de Colombia lo dibuja alguien y tiene dos coordenadas; el del modelo no lo dibujó nadie y tiene miles. Además, la posición de una palabra se ajusta según la frase: eso es la atención.
 
-### Diapositiva 17 · Una pieza a la vez y la temperatura
+### Diapositiva 18 · Una pieza a la vez y la temperatura
 
 **Analogía: quien cuenta una historia.** Con temperatura baja, repite la versión de siempre, casi igual cada vez. Con temperatura alta, la adorna distinto cada vez: es más variada, y a veces se le va un detalle.
 
 **Dónde falla:** el narrador adorna por gusto; el modelo no tiene intención, solo deja pasar opciones menos probables.
 
-### Diapositiva 18 · Cómo se entrena
+### Diapositiva 19 · Cómo se entrena
 
 **Analogía: el estudiante que resuelve miles de exámenes anteriores.** Aprende patrones de lo que suele preguntarse (procesar texto y predecir), después alguien le enseña a responder con orden (conversar) y al final un tutor premia las respuestas que más gustan (pulir).
 
 **Dónde falla:** el estudiante estudia el temario con un propósito; el modelo solo encontró regularidades en los textos. Y el tutor premia lo que gusta, que no siempre es lo correcto: de ahí la tendencia a coincidir.
 
-### Diapositiva 19 · Por qué predecir basta, y por qué no
+### Diapositiva 20 · Por qué predecir basta, y por qué no
 
 No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un dato que no estuvo en sus datos). La regla para decir: cuenta con sus datos y con lo que le pegas; lo demás lo completa con lo plausible.
 
-### Diapositiva 14 · Predecir la siguiente pieza
+### Diapositiva 15 · Predecir la siguiente pieza
 
 **Analogía principal: los refranes.** «Camarón que se duerme…»: nadie en la sala duda cómo sigue. No lo pensaron: lo han oído mil veces. El modelo hace eso con todo lo que ha leído, palabra por palabra.
 
@@ -154,13 +154,13 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 **Dónde falla:** el campesino mira el cielo real de hoy; el modelo solo ve el texto que le diste, no el mundo. Si no le das el contrato, «predice» uno.
 
-### Diapositiva 16 · La atención (cada pieza pondera a las demás)
+### Diapositiva 17 · La atención (cada pieza pondera a las demás)
 
 **Analogía: oír tu nombre en una fiesta.** En medio del ruido, si alguien dice tu nombre al otro lado, lo oyes. Tu oído le da peso a lo que importa. La autoatención hace eso con las palabras: para entender «banco», le da peso a «cuota» y «crédito», o a «río» y «orilla».
 
 **Dónde falla:** tú decides qué te importa; los pesos del modelo se ajustaron con datos para dar más peso a ciertas palabras para cuáles.
 
-### Diapositiva 20 · La alucinación
+### Diapositiva 21 · La alucinación
 
 **Analogía: el espejismo en la carretera caliente.** A mediodía la carretera parece mojada a lo lejos. No hay agua: el calor dobla la luz y produce una imagen muy convincente. No es una mentira; es un efecto del mecanismo, y se ve igual de real que el agua de verdad.
 
@@ -173,19 +173,19 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 **Dónde falla:** el espejismo siempre aparece en las mismas condiciones; la alucinación es más difícil de anticipar.
 
-### Diapositiva 21 · La ventana de contexto
+### Diapositiva 22 · La ventana de contexto
 
 **Analogía: la homilía larga.** De una homilía larga las personas retienen mejor el inicio y el final; lo de la mitad se va. A las personas nos pasa (se llama efecto de posición) y a los modelos con textos muy largos también.
 
 **Dónde falla:** a nosotros se nos olvida con el tiempo; el modelo tiene todo el texto delante, pero le da menos peso a lo de la mitad.
 
-### Diapositiva 22 · Los pesos congelados
+### Diapositiva 23 · Los pesos congelados
 
 **Analogía: la luz de las estrellas.** Cuando miramos una estrella, vemos la luz que salió de ella hace años. La estrella puede haber cambiado, o ya no existir. El modelo refleja el mundo como era cuando terminó su entrenamiento: lo posterior no está en sus datos, salvo que la aplicación lo busque y lo agregue al texto.
 
 **Dónde falla:** la luz de la estrella es un dato real del pasado; el modelo, además de saber cosas viejas, puede completar con cosas que nunca fueron ciertas.
 
-### Diapositiva 23 · La complacencia
+### Diapositiva 24 · La complacencia
 
 **Analogía: el perro que se entrena con premios.** Un perro repite lo que le da galleta, no lo que está bien. En el ajuste final, las respuestas que gustaban recibieron mayor puntaje, y los pesos se ajustaron hacia ellas.
 
@@ -193,7 +193,7 @@ No hay analogía: son tres ejemplos (un hecho, un patrón de razonamiento y un d
 
 ---
 
-### Diapositivas 28 y 29 · Pedir bien: iterar y técnicas (versión completa; en la versión 2, la 12)
+### Diapositivas 29 y 30 · Pedir bien: iterar y técnicas (versión completa; en la versión 2, la 12)
 
 **Analogía: el practicante nuevo.** La primera entrega de un practicante rara vez sale perfecta: se le dice «más corto», «para el gerente, no para el cliente», «agrega la tabla». Cada comentario corrige un fallo concreto de la entrega anterior; no se le pide empezar de cero. Con una IA es igual: se lee la respuesta, se identifica qué falló y se agrega una frase que lo corrige.
 

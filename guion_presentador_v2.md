@@ -6,7 +6,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Diseño:** asertivo-evidencial. Cada título afirma la idea y la diapositiva muestra la evidencia; la explicación se dice, no se lee. Por eso este guion es más largo que el texto en pantalla.
 
-**Tiempos (120 min, clase virtual):** Parte 1 · Lo básico = 44 min (diapositivas 1 a 14) · Pausa = 5 min (15) · Parte 2 = 66 min (16 a 25: cuatro demostraciones en vivo de 10 min, roles y tareas 10, futuro 8, cierre y preguntas 8) · Margen para fallas de conexión = 5 min · La 20 (tarea opcional) está oculta · Anexo de consulta (26).
+**Tiempos (120 min, clase virtual):** Parte 1 · Lo básico = 46 min (diapositivas 1 a 15) · Pausa = 5 min (16) · Parte 2 = 64 min (17 a 26: cuatro demostraciones en vivo de 10 min, roles y tareas 10, futuro 8, cierre y preguntas 6) · Margen para fallas de conexión = 5 min · La 21 (tarea opcional) está oculta · Anexo de consulta (27).
 
 **Cómo se participa:** el presentador opera la herramienta en pantalla compartida; el público predice, vota y corrige por el chat. Cada intervención es de un número, una letra o una frase, y de un minuto como máximo. El trabajo individual es opcional y para después.
 
@@ -15,29 +15,30 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 1 | Portada | 2 |
 | 2 | Misma factura, dos respuestas | 4 |
 | 3 | La regla del colegio: muestre el procedimiento | 3 |
-| 4 | Seis tareas que ya funcionan | 3 |
-| 5 | Cómo funciona en una idea: calcula qué sigue | 4 |
-| 6 | La alucinación: la más probable no tiene respaldo | 4 |
-| 7 | Límite 1: la ventana de contexto | 3 |
-| 8 | Límite 2: el modelo no se modifica con tu chat | 2 |
-| 9 | Límite 3: tendencia a coincidir (complacencia) | 3 |
-| 10 | Límite 4: búsqueda y archivos | 2 |
-| 11 | Una buena instrucción tiene cuatro partes | 6 |
-| 12 | Pedir bien se mejora por versiones: cada una corrige un fallo | 2 |
-| 13 | Revisar en 30 segundos | 4 |
-| 14 | Antes de pegar, quita lo que identifica | 2 |
-| 15 | Pausa | 5 |
-| 16 | Demostración 1 · Del chat a la tabla de compromisos | 10 |
-| 17 | Demostración 2 · Pregúntale al contrato por un caso real | 10 |
-| 18 | Demostración 3 · Que el total cuadre no significa que la factura esté bien | 10 |
-| 19 | Demostración 4 · Poner a prueba un reclamo | 10 |
-| 20 | Tarea opcional: un caso propio (diapositiva oculta) | 0 |
-| 21 | Del rol a las tareas: ejemplo de una secretaría | 5 |
-| 22 | Roles comunes: qué se apoya hoy en IA | 5 |
-| 23 | Tres escuelas sobre el futuro de la IA | 4 |
-| 24 | Cómo prepararse para el cambio | 4 |
-| 25 | Cierre: resumen | 8 |
-| 26 | Anexo: herramientas por formato | consulta |
+| 4 | Un computador ejecuta instrucciones; ahora se pueden dar en lenguaje natural | 3 |
+| 5 | Seis tareas que ya funcionan | 3 |
+| 6 | Cómo funciona en una idea: calcula qué sigue | 4 |
+| 7 | La alucinación: la más probable no tiene respaldo | 4 |
+| 8 | Límite 1: la ventana de contexto | 3 |
+| 9 | Límite 2: el modelo no se modifica con tu chat | 2 |
+| 10 | Límite 3: tendencia a coincidir (complacencia) | 3 |
+| 11 | Límite 4: búsqueda y archivos | 2 |
+| 12 | Una buena instrucción tiene cuatro partes | 5 |
+| 13 | Pedir bien se mejora por versiones: cada una corrige un fallo | 2 |
+| 14 | Revisar en 30 segundos | 4 |
+| 15 | Antes de pegar, quita lo que identifica | 2 |
+| 16 | Pausa | 5 |
+| 17 | Demostración 1 · Del chat a la tabla de compromisos | 10 |
+| 18 | Demostración 2 · Pregúntale al contrato por un caso real | 10 |
+| 19 | Demostración 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 20 | Demostración 4 · Poner a prueba un reclamo | 10 |
+| 21 | Tarea opcional: un caso propio (diapositiva oculta) | 0 |
+| 22 | Del rol a las tareas: ejemplo de una secretaría | 5 |
+| 23 | Roles comunes: qué se apoya hoy en IA | 5 |
+| 24 | Tres escuelas sobre el futuro de la IA | 4 |
+| 25 | Cómo prepararse para el cambio | 4 |
+| 26 | Cierre: resumen | 6 |
+| 27 | Anexo: herramientas por formato | consulta |
 
 ---
 
@@ -96,7 +97,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 3 · La regla del colegio: muestre el procedimiento (3 min)
 
-**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas: Parte 1 (44 min), pausa, Parte 2 (66 min) y 5 de margen.
+**En pantalla:** Una hoja de cuaderno con la respuesta de una IA («Total a pagar: $2.194.850 ✅») encerrada en rojo y la nota del profesor «¿Y el procedimiento?». Al lado, lo que van a poder hacer al salir. Abajo, la ruta de dos horas: Parte 1 (46 min), pausa, Parte 2 (64 min) y 5 de margen.
 
 **Qué decir**
 
@@ -120,7 +121,40 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 4 · Seis tareas que ya funcionan (3 min)
+## Diapositiva 4 · Un computador ejecuta instrucciones; ahora se pueden dar en lenguaje natural (3 min)
+
+**En pantalla:** Tabla de cuatro formas de dar instrucciones a un computador (binario, código, ventanas y botones, lenguaje natural) y quién puede usar cada una. Abajo: el lenguaje natural admite varias lecturas; hay que explicar bien y revisar.
+
+**Qué decir**
+
+> Antes de hablar de IA, volvamos a lo básico: ¿qué es un computador? Una máquina que recibe datos, ejecuta instrucciones sobre ellos, guarda y entrega un resultado. ¿Para qué sirve? Para hacer, rápido y sin cansarse, lo que se le indique: sumar una nómina, guardar un contrato, mostrar un video.
+>
+> Lo que ha cambiado es la forma de darle las instrucciones. El procesador ejecuta binario, ceros y unos. Escribir así es muy difícil, y por eso aparecieron los lenguajes de programación: se escribe código y un programa lo traduce a binario. Después llegaron las ventanas y los botones: cualquiera puede usar el computador, pero solo hace las opciones que alguien programó antes.
+>
+> La capa nueva es el lenguaje natural: escribir o hablar como hablamos. Un modelo de lenguaje procesa la frase y genera una respuesta, un texto, una tabla o incluso código que el computador ejecuta. Una persona que no programa ya puede pedir cosas que antes requerían un programador.
+>
+> Con una diferencia importante: el código es exacto; una frase en español admite varias lecturas, y la respuesta puede no ser lo que se quería, o traer datos sin respaldo. Por eso hoy vemos dos habilidades: explicar bien lo que se necesita y revisar lo que sale.
+
+**En el chat**
+
+«Escriban una cosa que le pedirían a un computador con sus palabras y que antes no sabían cómo hacer.»
+
+**Qué hacer**
+
+- Dibuja o señala la secuencia: entrada, instrucciones, resultado.
+- Retoma una o dos respuestas del chat cuando llegues a la instrucción de cuatro partes.
+
+**Ojo**
+
+- Es una simplificación: entre el binario y los lenguajes actuales hubo otros pasos (ensamblador, líneas de comandos), y los asistentes de voz anteriores ya aceptaban frases, con órdenes limitadas.
+- No digas que el computador «entiende» u «obedece»: un modelo procesa el texto y genera una respuesta; por debajo el computador sigue ejecutando binario.
+- Para que la respuesta se convierta en acciones (enviar un correo, mover archivos) la aplicación tiene que tener esa función y los permisos.
+
+**Puente:** «Veamos qué tareas ya se pueden pedir así.»
+
+---
+
+## Diapositiva 5 · Seis tareas que ya funcionan (3 min)
 
 **En pantalla:** Seis tarjetas con icono: ordenar el caos, revisar documentos, leer fotos y cifras, redactar con tono, probar argumentos, armar plantillas.
 
@@ -137,7 +171,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 **Qué hacer**
 
 - Pide tres ejemplos del grupo («¿qué tarea de su semana cae aquí?») y ubícalos señalando la tarjeta.
-- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 25.
+- Si alguien propone «que decida por mí», anótalo: lo retomas en la diapositiva 26.
 
 **Ojo**
 
@@ -147,7 +181,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 5 · Cómo funciona en una idea: calcula qué sigue (4 min)
+## Diapositiva 6 · Cómo funciona en una idea: calcula qué sigue (4 min)
 
 **En pantalla:** La frase «Voy al banco a» partida en piezas, una caja «El modelo calcula qué pieza es más probable» y tres opciones de siguiente pieza con porcentajes ilustrativos (pagar, retirar, sacar). Abajo: «Como un refrán: Camarón que se duerme…, y todos saben cómo sigue».
 
@@ -179,7 +213,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 6 · La alucinación: la más probable no tiene respaldo (4 min)
+## Diapositiva 7 · La alucinación: la más probable no tiene respaldo (4 min)
 
 **En pantalla:** «El contrato vence en…» con tres opciones (30 días 74 %, diciembre 19 %, 2029 7 %), un sello «Ninguna sale de tu contrato», la nota «Como un espejismo en la carretera: se ve real y no hay agua» y la frase «El tono es el mismo cuando acierta y cuando falla».
 
@@ -206,7 +240,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 7 · Límite 1: la ventana de contexto (3 min)
+## Diapositiva 8 · Límite 1: la ventana de contexto (3 min)
 
 **En pantalla:** Barras en forma de U: el inicio y el final de un texto largo reciben atención alta; la mitad, baja. Encima: «Precisión según la posición del dato: más alta al inicio y al final».​ Al lado: «Pega el fragmento clave o divide por secciones».
 
@@ -235,7 +269,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 8 · Límite 2: el modelo no se modifica con tu chat (2 min)
+## Diapositiva 9 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
 **En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
 
@@ -261,7 +295,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 9 · Límite 3: tendencia a coincidir (complacencia) (3 min)
+## Diapositiva 10 · Límite 3: tendencia a coincidir (complacencia) (3 min)
 
 **En pantalla:** Dos chats lado a lado. «Así no»: «¿Está buena mi idea?» → «¡Excelente idea!». «Así sí»: «Encuentra 3 fallos graves» → una lista de fallos. Al pie: «Como los «me gusta»: si se premia lo que gusta, se produce más de lo que gusta».
 
@@ -289,7 +323,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 10 · Límite 4: búsqueda y archivos (2 min)
+## Diapositiva 11 · Límite 4: búsqueda y archivos (2 min)
 
 **En pantalla:** Tres pasos: busca o procesa, cita una fuente, tú abres la fuente. Abajo: «¿Dice exactamente eso?».
 
@@ -311,7 +345,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ---
 
-## Diapositiva 11 · Una buena instrucción tiene cuatro partes (6 min)
+## Diapositiva 12 · Una buena instrucción tiene cuatro partes (5 min)
 
 **En pantalla:** Una instrucción de ejemplo dividida en cuatro partes con etiquetas de color: fuente, tarea, reglas y formato.
 
@@ -334,7 +368,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ---
 
-## Diapositiva 12 · Pedir bien se mejora por versiones: cada una corrige un fallo (2 min)
+## Diapositiva 13 · Pedir bien se mejora por versiones: cada una corrige un fallo (2 min)
 
 **En pantalla:** Tabla de cuatro versiones de una instrucción para convertir un acta en tabla de compromisos: qué se agrega (fuente y tarea, reglas, formato, un ejemplo) y qué fallo suele corregir. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
 
@@ -368,7 +402,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ---
 
-## Diapositiva 13 · Revisar en 30 segundos (4 min)
+## Diapositiva 14 · Revisar en 30 segundos (4 min)
 
 **En pantalla:** Cuatro preguntas de revisión con icono: ¿respondió todo?, textual o supuesto, cita exacta, números y fechas. Un cronómetro con «30 s».
 
@@ -395,7 +429,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ---
 
-## Diapositiva 14 · Antes de pegar, quita lo que identifica (2 min)
+## Diapositiva 15 · Antes de pegar, quita lo que identifica (2 min)
 
 **En pantalla:** «Juan Pérez · CC 1.020.345 · Cra 7 # 45-10» se convierte en «[NOMBRE] · CC [XXX] · [DIRECCIÓN]». Debajo, dos avisos: política de la empresa y datos que identifican indirectamente.
 
@@ -418,7 +452,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ---
 
-## Diapositiva 15 · Pausa (5 min)
+## Diapositiva 16 · Pausa (5 min)
 
 **En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, cuatro demostraciones en vivo; ten el chat a la mano.
 
@@ -439,7 +473,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ---
 
-## Diapositiva 16 · Demostración 1 · Del chat a la tabla de compromisos (10 min)
+## Diapositiva 17 · Demostración 1 · Del chat a la tabla de compromisos (10 min)
 
 **En pantalla:** Barra de tiempo (2 predecir, 5 ejecutar, 3 corregir), el esqueleto de una tabla de cinco columnas y la regla «Si no está en el chat: Por definir».
 
@@ -470,7 +504,7 @@ Predecir: «Escriban cuál compromiso cuesta más plata si falla». Corregir: «
 
 ---
 
-## Diapositiva 17 · Demostración 2 · Pregúntale al contrato por un caso real (10 min)
+## Diapositiva 18 · Demostración 2 · Pregúntale al contrato por un caso real (10 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª sobre el aviso con 90 días y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -501,7 +535,7 @@ Predecir: «El contrato exige un depósito en dinero. ¿Creen que es legal en vi
 
 ---
 
-## Diapositiva 18 · Demostración 3 · Que el total cuadre no significa que la factura esté bien (10 min)
+## Diapositiva 19 · Demostración 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, «Verifica cada línea: cantidad × precio» y «Pide el cálculo de cada línea».
 
@@ -530,7 +564,7 @@ Predecir: «Con la pregunta floja, ¿encontrará el error? Sí o no». Corregir:
 
 ---
 
-## Diapositiva 19 · Demostración 4 · Poner a prueba un reclamo (10 min)
+## Diapositiva 20 · Demostración 4 · Poner a prueba un reclamo (10 min)
 
 **En pantalla:** Barra de tiempo y dos columnas: a la izquierda la instrucción («Estoy en Colombia. No me des la razón…»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme).
 
@@ -559,7 +593,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ---
 
-## Diapositiva 20 · Tarea opcional: un caso propio (diapositiva oculta) (0 min)
+## Diapositiva 21 · Tarea opcional: un caso propio (diapositiva oculta) (0 min)
 
 **En pantalla:** Oculta en la presentación. Tres tarjetas: pide, revisa y corrige.
 
@@ -575,7 +609,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ---
 
-## Diapositiva 21 · Del rol a las tareas: ejemplo de una secretaría (5 min)
+## Diapositiva 22 · Del rol a las tareas: ejemplo de una secretaría (5 min)
 
 **En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
 
@@ -615,7 +649,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ---
 
-## Diapositiva 22 · Roles comunes: qué se apoya hoy en IA (5 min)
+## Diapositiva 23 · Roles comunes: qué se apoya hoy en IA (5 min)
 
 **En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
 
@@ -647,7 +681,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ---
 
-## Diapositiva 23 · Tres escuelas sobre el futuro de la IA (4 min)
+## Diapositiva 24 · Tres escuelas sobre el futuro de la IA (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
 
@@ -682,7 +716,7 @@ Encuesta: «¿Cuál postura les parece más probable? 1, 2 o 3». Pide a una per
 
 ---
 
-## Diapositiva 24 · Cómo prepararse para el cambio (4 min)
+## Diapositiva 25 · Cómo prepararse para el cambio (4 min)
 
 **En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
 
@@ -712,7 +746,7 @@ Encuesta: «¿Cuál postura les parece más probable? 1, 2 o 3». Pide a una per
 
 ---
 
-## Diapositiva 25 · Cierre: resumen (8 min)
+## Diapositiva 26 · Cierre: resumen (6 min)
 
 **En pantalla:** «Resumen: pedir, revisar y cuidar los datos», tres ideas con icono (pide con 4 partes, revisa en 30 segundos, cuida los datos).
 
@@ -739,7 +773,7 @@ Abre preguntas por chat o micrófono. Si no hay, pregunta: «¿En qué tarea con
 
 ---
 
-## Diapositiva 26 · Anexo: herramientas por formato (consulta)
+## Diapositiva 27 · Anexo: herramientas por formato (consulta)
 
 **En pantalla:** Herramientas para casi todo (ChatGPT, Gemini, Claude, Copilot, Meta AI) y cuatro bloques por formato de entrada: audio, imagen, 3D y texto.
 

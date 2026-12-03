@@ -3,12 +3,12 @@
 Materiales completos para un taller práctico de 2 horas sobre fundamentos de Inteligencia Artificial, pensamiento crítico y aplicaciones reales.
 
 ## Dos versiones
-- **Versión 1 (completa, 41 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
-- **Versión 2 (sencilla, 26 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, cómo mejorar la instrucción por versiones, revisión en 30 segundos, cuidado de datos, 4 demostraciones en vivo de 10 minutos pensadas para clase virtual (el público predice y corrige por el chat), una tarea opcional con caso propio y dos diapositivas finales: las tres escuelas sobre el futuro de la IA y qué hacer para prepararse.
+- **Versión 1 (completa, 42 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
+- **Versión 2 (sencilla, 27 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, cómo mejorar la instrucción por versiones, revisión en 30 segundos, cuidado de datos, 4 demostraciones en vivo de 10 minutos pensadas para clase virtual (el público predice y corrige por el chat), una tarea opcional con caso propio y dos diapositivas finales: las tres escuelas sobre el futuro de la IA y qué hacer para prepararse.
 
 ## Contenido del repositorio
-- **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 para clase virtual (44 min de lo básico, pausa de 5, 66 min de demostraciones, conversación y cierre, 5 de margen). Las hojas de trabajo quedan como práctica opcional para después.
-- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 41 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
+- **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 para clase virtual (46 min de lo básico, pausa de 5, 64 min de demostraciones, conversación y cierre, 5 de margen). Las hojas de trabajo quedan como práctica opcional para después.
+- **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 42 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
 - **`analogias_para_explicar_ia.md`**: Analogías de la naturaleza y la vida diaria para explicar cada concepto sin matemáticas (río, agua en la montaña, refranes, espejismo…), con qué se corresponde con qué y dónde falla cada una.
@@ -27,7 +27,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 3. Las notas del presentador se conservan en la conversión; para verlas usa **Ver → Mostrar notas del orador** dentro de Google Slides.
 
 ## Estructura del taller
-- **Parte 1 (53 min, diapositivas 1–25):** apertura con un caso real, objetivos, qué tareas ya resuelve la IA, qué significa ser inteligente, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
-- **Pausa (5 min, diapositiva 26).**
-- **Parte 2 (62 min, diapositivas 27–40):** instrucción de 4 partes, dos diapositivas sobre cómo pedir mejor (iterar por versiones y cuatro técnicas, basadas en el tutorial de prompting de la Semana 7 de MAIA), revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, dos diapositivas para mapear cargos a tareas y herramientas de IA (`mapeo_roles_a_ia.md`), las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
-- **Anexo (diapositiva 41):** herramientas por formato, para consulta.
+- **Parte 1 (54 min, diapositivas 1–26):** apertura con un caso real, objetivos, qué es un computador y cómo se le dan instrucciones hoy, qué tareas ya resuelve la IA, qué significa ser inteligente, cómo se ajusta (datos, sesgo, ajuste, neuronas), una red de verdad con pesos reales (la luz y el interruptor), cómo procesa texto, genera y se entrena un modelo de lenguaje, por qué alucina, cuatro límites prácticos y las 4 preguntas para evaluar cualquier sistema.
+- **Pausa (5 min, diapositiva 27).**
+- **Parte 2 (61 min, diapositivas 28–41):** instrucción de 4 partes, dos diapositivas sobre cómo pedir mejor (iterar por versiones y cuatro técnicas, basadas en el tutorial de prompting de la Semana 7 de MAIA), revisión en 30 segundos, privacidad y 4 estaciones de 10 minutos con hojas de trabajo, dos diapositivas para mapear cargos a tareas y herramientas de IA (`mapeo_roles_a_ia.md`), las tres escuelas de predicción sobre el futuro de la IA, qué hacer para prepararse (actas, contratos, facturas y reclamos).
+- **Anexo (diapositiva 42):** herramientas por formato, para consulta.
