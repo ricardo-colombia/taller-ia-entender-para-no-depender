@@ -18,9 +18,9 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 6 | ¿Qué es ser inteligente? | 2 |
 | 7 | Con más casos, un médico gana experiencia y un modelo se ajusta | 2 |
 | 8 | El sesgo: quien no está en los datos | 2 |
-| 9 | Aprender es bajar el error | 2 |
+| 9 | Entrenar es bajar el error | 2 |
 | 10 | Neuronas y redes | 2 |
-| 11 | Una neurona aprende a prender la luz | 2 |
+| 11 | Una sola neurona se ajusta para prender la luz | 2 |
 | 12 | Pulsar para cambiar la luz: una neurona no alcanza | 2 |
 | 13 | Dos neuronas en el medio lo resuelven | 2 |
 | 14 | A gran escala: lo mismo, con más pesos | 2 |
@@ -42,11 +42,11 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 30 | Cuatro técnicas para pedir mejor, con su cuándo | 2 |
 | 31 | Revisar en 30 segundos | 2 |
 | 32 | Antes de pegar, quita lo que identifica | 2 |
-| 33 | Estación 1 · Del chat a la tabla de compromisos | 10 |
-| 34 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
-| 35 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
-| 36 | Estación 4 · Blindar un reclamo | 10 |
-| 37 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 33 | Del rol a las tareas: ejemplo de una secretaría | 2 |
+| 34 | Estación 1 · Del chat a la tabla de compromisos | 10 |
+| 35 | Estación 2 · Pregúntale al contrato por tu caso real | 10 |
+| 36 | Estación 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 37 | Estación 4 · Blindar un reclamo | 10 |
 | 38 | Roles comunes: qué se apoya hoy en IA | 2 |
 | 39 | Tres escuelas sobre el futuro de la IA | 2 |
 | 40 | Cómo prepararse para el cambio | 2 |
@@ -126,7 +126,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - No conviertas la analogía en sermón: con una frase basta. La idea vuelve sola en la revisión de 30 segundos (28) y en la estación 3 (32).
 - Los tres objetivos son también tu evaluación: en el cierre pregunta si cada persona puede hacer las tres cosas.
 
-**Puente:** «Empecemos por lo que la IA ya hace bien hoy.»
+**Puente:** «Primero, qué cambió en la forma de darle instrucciones a un computador.»
 
 ---
 
@@ -178,7 +178,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - En «leer fotos y cifras», aclara que extraer funciona bien y calcular hay que verificarlo; lo veremos en la estación 3.
 
-**Puente:** «Para pedir bien hay que saber qué hay adentro. Empecemos por cómo se ajusta.»
+**Puente:** «Para pedir bien hay que saber qué hay adentro. Primero, una palabra: inteligencia.»
 
 ---
 
@@ -268,7 +268,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 9 · Aprender es bajar el error (2 min)
+## Diapositiva 9 · Entrenar es bajar el error (2 min)
 
 **En pantalla:** El perfil de una montaña: gotas de agua que bajan desde la cima, una laguna a mitad del cerro («parece el fondo y no lo es») y el fondo del valle. Abajo, la correspondencia: altura → error, bajar → ajustar los pesos, fondo → modelo calibrado, y la fórmula para curiosos.
 
@@ -322,7 +322,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 11 · Una neurona aprende a prender la luz (2 min)
+## Diapositiva 11 · Una sola neurona se ajusta para prender la luz (2 min)
 
 **En pantalla:** Un interruptor, una neurona y un bombillo; el grosor de la línea naranja es el peso. A la derecha, una tabla de entrenamiento con cuatro momentos (ronda 0, 5, 20 y 100): el peso y el empujón de la neurona y dos barras que muestran cuánto prende la luz con el interruptor apagado (debe quedar en 0 %) y prendido (debe quedar en 100 %). Abajo: «La regla no se programó: el peso se ajustó bajando el error».
 
@@ -530,7 +530,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Las probabilidades son ilustrativas.
 - En las aplicaciones de chat normalmente no controlas la temperatura; en las herramientas para programadores sí.
 
-**Puente:** «Falta lo más importante: cómo se ajustó con todo esto.»
+**Puente:** «Falta lo más importante: cómo se entrenó todo esto.»
 
 ---
 
@@ -756,7 +756,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - Empieza puntual: el bloque 2 tiene el tiempo justo.
 
-**Puente:** «Antes de practicar, tres herramientas rápidas.»
+**Puente:** «Antes de practicar: cómo pedir y cómo revisar.»
 
 ---
 
@@ -779,7 +779,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 - Si alguien pregunta por el «rol» («actúa como…»): es útil, va dentro de la tarea; lo verán en la estación 4.
 
-**Puente:** «Pedir bien es la mitad. La otra mitad es revisar.»
+**Puente:** «La primera versión rara vez sale perfecta: se mejora por versiones.»
 
 ---
 
@@ -888,17 +888,53 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - No des asesoría legal: el punto es «revisa la política y, ante la duda, usa los casos de prueba».
 - Cambiar el nombre por [NOMBRE] es seudonimizar; si el resto del texto identifica, no basta.
 
+**Puente:** «Antes de las estaciones, un cargo visto como lista de tareas.»
+
+---
+
+## Diapositiva 33 · Del rol a las tareas: ejemplo de una secretaría (2 min)
+
+**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
+
+**Qué decir**
+
+> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
+>
+> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
+>
+> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
+>
+> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
+>
+> Una palabra que van a oír: «agente». Es un programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas, como el calendario o el correo, dentro de límites que usted fija. No es una persona; es una automatización que decide el siguiente paso con base en instrucciones.
+>
+> Cuatro de estas tareas las van a hacer ahora en las estaciones: los pendientes de una reunión, un contrato, una factura y un reclamo. El método para llevarlo a su propio cargo lo vemos después, con otros roles.
+
+**Qué hacer**
+
+- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; lo trabajan en «Tu caso» o en casa con la hoja mapeo_roles_a_ia.md.
+- Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
+
+**Ojo**
+
+- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
+- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
+- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
+- Ejemplos de categorías con productos reales de voz para agendar citas (según una guía de CloudTalk de julio de 2026, que es de un proveedor y no es neutral): Smith.ai, Retell AI, Bland AI, Vapi. Menciónalos solo como ejemplos y verifica disponibilidad y precio antes del taller.
+- Datos personales en Colombia: la Ley 1581 de 2012 exige autorización previa, expresa e informada del titular para tratar sus datos, y la Superintendencia de Industria y Comercio (SIC) ha dicho que aplica también a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias; no es asesoría legal: confirma con el texto de la SIC o con un abogado.
+- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren. Lo marcado como «A futuro cercano» es expectativa, no hecho.
+
 **Puente:** «Ahora sí, a las estaciones.»
 
 ---
 
-## Diapositiva 33 · Estación 1 · Del chat a la tabla de compromisos (10 min)
+## Diapositiva 34 · Estación 1 · Del chat a la tabla de compromisos (10 min)
 
 **En pantalla:** Barra de tiempo (1 minuto leer, 7 hacer, 2 compartir), el esqueleto de una tabla de cinco columnas (compromiso, responsable, fecha, estado, riesgo con cita) y la regla «Si no está en el chat: Por definir. Y pide la lista de supuestos».
 
 **Qué decir**
 
-> Estación uno, hoja de trabajo 1. Es un chat real de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Es un caso donde la IA ahorra tiempo. La instrucción le pide la tabla y, al final, la lista de supuestos que hizo.
+> Estación uno, hoja de trabajo 1, con una de esas tareas: los pendientes de una reunión. Es un chat real de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Es un caso donde la IA ahorra tiempo. La instrucción le pide la tabla y, al final, la lista de supuestos que hizo.
 >
 > Antes de mirar la tabla, busquen ustedes en el chat el compromiso que más plata cuesta si falla.
 
@@ -917,7 +953,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 34 · Estación 2 · Pregúntale al contrato por tu caso real (10 min)
+## Diapositiva 35 · Estación 2 · Pregúntale al contrato por tu caso real (10 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª («…salvo aviso escrito con 90 días de antelación al vencimiento») y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -942,7 +978,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 35 · Estación 3 · Que el total cuadre no significa que la factura esté bien (10 min)
+## Diapositiva 36 · Estación 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, una calculadora con «Verifica cada línea: cantidad × precio» y la regla «Pide el cálculo de cada línea, no solo del total».
 
@@ -967,7 +1003,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ---
 
-## Diapositiva 36 · Estación 4 · Blindar un reclamo (10 min)
+## Diapositiva 37 · Estación 4 · Blindar un reclamo (10 min)
 
 **En pantalla:** Barra de tiempo y dos columnas unidas por una flecha: a la izquierda la instrucción («Estoy en Colombia. No me des la razón. Actúa como el área jurídica del operador.»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme). Abajo: «Una contraparte que objeta, no una que aprueba por defecto».
 
@@ -988,43 +1024,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Si el modelo cita plazos o normas, verifícalos en la fuente oficial: es donde más se inventa. Referencia para el instructor: la compensación automática por falta de disponibilidad del servicio de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y no es «el triple» sino proporcional al tiempo sin servicio. GPT-6 Luna lo encontró con búsqueda web y lo citó bien en la prueba.
 - Si vas corto de tiempo, esta estación puede hacerse como demo en pantalla.
 
-**Puente:** «Veamos cómo se aplica esto a los cargos de una empresa.»
-
----
-
-## Diapositiva 37 · Del rol a las tareas: ejemplo de una secretaría (2 min)
-
-**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
-
-**Qué decir**
-
-> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
->
-> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
->
-> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
->
-> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
->
-> Una palabra que van a oír: «agente». Es un programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas, como el calendario o el correo, dentro de límites que usted fija. No es una persona; es una automatización que decide el siguiente paso con base en instrucciones.
->
-> El método tiene cuatro pasos y está resumido abajo en la diapositiva siguiente: listar las tareas del rol, marcar las repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
-
-**Qué hacer**
-
-- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; lo trabajan en «Tu caso» o en casa con la hoja mapeo_roles_a_ia.md.
-- Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
-
-**Ojo**
-
-- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
-- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
-- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
-- Ejemplos de categorías con productos reales de voz para agendar citas (según una guía de CloudTalk de julio de 2026, que es de un proveedor y no es neutral): Smith.ai, Retell AI, Bland AI, Vapi. Menciónalos solo como ejemplos y verifica disponibilidad y precio antes del taller.
-- Datos personales en Colombia: la Ley 1581 de 2012 exige autorización previa, expresa e informada del titular para tratar sus datos, y la Superintendencia de Industria y Comercio (SIC) ha dicho que aplica también a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias; no es asesoría legal: confirma con el texto de la SIC o con un abogado.
-- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren. La columna «A futuro cercano» es expectativa, no hecho.
-
-**Puente:** «Veamos los mismos pasos en otros cargos comunes.»
+**Puente:** «Volvamos a los cargos: el mismo método sirve para otros roles de una empresa.»
 
 ---
 
@@ -1056,7 +1056,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - Evita el tono de alarma: es un ejercicio de análisis de tareas.
 - Antes de automatizar una tarea con datos de clientes: autorización de datos (Ley 1581), y avisar al cliente que habla con una IA es buena práctica (no verifiqué que la ley lo exija).
 
-**Puente:** «Gane quien gane, hay cosas por hacer.»
+**Puente:** «¿Y hacia dónde va esto? Hay tres posturas y todavía no hay consenso.»
 
 ---
 

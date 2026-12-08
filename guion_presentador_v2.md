@@ -28,12 +28,12 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 | 14 | Revisar en 30 segundos | 4 |
 | 15 | Antes de pegar, quita lo que identifica | 2 |
 | 16 | Pausa | 5 |
-| 17 | Demostración 1 · Del chat a la tabla de compromisos | 10 |
-| 18 | Demostración 2 · Pregúntale al contrato por un caso real | 10 |
-| 19 | Demostración 3 · Que el total cuadre no significa que la factura esté bien | 10 |
-| 20 | Demostración 4 · Poner a prueba un reclamo | 10 |
-| 21 | Tarea opcional: un caso propio (diapositiva oculta) | 0 |
-| 22 | Del rol a las tareas: ejemplo de una secretaría | 5 |
+| 17 | Del rol a las tareas: ejemplo de una secretaría | 5 |
+| 18 | Demostración 1 · Del chat a la tabla de compromisos | 10 |
+| 19 | Demostración 2 · Pregúntale al contrato por un caso real | 10 |
+| 20 | Demostración 3 · Que el total cuadre no significa que la factura esté bien | 10 |
+| 21 | Demostración 4 · Poner a prueba un reclamo | 10 |
+| 22 | Tarea opcional: un caso propio (diapositiva oculta) | 0 |
 | 23 | Roles comunes: qué se apoya hoy en IA | 5 |
 | 24 | Tres escuelas sobre el futuro de la IA | 4 |
 | 25 | Cómo prepararse para el cambio | 4 |
@@ -117,7 +117,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 - No conviertas la analogía en sermón: con una frase basta.
 - Los tres objetivos son también tu evaluación: en el cierre pregunta si cada persona puede hacer las tres cosas.
 
-**Puente:** «Empecemos por lo que la IA ya hace bien.»
+**Puente:** «Primero, qué cambió en la forma de darle instrucciones a un computador.»
 
 ---
 
@@ -454,11 +454,11 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ## Diapositiva 16 · Pausa (5 min)
 
-**En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, cuatro demostraciones en vivo; ten el chat a la mano.
+**En pantalla:** «Pausa · 5 minutos» y el aviso: al volver, tareas de un cargo y cuatro demostraciones en vivo.
 
 **Qué decir**
 
-> Cinco minutos. Al volver hago cuatro demostraciones en pantalla; ustedes predicen y corrigen por el chat.
+> Cinco minutos. Al volver vemos un cargo como lista de tareas y hago cuatro demostraciones en pantalla; ustedes predicen y corrigen por el chat.
 
 **Qué hacer**
 
@@ -469,17 +469,57 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 - Empieza puntual.
 
-**Puente:** «Vamos a las demostraciones.»
+**Puente:** «Antes de las demostraciones, un cargo visto como lista de tareas.»
 
 ---
 
-## Diapositiva 17 · Demostración 1 · Del chat a la tabla de compromisos (10 min)
+## Diapositiva 17 · Del rol a las tareas: ejemplo de una secretaría (5 min)
+
+**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
+
+**Qué decir**
+
+> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
+>
+> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
+>
+> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
+>
+> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
+>
+> Una palabra que van a oír: «agente». Es un programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas, como el calendario o el correo, dentro de límites que usted fija. No es una persona; es una automatización que decide el siguiente paso con base en instrucciones.
+>
+> Cuatro de estas tareas las vamos a ver en vivo ahora: los pendientes de una reunión, un contrato, una factura y un reclamo. El método para llevarlo a su propio cargo lo vemos después, con otros roles.
+
+**En el chat**
+
+«Escriban una tarea repetitiva de su cargo o de un cargo de su empresa.» Escoge dos y clasifícalas con el grupo: qué se apoya y qué sigue en la persona.
+
+**Qué hacer**
+
+- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; quien quiera lo trabaja después con la hoja mapeo_roles_a_ia.md.
+- Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
+
+**Ojo**
+
+- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
+- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
+- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
+- Ejemplos de categorías con productos reales de voz para agendar citas (según una guía de CloudTalk de julio de 2026, que es de un proveedor y no es neutral): Smith.ai, Retell AI, Bland AI, Vapi. Menciónalos solo como ejemplos y verifica disponibilidad y precio antes del taller.
+- Datos personales en Colombia: la Ley 1581 de 2012 exige autorización previa, expresa e informada del titular para tratar sus datos, y la Superintendencia de Industria y Comercio (SIC) ha dicho que aplica también a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias; no es asesoría legal: confirma con el texto de la SIC o con un abogado.
+- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren. Lo marcado como «A futuro cercano» es expectativa, no hecho.
+
+**Puente:** «Vamos a la primera demostración.»
+
+---
+
+## Diapositiva 18 · Demostración 1 · Del chat a la tabla de compromisos (10 min)
 
 **En pantalla:** Barra de tiempo (2 predecir, 5 ejecutar, 3 corregir), el esqueleto de una tabla de cinco columnas y la regla «Si no está en el chat: Por definir».
 
 **Qué decir**
 
-> Primera demostración. Es un chat de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Voy a pedir una tabla de compromisos y la lista de supuestos.
+> Primera demostración, con una de esas tareas: los pendientes de una reunión. Es un chat de comité de 28 mensajes, con ruido, emojis y cambios de decisión. Voy a pedir una tabla de compromisos y la lista de supuestos.
 >
 > Antes de ejecutar: miren el chat en pantalla y piensen cuál es el compromiso que más plata cuesta si falla.
 
@@ -504,7 +544,7 @@ Predecir: «Escriban cuál compromiso cuesta más plata si falla». Corregir: «
 
 ---
 
-## Diapositiva 18 · Demostración 2 · Pregúntale al contrato por un caso real (10 min)
+## Diapositiva 19 · Demostración 2 · Pregúntale al contrato por un caso real (10 min)
 
 **En pantalla:** Barra de tiempo, una cita de la cláusula 8.ª sobre el aviso con 90 días y una tarjeta «Cláusula 10.ª: depósito. ¿Es legal? Pregúntalo aparte».
 
@@ -535,7 +575,7 @@ Predecir: «El contrato exige un depósito en dinero. ¿Creen que es legal en vi
 
 ---
 
-## Diapositiva 19 · Demostración 3 · Que el total cuadre no significa que la factura esté bien (10 min)
+## Diapositiva 20 · Demostración 3 · Que el total cuadre no significa que la factura esté bien (10 min)
 
 **En pantalla:** Barra de tiempo, la factura ficticia de Clima Andino en miniatura, «Verifica cada línea: cantidad × precio» y «Pide el cálculo de cada línea».
 
@@ -564,7 +604,7 @@ Predecir: «Con la pregunta floja, ¿encontrará el error? Sí o no». Corregir:
 
 ---
 
-## Diapositiva 20 · Demostración 4 · Poner a prueba un reclamo (10 min)
+## Diapositiva 21 · Demostración 4 · Poner a prueba un reclamo (10 min)
 
 **En pantalla:** Barra de tiempo y dos columnas: a la izquierda la instrucción («Estoy en Colombia. No me des la razón…»); a la derecha lo que debe salir (3 razones para negarlo, las pruebas que faltan, una versión más firme).
 
@@ -589,11 +629,11 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 - Si cita plazos o normas, verifícalos en la fuente oficial: es donde más aparecen datos sin respaldo. Referencia: la compensación por falta de disponibilidad de internet está en la Resolución CRC 5050 de 2016, sección 11 (art. 2.1.11.1), y es proporcional al tiempo sin servicio.
 
-**Puente:** «Ahora veamos cómo se aplica esto a los cargos de una empresa.»
+**Puente:** «Volvamos a los cargos: el mismo método sirve para otros roles de una empresa.»
 
 ---
 
-## Diapositiva 21 · Tarea opcional: un caso propio (diapositiva oculta) (0 min)
+## Diapositiva 22 · Tarea opcional: un caso propio (diapositiva oculta) (0 min)
 
 **En pantalla:** Oculta en la presentación. Tres tarjetas: pide, revisa y corrige.
 
@@ -606,46 +646,6 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 - Comparte la hoja de trabajo y la hoja de técnicas al final.
 
 **Puente:** —
-
----
-
-## Diapositiva 22 · Del rol a las tareas: ejemplo de una secretaría (5 min)
-
-**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
-
-**Qué decir**
-
-> Una idea práctica: un cargo no se reemplaza de una vez; se divide en tareas, y cada tarea se evalúa por separado.
->
-> Tomemos una secretaría. Contesta llamadas y agenda citas: hoy existen asistentes de voz con IA que atienden, responden las preguntas frecuentes y escriben la cita en el calendario. Responde WhatsApp y correos: un chatbot puede responder con base en los documentos de la empresa, y la IA redacta borradores.
->
-> Maneja la agenda: hay asistentes con acceso al calendario que proponen horarios y envían recordatorios. Hace actas: la transcripción y el resumen son automáticos. Gestiona facturas, viajes y compras: hay lectura automática de documentos y reservas asistidas.
->
-> A futuro cercano, lo que se espera son agentes que ejecuten el trámite completo con límites que usted fija. Lo que sigue en la persona: lo urgente, lo delicado, el trato con clientes y la responsabilidad por el resultado.
->
-> Una palabra que van a oír: «agente». Es un programa que usa un modelo de lenguaje para ejecutar varios pasos y usar herramientas, como el calendario o el correo, dentro de límites que usted fija. No es una persona; es una automatización que decide el siguiente paso con base en instrucciones.
->
-> El método tiene cuatro pasos y está resumido abajo en la diapositiva siguiente: listar las tareas del rol, marcar las repetitivas y con reglas claras, elegir una herramienta por tarea, y probar con una sola tarea antes de ampliar.
-
-**En el chat**
-
-«Escriban una tarea repetitiva de su cargo o de un cargo de su empresa.» Escoge dos y clasifícalas con el grupo: qué se apoya y qué sigue en la persona.
-
-**Qué hacer**
-
-- No hagas el ejercicio completo aquí: son 2 minutos. Pide que cada persona elija en silencio un cargo de su empresa; quien quiera lo trabaja después con la hoja mapeo_roles_a_ia.md.
-- Si alguien da un cargo en voz alta, anota solo sus tres tareas más repetitivas.
-
-**Ojo**
-
-- Los nombres de herramientas cambian cada pocos meses: en las notas hay categorías, no marcas. Si mencionas una marca, verifica antes que sigue disponible y cuánto cuesta.
-- Con datos de clientes, revisa política de privacidad y contrato de la herramienta antes de conectarla (diapositiva sobre datos).
-- Esto describe tareas, no decisiones laborales. Si alguien pregunta por despidos o contratos, di que es un tema para su asesor laboral y que el taller no lo cubre.
-- Ejemplos de categorías con productos reales de voz para agendar citas (según una guía de CloudTalk de julio de 2026, que es de un proveedor y no es neutral): Smith.ai, Retell AI, Bland AI, Vapi. Menciónalos solo como ejemplos y verifica disponibilidad y precio antes del taller.
-- Datos personales en Colombia: la Ley 1581 de 2012 exige autorización previa, expresa e informada del titular para tratar sus datos, y la Superintendencia de Industria y Comercio (SIC) ha dicho que aplica también a llamadas hechas con IA (Circular Externa 002 de 2024 sobre IA y datos personales). Fuentes secundarias; no es asesoría legal: confirma con el texto de la SIC o con un abogado.
-- Honestidad: la mayoría de las empresas hoy automatiza tareas sueltas; un cargo completo depende de cuántas de sus tareas sean repetitivas y de cuánto error toleren. La columna «A futuro cercano» es expectativa, no hecho.
-
-**Puente:** «Veamos los mismos pasos en otros cargos comunes.»
 
 ---
 
@@ -677,7 +677,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 - Evita el tono de alarma: es un ejercicio de análisis de tareas.
 - Antes de automatizar una tarea con datos de clientes: autorización de datos (Ley 1581), y avisar al cliente que habla con una IA es buena práctica (no verifiqué que la ley lo exija).
 
-**Puente:** «Gane quien gane, hay cosas por hacer.»
+**Puente:** «¿Y hacia dónde va esto? Hay tres posturas y todavía no hay consenso.»
 
 ---
 
