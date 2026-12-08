@@ -271,7 +271,7 @@ Antes de mostrar las barras (o tapándolas): «Completen en el chat: Voy al banc
 
 ## Diapositiva 9 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
-**En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
+**En pantalla:** Diagrama con tres partes. A la izquierda, «Tu chat» con dos globos («Mi contrato vence en junio» y la respuesta). Una flecha verde («se guarda») va a «La app», que guarda archivos con tu información: historial, memoria y documentos. Una flecha naranja punteada, marcada «✕ no lo modifica», va a «El modelo»: pesos (números) fijos desde que terminó el entrenamiento, con una cuadrícula de números de ejemplo. Entre la app y el modelo, una flecha: en cada mensaje, la app le envía el texto. Abajo: algunas apps usan tus chats para entrenar modelos futuros; revisa la configuración de privacidad.
 
 **Qué decir**
 
@@ -370,7 +370,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ## Diapositiva 13 · Pedir bien se mejora por versiones: cada una corrige un fallo (2 min)
 
-**En pantalla:** Tabla de cuatro versiones de una instrucción para convertir un acta en tabla de compromisos: qué se agrega (fuente y tarea, reglas, formato, un ejemplo) y qué fallo suele corregir. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
+**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para convertir un acta en tabla de compromisos. En cada tarjeta se ve la instrucción acumulada como piezas apiladas; la pieza nueva va resaltada (fuente y tarea, + reglas, + formato, + ejemplo). Debajo, el fallo: la versión 1 sale larga y sin responsables ni fechas; la 2 corrige fechas sin respaldo; la 3, el texto corrido; la 4, los formatos de fecha. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
 
 **Qué decir**
 
@@ -683,7 +683,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ## Diapositiva 24 · Tres escuelas sobre el futuro de la IA (4 min)
 
-**En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
+**En pantalla:** Una línea horizontal con flecha, de «pocos años» a «décadas»: ¿qué tan rápido cambia el trabajo? Tres puntos sobre la línea con su tarjeta: 1 · Llega pronto (Amodei y Altman: en pocos años, trabajo de nivel experto), cerca del extremo izquierdo; 2 · Falta algo más (LeCun y Marcus: los modelos de lenguaje solos no bastan), en el medio; 3 · Tecnología normal (Narayanan y Kapoor: avanza, pero se adopta durante décadas), a la derecha. Abajo: son pronósticos de personas, no hechos; para tu trabajo sirve prepararse para las tres.
 
 **Qué decir**
 
@@ -708,6 +708,7 @@ Encuesta: «¿Cuál postura les parece más probable? 1, 2 o 3». Pide a una per
 
 **Ojo**
 
+- La posición de cada escuela en la línea es una simplificación: la escuela 2 no da un plazo; dice que falta otra idea, y por eso queda en el medio.
 - Las posturas se resumen de declaraciones públicas hasta noviembre de 2026 (Amodei en Davos, enero de 2026; la salida de LeCun de Meta y AMI Labs; «AI as Normal Technology» de Narayanan y Kapoor). Las verifiqué solo con prensa y artículos secundarios: antes del taller confirma las frases y fechas con las fuentes originales, porque cambian rápido.
 - Dónde falla la analogía de la quiniela: en un Mundial el resultado se conoce en un mes; aquí el partido dura años y los jugadores cambian de camiseta.
 - No metas política partidista ni juzgues a las personas: se explican las ideas.
@@ -718,7 +719,7 @@ Encuesta: «¿Cuál postura les parece más probable? 1, 2 o 3». Pide a una per
 
 ## Diapositiva 25 · Cómo prepararse para el cambio (4 min)
 
-**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
+**En pantalla:** Una línea de tiempo con tres marcas. Cada semana: practica (una tarea real con IA; anota qué corregiste). Cada mes: infórmate (una o dos fuentes confiables, 15 minutos). Cada tres meses: compara (repite la misma tarea con la herramienta nueva). Debajo, una franja que cubre todo: siempre, tu criterio (verificar y responder por el resultado sigue siendo tu trabajo). Abajo: anota en cada prueba qué corregiste; así ves si la herramienta mejora.
 
 **Qué decir**
 

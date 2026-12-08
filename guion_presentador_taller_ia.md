@@ -642,7 +642,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 23 · Límite 2: el modelo no se modifica con tu chat (2 min)
 
-**En pantalla:** Dos tarjetas: «El modelo: pesos (números) fijos» y «La app: archivos con tu información». Abajo, un aviso sobre privacidad.
+**En pantalla:** Diagrama con tres partes. A la izquierda, «Tu chat» con dos globos («Mi contrato vence en junio» y la respuesta). Una flecha verde («se guarda») va a «La app», que guarda archivos con tu información: historial, memoria y documentos. Una flecha naranja punteada, marcada «✕ no lo modifica», va a «El modelo»: pesos (números) fijos desde que terminó el entrenamiento, con una cuadrícula de números de ejemplo. Entre la app y el modelo, una flecha: en cada mensaje, la app le envía el texto. Abajo: algunas apps usan tus chats para entrenar modelos futuros; revisa la configuración de privacidad.
 
 **Qué decir**
 
@@ -785,7 +785,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 29 · Pedir bien es un proceso: cada versión corrige un fallo (2 min)
 
-**En pantalla:** Tabla de cuatro versiones de una instrucción para describir un producto a partir de su ficha técnica: qué se agrega en cada una y qué fallo corrige (fuente, longitud, enfoque, formato). Abajo: cada ajuste responde a un fallo de la respuesta anterior.
+**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para describir una silla de oficina a partir de su ficha técnica. En cada tarjeta se ve la instrucción acumulada como piezas apiladas; la pieza nueva va resaltada (tarea y ficha, + longitud, + público y enfoque, + formato). Debajo, el fallo que corrige cada versión. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
 
 **Qué decir**
 
@@ -814,7 +814,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 30 · Cuatro técnicas para pedir mejor, con su cuándo (2 min)
 
-**En pantalla:** Tabla de cuatro técnicas (delimitar, dividir en pasos, dar ejemplos, pedir el razonamiento) con qué es cada una y cuándo sirve. Abajo: sin ejemplos funciona para lo común; con ironía o contexto raro puede fallar.
+**En pantalla:** Cuatro tarjetas en cuadrícula, una por técnica (delimitar, dividir en pasos, dar ejemplos, pedir el razonamiento). Cada una muestra un ejemplo corto de instrucción en un recuadro oscuro y cuándo sirve. Abajo: sin ejemplos funciona para lo común; con ironía o contexto raro puede fallar.
 
 **Qué decir**
 
@@ -1062,7 +1062,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 39 · Tres escuelas sobre el futuro de la IA (2 min)
 
-**En pantalla:** Tres tarjetas: 1 · Llega pronto (Amodei, Altman: en pocos años, trabajo de nivel experto), 2 · Falta algo más (LeCun, Marcus: los modelos de lenguaje solos no bastan), 3 · Tecnología normal (Narayanan, Kapoor: se adopta despacio, durante décadas). Abajo: son pronósticos de personas, no hechos.
+**En pantalla:** Una línea horizontal con flecha, de «pocos años» a «décadas»: ¿qué tan rápido cambia el trabajo? Tres puntos sobre la línea con su tarjeta: 1 · Llega pronto (Amodei y Altman: en pocos años, trabajo de nivel experto), cerca del extremo izquierdo; 2 · Falta algo más (LeCun y Marcus: los modelos de lenguaje solos no bastan), en el medio; 3 · Tecnología normal (Narayanan y Kapoor: avanza, pero se adopta durante décadas), a la derecha. Abajo: son pronósticos de personas, no hechos; para tu trabajo sirve prepararse para las tres.
 
 **Qué decir**
 
@@ -1083,6 +1083,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 **Ojo**
 
+- La posición de cada escuela en la línea es una simplificación: la escuela 2 no da un plazo; dice que falta otra idea, y por eso queda en el medio.
 - Las posturas se resumen de declaraciones públicas hasta noviembre de 2026 (Amodei en Davos, enero de 2026; la salida de LeCun de Meta y AMI Labs; «AI as Normal Technology» de Narayanan y Kapoor). Las verifiqué solo con prensa y artículos secundarios: antes del taller confirma las frases y fechas con las fuentes originales, porque cambian rápido.
 - Dónde falla la analogía de la quiniela: en un Mundial el resultado se conoce en un mes; aquí el partido dura años y los jugadores cambian de camiseta.
 - No metas política partidista ni juzgues a las personas: se explican las ideas.
@@ -1093,7 +1094,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 40 · Cómo prepararse para el cambio (2 min)
 
-**En pantalla:** Tres tarjetas: 1 · Practica (una tarea real por semana y anota qué corregiste), 2 · Tu criterio (verificar y responder por el resultado), 3 · Infórmate (una o dos fuentes, 15 minutos al mes). Abajo: cada tres meses, repite la misma tarea con la herramienta nueva y compara.
+**En pantalla:** Una línea de tiempo con tres marcas. Cada semana: practica (una tarea real con IA; anota qué corregiste). Cada mes: infórmate (una o dos fuentes confiables, 15 minutos). Cada tres meses: compara (repite la misma tarea con la herramienta nueva). Debajo, una franja que cubre todo: siempre, tu criterio (verificar y responder por el resultado sigue siendo tu trabajo). Abajo: anota en cada prueba qué corregiste; así ves si la herramienta mejora.
 
 **Qué decir**
 
