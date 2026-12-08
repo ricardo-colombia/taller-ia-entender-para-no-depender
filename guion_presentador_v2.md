@@ -123,7 +123,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 4 · Un computador ejecuta instrucciones; ahora se pueden dar en lenguaje natural (3 min)
 
-**En pantalla:** Tabla de cuatro formas de dar instrucciones a un computador (binario, código, ventanas y botones, lenguaje natural) y quién puede usar cada una. Abajo: el lenguaje natural admite varias lecturas; hay que explicar bien y revisar.
+**En pantalla:** Cuatro paneles en escalera, unidos por flechas: 1 · Binario (ceros y unos; muy pocos especialistas), 2 · Código (un programa que suma precios; quien sabe programar), 3 · Ventanas y botones (una ventana con «Guardar» e «Imprimir»; cualquiera, con las opciones del menú), 4 · Lenguaje natural, resaltado (un globo de chat: «Súmame los precios de esta factura»; cualquiera que sepa explicar lo que necesita). Debajo, una flecha: cada forma amplía quién puede dar instrucciones; por debajo, el procesador sigue ejecutando binario. Abajo: una frase admite varias lecturas; hay que explicar bien lo que se necesita y revisar lo que sale.
 
 **Qué decir**
 
