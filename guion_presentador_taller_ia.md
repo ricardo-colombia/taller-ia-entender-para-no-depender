@@ -785,7 +785,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 29 · Pedir bien es un proceso: cada versión corrige un fallo (2 min)
 
-**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para describir una silla de oficina a partir de su ficha técnica. En cada tarjeta se ve la instrucción acumulada como piezas apiladas; la pieza nueva va resaltada (tarea y ficha, + longitud, + público y enfoque, + formato). Debajo, el fallo que corrige cada versión. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
+**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para describir una silla de oficina a partir de su ficha técnica. En cada tarjeta, lo ya pedido aparece en franjas pequeñas y la pieza nueva va grande y resaltada: tarea y ficha, + longitud, + público y enfoque, + formato. Debajo de cada una, qué corrige: la versión 1 sale demasiado larga; la 2 corrige la longitud; la 3, el enfoque; la 4 agrega medidas y un formato útil. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
 
 **Qué decir**
 
@@ -994,7 +994,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 37 · Del rol a las tareas: ejemplo de una secretaría (2 min)
 
-**En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
+**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
 
 **Qué decir**
 
@@ -1030,7 +1030,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 38 · Roles comunes: qué se apoya hoy en IA (2 min)
 
-**En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
+**En pantalla:** Cinco filas, una por rol (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes). Cada fila se parte en dos: en verde, las tareas que la IA ya apoya; en naranja, lo que sigue en la persona. Abajo, el método: 1 lista las tareas, 2 marca las repetitivas, 3 una herramienta por tarea, 4 prueba una sola.
 
 **Qué decir**
 

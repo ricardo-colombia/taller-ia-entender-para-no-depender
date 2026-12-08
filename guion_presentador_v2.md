@@ -370,7 +370,7 @@ Muestra la instrucción floja «Resúmeme el acta» y pregunta: «¿Qué parte l
 
 ## Diapositiva 13 · Pedir bien se mejora por versiones: cada una corrige un fallo (2 min)
 
-**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para convertir un acta en tabla de compromisos. En cada tarjeta se ve la instrucción acumulada como piezas apiladas; la pieza nueva va resaltada (fuente y tarea, + reglas, + formato, + ejemplo). Debajo, el fallo: la versión 1 sale larga y sin responsables ni fechas; la 2 corrige fechas sin respaldo; la 3, el texto corrido; la 4, los formatos de fecha. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
+**En pantalla:** Cuatro tarjetas en fila, unidas por flechas: versión 1 a 4 de una instrucción para convertir un acta en tabla de compromisos. En cada tarjeta, lo ya pedido aparece en franjas pequeñas y la pieza nueva va grande y resaltada: fuente y tarea, + reglas, + formato, + ejemplo. Debajo de cada una, qué cambió en la respuesta: la versión 1 sale larga y sin responsables ni fechas; la 2 ya no inventa fechas; la 3 ya no sale en texto corrido; la 4 deja las fechas en un solo formato. Abajo: cada ajuste responde a un fallo que viste en la respuesta anterior.
 
 **Qué decir**
 
@@ -611,7 +611,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ## Diapositiva 22 · Del rol a las tareas: ejemplo de una secretaría (5 min)
 
-**En pantalla:** Tabla de cinco tareas de una secretaría, con la herramienta de IA que hoy las apoya y lo que se espera a futuro cercano. Abajo: lo que sigue en la persona.
+**En pantalla:** Cinco filas, una por tarea de una secretaría (contestar llamadas y agendar citas; responder WhatsApp y correos; manejar agenda y horarios; actas y pendientes de reuniones; facturas, viajes y compras). Cada fila avanza en dos flechas: en verde, lo que la IA ya apoya hoy; en naranja, lo que se espera a futuro cercano. Abajo: sigue en la persona lo urgente, lo delicado, el trato y la responsabilidad.
 
 **Qué decir**
 
@@ -651,7 +651,7 @@ Predecir: «¿Por qué razón le negarían este reclamo? Escriban una». Corregi
 
 ## Diapositiva 23 · Roles comunes: qué se apoya hoy en IA (5 min)
 
-**En pantalla:** Tabla de cinco roles (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes): tareas que hoy ya se apoyan en IA y lo que sigue en la persona. Abajo: lista las tareas de un rol de tu empresa.
+**En pantalla:** Cinco filas, una por rol (atención al cliente, auxiliar contable, ventas, recursos humanos y analista de reportes). Cada fila se parte en dos: en verde, las tareas que la IA ya apoya; en naranja, lo que sigue en la persona. Abajo, el método: 1 lista las tareas, 2 marca las repetitivas, 3 una herramienta por tarea, 4 prueba una sola.
 
 **Qué decir**
 
