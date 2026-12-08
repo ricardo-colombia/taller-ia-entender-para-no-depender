@@ -8,6 +8,7 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 
 ## Contenido del repositorio
 - **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 para clase virtual (46 min de lo básico, pausa de 5, 64 min de demostraciones, conversación y cierre, 5 de margen). Las hojas de trabajo quedan como práctica opcional para después.
+- **`guia_demostraciones_v2.md`** (y **`.pdf`**): hoja de apoyo para el presentador durante las cuatro demostraciones de la versión 2: qué preparar antes, la instrucción lista para copiar, la pregunta para el chat, lo que debe aparecer, una corrección de respaldo y qué hacer si algo falla.
 - **`taller_ia_entender_para_no_depender.pptx`**: Presentación principal de 42 diapositivas, editable en PowerPoint, Keynote o Google Slides. Diseño asertivo-evidencial: cada título afirma una idea y la diapositiva muestra la evidencia, con poco texto. El guion completo va en las notas del presentador.
 - **`guion_presentador_taller_ia.md`**: Texto para decir en voz alta, diapositiva por diapositiva, con tiempos, acciones, advertencias y puentes (el mismo contenido de las notas).
 - **`hojas_de_trabajo_estaciones.pdf`** y **`.md`**: Una hoja por estación (caso, instrucción para copiar, qué revisar y variante difícil) y un resumen para llevar. El PDF es para imprimir; el `.md`, para compartir por enlace.
