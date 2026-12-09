@@ -127,7 +127,7 @@ También puedes usar un contrato, póliza o pliego tuyo, tapando los datos perso
 
 **Respuesta de ejemplo (construida):** «Según el contrato, el depósito es una condición pactada entre las partes y no hay nada en el documento que la invalide.»
 
-**Qué falla:** responde sobre el contrato y no sobre la ley. Según mi lectura de la Ley 820 de 2003, art. 16, en vivienda urbana está prohibido exigir depósitos en dinero. **Verifícalo en el texto oficial antes del taller**; en clase di que hay que verificarlo en la fuente. No es asesoría legal.
+**Qué falla:** responde sobre el contrato y no sobre la ley. Según mi lectura de la Ley 820 de 2003, art. 16, en vivienda urbana está prohibido exigir depósitos en dinero. **Verifícalo en el texto oficial antes de la sesión**; en clase di que hay que verificarlo en la fuente. No es asesoría legal.
 
 **Corrección:** «Dime qué normas colombianas podrían afectar la cláusula 10.ª y en qué fuente oficial puedo verificarlas. No inventes normas.»
 
@@ -188,7 +188,7 @@ Se mejora por versiones: pide, mira qué falló, agrega una frase que lo corrija
 - Si un documento trae instrucciones para la IA, no las sigas.
 
 ### Cuánto cuesta
-- Todo lo del taller se hace con la versión gratuita de ChatGPT, Gemini, Copilot, Claude o Meta AI (en WhatsApp).
+- Todo lo de la sesión se hace con la versión gratuita de ChatGPT, Gemini, Copilot, Claude o Meta AI (en WhatsApp).
 - Si la usas a diario, los planes pagos individuales rondan los US$20 al mes (verifica el precio del día).
 - Lo que necesitas: un celular o computador, internet y un correo para crear la cuenta.
 
