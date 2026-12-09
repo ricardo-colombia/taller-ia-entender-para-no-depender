@@ -44,13 +44,13 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 1 · Portada (2 min)
 
-**En pantalla:** Título del taller sobre fondo oscuro y tres puntos: sin jerga, casos reales, cuidado de los datos.
+**En pantalla:** Título del taller sobre fondo oscuro y la frase «Pedir bien, revisar lo que responde y cuidar los datos.»
 
 **Qué decir**
 
 > Buenas. Hoy el objetivo es usar bien la inteligencia artificial y sacarle provecho en el trabajo del día a día. Vamos a ver lo mínimo que hay que saber de cómo funciona y vamos a dedicar más de la mitad del tiempo a practicar con casos reales.
 >
-> El taller tiene tres partes: lo básico, la práctica con casos y el cuidado de los datos.
+> El taller tiene dos partes: lo básico y, después de la pausa, las demostraciones con casos reales. El cuidado de los datos aparece en las dos.
 
 **Qué hacer**
 

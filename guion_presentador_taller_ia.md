@@ -57,7 +57,7 @@ Texto para decir en voz alta, diapositiva por diapositiva. Es el mismo contenido
 
 ## Diapositiva 1 · Portada (2 min)
 
-**En pantalla:** Título del taller sobre fondo oscuro y tres puntos: sin jerga innecesaria, casos reales, cuidado de los datos.
+**En pantalla:** Título del taller sobre fondo oscuro y la frase «Cómo funciona, cómo comprobarla y cuándo confiar.»
 
 **Qué decir**
 
