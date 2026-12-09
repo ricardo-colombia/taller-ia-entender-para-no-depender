@@ -12,7 +12,7 @@ Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas c
 | `materiales_demostraciones.md` | Los casos de las cuatro demostraciones, una respuesta de respaldo para cada una y la hoja para llevar. |
 | `docs/` | La página web publicada con GitHub Pages: las diapositivas en imágenes y el PDF. |
 | `ejemplos/factura_ejemplo_estacion3.png` | Factura ficticia de la demostración 2. |
-| `ejemplos/red_neuronal_luz.py` | Reproduce los números de la neurona (diapositiva 10) y muestra por qué hacen falta capas y un filtro no lineal (diapositivas 11 a 13): `python3 ejemplos/red_neuronal_luz.py` |
+| `ejemplos/red_neuronal_luz.py` | Reproduce las dos neuronas de brillo y voltaje (diapositivas 10 y 13) y muestra por qué hacen falta capas y un filtro no lineal (diapositiva 12): `python3 ejemplos/red_neuronal_luz.py` |
 | `ejemplos/agente_minimo.py` | Un agente completo en unas 60 líneas: un modelo abierto gratuito en tu computador (con Ollama) y una calculadora como herramienta revisan la factura de la demostración 2. Su ejecución real aparece en la diapositiva 19. |
 | `ejemplos/cotizador.html` | Calculadora de cotizaciones construida con IA a partir de la instrucción de la diapositiva 26. Se abre con doble clic, sin internet ni instalación. |
 
@@ -36,7 +36,7 @@ El presentador hace las demostraciones en pantalla y el público responde por el
 - Verifica el precio de los planes pagos (diapositiva 16), los modelos abiertos y programas gratuitos que se nombran (diapositivas 17 y 18) y la ruta de consulta de la Superintendencia Financiera (diapositiva 38).
 - Las respuestas de `materiales_demostraciones.md` son **ejemplos construidos**, no salidas de un modelo real. La ejecución del agente en la diapositiva 19 sí es real (9 de diciembre de 2026, modelo gpt-oss:20b en un portátil).
 - Verifica en la fuente oficial lo que dicen las notas sobre la Ley 820 de 2003 y la regulación de la CRC. Las rutas de privacidad de cada herramienta cambian: revísalas el día anterior.
-- Las barras de la diapositiva 14 son ilustrativas; el gráfico de la diapositiva 10 viene del script de `ejemplos/`.
+- Las barras de la diapositiva 14 son ilustrativas; el gráfico de la diapositiva 13 viene del script de `ejemplos/`.
 
 ## Licencia
 
