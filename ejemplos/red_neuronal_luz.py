@@ -1,4 +1,4 @@
-"""Reproduce los números de las diapositivas 9 a 11 del taller.
+"""Reproduce los números de las diapositiva 9 del taller (la neurona que aprende).
 Redes neuronales reales entrenadas con Python puro (sin librerías):
     python3 ejemplos/red_neuronal_luz.py
 """

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA: entender para no depender</title>
+<meta name="description" content="Guía práctica y gratuita: cómo funciona una red neuronal, las tres capas de la IA (modelo, agente y producto) y cómo construir tus propias herramientas sin pagar de más.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IA: entender para no depender">
+<meta property="og:description" content="Cómo funciona la IA y cómo construir tus propias herramientas, sin pagar de más. Gratis, con licencia CC BY 4.0.">
+<meta property="og:image" content="https://ricardo-colombia.github.io/taller-ia-entender-para-no-depender/diapositivas/d-01.jpg">
+<meta property="og:url" content="https://ricardo-colombia.github.io/taller-ia-entender-para-no-depender/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--dark:#1F4A3D;--green:#356B5A;--light:#CFE0D8;--bg2:#EEF4F1;--orange:#A95024;--text:#262522;--muted:#6E6A63}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Calibri,Arial,sans-serif;color:var(--text);background:#fff}
+h1,h2{font-family:Cambria,Georgia,"Times New Roman",serif;line-height:1.2}
+a{color:var(--green)}
+header{background:var(--dark);color:#fff;padding:56px 20px 48px}
+.wrap{max-width:1080px;margin:0 auto}
+header h1{font-size:clamp(34px,6vw,56px);margin:0 0 12px}
+header p.lead{font-size:clamp(18px,2.4vw,22px);color:var(--light);margin:0 0 28px;max-width:760px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600;background:#fff;color:var(--dark)}
+.btn.alt{background:transparent;color:#fff;border:1.5px solid var(--light)}
+.btn:hover{opacity:.9}
+main{padding:36px 20px 20px}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:0 0 28px;padding:0;list-style:none;counter-reset:i}
+.ideas li{background:var(--bg2);border-radius:10px;padding:16px 18px 16px 60px;position:relative;counter-increment:i}
+.ideas li::before{content:counter(i);position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700}
+.ideas b{display:block;font-family:Cambria,Georgia,serif;font-size:18px}
+details{background:var(--bg2);border-radius:10px;padding:14px 18px;margin:0 0 36px}
+summary{cursor:pointer;font-weight:700;color:var(--dark)}
+details ol{margin:12px 0 4px;padding-left:28px;columns:2 340px;column-gap:32px}
+details li{margin:2px 0;break-inside:avoid}
+details li.part{font-weight:700;margin-top:8px}
+figure{margin:0 0 34px;scroll-margin-top:16px}
+figure img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.12),0 6px 24px rgba(31,74,61,.10)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+figcaption a{font-weight:700;text-decoration:none}
+footer{background:var(--bg2);padding:28px 20px;font-size:15px;color:var(--muted)}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>IA: entender para no depender</h1>
+<p class="lead">Cómo funciona una red neuronal, qué hay de verdad dentro de los productos de IA y cómo construir tus propias herramientas, sin pagar de más.</p>
+<div class="btns">
+<a class="btn" href="ia_entender_para_no_depender.pdf" download>Descargar PDF</a>
+<a class="btn alt" href="https://github.com/ricardo-colombia/taller-ia-entender-para-no-depender/raw/main/taller_ia_entender_para_no_depender.pptx">PowerPoint con notas del presentador</a>
+<a class="btn alt" href="https://github.com/ricardo-colombia/taller-ia-entender-para-no-depender/tree/main/ejemplos">Código de los ejemplos</a>
+</div>
+</div></header>
+<main><div class="wrap">
+<ul class="ideas">
+<li><b>Una red neuronal es una fórmula simple</b>Multiplica, suma y filtra. Aprende ajustando pesos con ejemplos.</li>
+<li><b>Por eso aprende casi cualquier cosa</b>Filtro no lineal más ajuste matemático de pesos. Sin conciencia: solo cuentas.</li>
+<li><b>Lo que usas tiene tres capas</b>Modelo, agente y producto. Las dos primeras son sencillas y pueden ser gratis.</li>
+<li><b>Pídele con fuente, tarea, reglas y formato</b>Y mejora por versiones: mira qué falló y agrega una frase.</li>
+<li><b>Revisa según lo que cuesta equivocarse</b>Comprueba cifras, fechas y normas. Cuida los datos.</li>
+<li><b>Construye lo tuyo y mejora tu empresa</b>Fórmulas, aplicaciones y agentes propios. No pagues por lo que es gratis.</li>
+</ul>
+<details><summary>Contenido · 41 diapositivas</summary><ol>
+<li><a href="#d1">IA: entender para no depender</a></li>
+<li><a href="#d2">Cuatro partes: qué es, cómo funciona, qué hace bien y qué tener en cuenta</a></li>
+<li><a href="#d3">En una página: seis ideas para usar la IA sin depender de nadie</a></li>
+<li class="part"><a href="#d4">Parte 1: ¿Qué es la IA?</a></li>
+<li><a href="#d5">La IA es un conjunto de técnicas para que un programa aprenda de ejemplos</a></li>
+<li><a href="#d6">La pregunta es vieja: ¿puede una máquina pensar?</a></li>
+<li><a href="#d7">Con más datos, computadores más rápidos y redes más grandes, empezó a funcionar</a></li>
+<li class="part"><a href="#d8">Parte 2: ¿Cómo funciona?</a></li>
+<li><a href="#d9">Antes se escribían reglas; ahora se le muestran ejemplos</a></li>
+<li><a href="#d10">Una neurona artificial suma, y sus pesos se ajustan hasta que el error baja</a></li>
+<li><a href="#d11">Una red son muchas neuronas en capas: cada capa reconoce algo más complejo</a></li>
+<li><a href="#d12">La fórmula: cada neurona multiplica, suma y pasa el resultado por un filtro no lineal</a></li>
+<li><a href="#d13">El entrenamiento es siempre el mismo ciclo: responder, medir el error, repartir la culpa y ajustar</a></li>
+<li><a href="#d14">Un modelo de lenguaje aprendió a calcular qué pieza de texto sigue</a></li>
+<li><a href="#d15">Se entrena en tres etapas: leer mucho, practicar conversaciones y pulir con opiniones de personas</a></li>
+<li><a href="#d16">Entrenar un modelo cuesta una fortuna; usarlo cuesta poco o nada</a></li>
+<li><a href="#d17">Lo que usas tiene tres capas: modelo, agente y producto</a></li>
+<li><a href="#d18">El modelo es un archivo: hay modelos abiertos que se descargan gratis y corren en tu computador</a></li>
+<li><a href="#d19">Un agente es un modelo dentro de un ciclo, con herramientas</a></li>
+<li class="part"><a href="#d20">Parte 3: Qué hace bien y cómo pedirle</a></li>
+<li><a href="#d21">Hoy ayuda bien con seis tareas de escritorio</a></li>
+<li><a href="#d22">Sirve en cualquier oficio, y también en la casa</a></li>
+<li><a href="#d23">De un chat de 28 mensajes a una tabla de compromisos</a></li>
+<li><a href="#d24">Una buena instrucción tiene cuatro partes: fuente, tarea, reglas y formato</a></li>
+<li><a href="#d25">Si la primera respuesta no es la que querías, se mejora por versiones</a></li>
+<li><a href="#d26">Además de conversar, te ayuda a crear tus propias herramientas</a></li>
+<li><a href="#d27">Para mejorar tu empresa no necesitas un consultor caro: empieza por un proceso</a></li>
+<li><a href="#d28">Hasta aquí, la mitad</a></li>
+<li class="part"><a href="#d29">Parte 4: Qué tener en cuenta</a></li>
+<li><a href="#d30">De la misma idea salen cuatro cosas que conviene tener presentes</a></li>
+<li><a href="#d31">Con cuentas, conviene pedirle cada cálculo y comprobar las cifras clave</a></li>
+<li><a href="#d32">Pregúntale al contrato por tu caso, y aparte, qué dice la ley</a></li>
+<li><a href="#d33">Antes de enviar un reclamo, pídele que objete como la otra parte</a></li>
+<li><a href="#d34">Si un grupo casi no aparece en los ejemplos, al modelo le va peor con él</a></li>
+<li><a href="#d35">Cuánto revisar depende de lo que cuesta equivocarse</a></li>
+<li><a href="#d36">Antes de pegar un documento, quita lo que identifica a las personas</a></li>
+<li><a href="#d37">No le pagues a nadie por lo que es gratis: señales de engaño con la IA</a></li>
+<li><a href="#d38">Mañana, sin ayuda de nadie: tres pasos para empezar</a></li>
+<li><a href="#d39">Lo que vimos cabe en tres ideas</a></li>
+<li><a href="#d40">Fuentes</a></li>
+<li><a href="#d41">Anexo: casi todo se resuelve en un asistente general; para otros formatos hay herramientas especializadas</a></li>
+</ol></details>
+<figure id="d1"><img src="diapositivas/d-01.jpg" alt="Diapositiva 1: IA: entender para no depender" width="1600" height="900" loading="eager" decoding="async"><figcaption><a href="#d1">1</a> · IA: entender para no depender</figcaption></figure>
+<figure id="d2"><img src="diapositivas/d-02.jpg" alt="Diapositiva 2: Cuatro partes: qué es, cómo funciona, qué hace bien y qué tener en cuenta" width="1600" height="900" loading="eager" decoding="async"><figcaption><a href="#d2">2</a> · Cuatro partes: qué es, cómo funciona, qué hace bien y qué tener en cuenta</figcaption></figure>
+<figure id="d3"><img src="diapositivas/d-03.jpg" alt="Diapositiva 3: En una página: seis ideas para usar la IA sin depender de nadie" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d3">3</a> · En una página: seis ideas para usar la IA sin depender de nadie</figcaption></figure>
+<figure id="d4"><img src="diapositivas/d-04.jpg" alt="Diapositiva 4: Parte 1: ¿Qué es la IA?" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d4">4</a> · Parte 1: ¿Qué es la IA?</figcaption></figure>
+<figure id="d5"><img src="diapositivas/d-05.jpg" alt="Diapositiva 5: La IA es un conjunto de técnicas para que un programa aprenda de ejemplos" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d5">5</a> · La IA es un conjunto de técnicas para que un programa aprenda de ejemplos</figcaption></figure>
+<figure id="d6"><img src="diapositivas/d-06.jpg" alt="Diapositiva 6: La pregunta es vieja: ¿puede una máquina pensar?" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d6">6</a> · La pregunta es vieja: ¿puede una máquina pensar?</figcaption></figure>
+<figure id="d7"><img src="diapositivas/d-07.jpg" alt="Diapositiva 7: Con más datos, computadores más rápidos y redes más grandes, empezó a funcionar" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d7">7</a> · Con más datos, computadores más rápidos y redes más grandes, empezó a funcionar</figcaption></figure>
+<figure id="d8"><img src="diapositivas/d-08.jpg" alt="Diapositiva 8: Parte 2: ¿Cómo funciona?" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d8">8</a> · Parte 2: ¿Cómo funciona?</figcaption></figure>
+<figure id="d9"><img src="diapositivas/d-09.jpg" alt="Diapositiva 9: Antes se escribían reglas; ahora se le muestran ejemplos" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d9">9</a> · Antes se escribían reglas; ahora se le muestran ejemplos</figcaption></figure>
+<figure id="d10"><img src="diapositivas/d-10.jpg" alt="Diapositiva 10: Una neurona artificial suma, y sus pesos se ajustan hasta que el error baja" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d10">10</a> · Una neurona artificial suma, y sus pesos se ajustan hasta que el error baja</figcaption></figure>
+<figure id="d11"><img src="diapositivas/d-11.jpg" alt="Diapositiva 11: Una red son muchas neuronas en capas: cada capa reconoce algo más complejo" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d11">11</a> · Una red son muchas neuronas en capas: cada capa reconoce algo más complejo</figcaption></figure>
+<figure id="d12"><img src="diapositivas/d-12.jpg" alt="Diapositiva 12: La fórmula: cada neurona multiplica, suma y pasa el resultado por un filtro no lineal" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d12">12</a> · La fórmula: cada neurona multiplica, suma y pasa el resultado por un filtro no lineal</figcaption></figure>
+<figure id="d13"><img src="diapositivas/d-13.jpg" alt="Diapositiva 13: El entrenamiento es siempre el mismo ciclo: responder, medir el error, repartir la culpa y ajustar" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d13">13</a> · El entrenamiento es siempre el mismo ciclo: responder, medir el error, repartir la culpa y ajustar</figcaption></figure>
+<figure id="d14"><img src="diapositivas/d-14.jpg" alt="Diapositiva 14: Un modelo de lenguaje aprendió a calcular qué pieza de texto sigue" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d14">14</a> · Un modelo de lenguaje aprendió a calcular qué pieza de texto sigue</figcaption></figure>
+<figure id="d15"><img src="diapositivas/d-15.jpg" alt="Diapositiva 15: Se entrena en tres etapas: leer mucho, practicar conversaciones y pulir con opiniones de personas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d15">15</a> · Se entrena en tres etapas: leer mucho, practicar conversaciones y pulir con opiniones de personas</figcaption></figure>
+<figure id="d16"><img src="diapositivas/d-16.jpg" alt="Diapositiva 16: Entrenar un modelo cuesta una fortuna; usarlo cuesta poco o nada" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d16">16</a> · Entrenar un modelo cuesta una fortuna; usarlo cuesta poco o nada</figcaption></figure>
+<figure id="d17"><img src="diapositivas/d-17.jpg" alt="Diapositiva 17: Lo que usas tiene tres capas: modelo, agente y producto" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d17">17</a> · Lo que usas tiene tres capas: modelo, agente y producto</figcaption></figure>
+<figure id="d18"><img src="diapositivas/d-18.jpg" alt="Diapositiva 18: El modelo es un archivo: hay modelos abiertos que se descargan gratis y corren en tu computador" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d18">18</a> · El modelo es un archivo: hay modelos abiertos que se descargan gratis y corren en tu computador</figcaption></figure>
+<figure id="d19"><img src="diapositivas/d-19.jpg" alt="Diapositiva 19: Un agente es un modelo dentro de un ciclo, con herramientas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d19">19</a> · Un agente es un modelo dentro de un ciclo, con herramientas</figcaption></figure>
+<figure id="d20"><img src="diapositivas/d-20.jpg" alt="Diapositiva 20: Parte 3: Qué hace bien y cómo pedirle" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d20">20</a> · Parte 3: Qué hace bien y cómo pedirle</figcaption></figure>
+<figure id="d21"><img src="diapositivas/d-21.jpg" alt="Diapositiva 21: Hoy ayuda bien con seis tareas de escritorio" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d21">21</a> · Hoy ayuda bien con seis tareas de escritorio</figcaption></figure>
+<figure id="d22"><img src="diapositivas/d-22.jpg" alt="Diapositiva 22: Sirve en cualquier oficio, y también en la casa" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d22">22</a> · Sirve en cualquier oficio, y también en la casa</figcaption></figure>
+<figure id="d23"><img src="diapositivas/d-23.jpg" alt="Diapositiva 23: De un chat de 28 mensajes a una tabla de compromisos" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d23">23</a> · De un chat de 28 mensajes a una tabla de compromisos</figcaption></figure>
+<figure id="d24"><img src="diapositivas/d-24.jpg" alt="Diapositiva 24: Una buena instrucción tiene cuatro partes: fuente, tarea, reglas y formato" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d24">24</a> · Una buena instrucción tiene cuatro partes: fuente, tarea, reglas y formato</figcaption></figure>
+<figure id="d25"><img src="diapositivas/d-25.jpg" alt="Diapositiva 25: Si la primera respuesta no es la que querías, se mejora por versiones" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d25">25</a> · Si la primera respuesta no es la que querías, se mejora por versiones</figcaption></figure>
+<figure id="d26"><img src="diapositivas/d-26.jpg" alt="Diapositiva 26: Además de conversar, te ayuda a crear tus propias herramientas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d26">26</a> · Además de conversar, te ayuda a crear tus propias herramientas</figcaption></figure>
+<figure id="d27"><img src="diapositivas/d-27.jpg" alt="Diapositiva 27: Para mejorar tu empresa no necesitas un consultor caro: empieza por un proceso" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d27">27</a> · Para mejorar tu empresa no necesitas un consultor caro: empieza por un proceso</figcaption></figure>
+<figure id="d28"><img src="diapositivas/d-28.jpg" alt="Diapositiva 28: Hasta aquí, la mitad" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d28">28</a> · Hasta aquí, la mitad</figcaption></figure>
+<figure id="d29"><img src="diapositivas/d-29.jpg" alt="Diapositiva 29: Parte 4: Qué tener en cuenta" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d29">29</a> · Parte 4: Qué tener en cuenta</figcaption></figure>
+<figure id="d30"><img src="diapositivas/d-30.jpg" alt="Diapositiva 30: De la misma idea salen cuatro cosas que conviene tener presentes" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d30">30</a> · De la misma idea salen cuatro cosas que conviene tener presentes</figcaption></figure>
+<figure id="d31"><img src="diapositivas/d-31.jpg" alt="Diapositiva 31: Con cuentas, conviene pedirle cada cálculo y comprobar las cifras clave" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d31">31</a> · Con cuentas, conviene pedirle cada cálculo y comprobar las cifras clave</figcaption></figure>
+<figure id="d32"><img src="diapositivas/d-32.jpg" alt="Diapositiva 32: Pregúntale al contrato por tu caso, y aparte, qué dice la ley" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d32">32</a> · Pregúntale al contrato por tu caso, y aparte, qué dice la ley</figcaption></figure>
+<figure id="d33"><img src="diapositivas/d-33.jpg" alt="Diapositiva 33: Antes de enviar un reclamo, pídele que objete como la otra parte" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d33">33</a> · Antes de enviar un reclamo, pídele que objete como la otra parte</figcaption></figure>
+<figure id="d34"><img src="diapositivas/d-34.jpg" alt="Diapositiva 34: Si un grupo casi no aparece en los ejemplos, al modelo le va peor con él" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d34">34</a> · Si un grupo casi no aparece en los ejemplos, al modelo le va peor con él</figcaption></figure>
+<figure id="d35"><img src="diapositivas/d-35.jpg" alt="Diapositiva 35: Cuánto revisar depende de lo que cuesta equivocarse" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d35">35</a> · Cuánto revisar depende de lo que cuesta equivocarse</figcaption></figure>
+<figure id="d36"><img src="diapositivas/d-36.jpg" alt="Diapositiva 36: Antes de pegar un documento, quita lo que identifica a las personas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d36">36</a> · Antes de pegar un documento, quita lo que identifica a las personas</figcaption></figure>
+<figure id="d37"><img src="diapositivas/d-37.jpg" alt="Diapositiva 37: No le pagues a nadie por lo que es gratis: señales de engaño con la IA" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d37">37</a> · No le pagues a nadie por lo que es gratis: señales de engaño con la IA</figcaption></figure>
+<figure id="d38"><img src="diapositivas/d-38.jpg" alt="Diapositiva 38: Mañana, sin ayuda de nadie: tres pasos para empezar" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d38">38</a> · Mañana, sin ayuda de nadie: tres pasos para empezar</figcaption></figure>
+<figure id="d39"><img src="diapositivas/d-39.jpg" alt="Diapositiva 39: Lo que vimos cabe en tres ideas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d39">39</a> · Lo que vimos cabe en tres ideas</figcaption></figure>
+<figure id="d40"><img src="diapositivas/d-40.jpg" alt="Diapositiva 40: Fuentes" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d40">40</a> · Fuentes</figcaption></figure>
+<figure id="d41"><img src="diapositivas/d-41.jpg" alt="Diapositiva 41: Anexo: casi todo se resuelve en un asistente general; para otros formatos hay herramientas especializadas" width="1600" height="900" loading="lazy" decoding="async"><figcaption><a href="#d41">41</a> · Anexo: casi todo se resuelve en un asistente general; para otros formatos hay herramientas especializadas</figcaption></figure>
+</div></main>
+<footer><div class="wrap">
+<p><b>IA: entender para no depender</b> · versión de diciembre de 2026 · por <a href="https://github.com/ricardo-colombia">ricardo-colombia</a>.</p>
+<p>Licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Atribución 4.0 (CC BY 4.0)</a>: puedes usarla, adaptarla y compartirla, incluso con fines comerciales, dando crédito al autor.</p>
+<p>Los casos son ficticios. Precios, menús y nombres de productos cambian: verifícalos antes de usarlos. Las fuentes están en la diapositiva 40. <a href="https://github.com/ricardo-colombia/taller-ia-entender-para-no-depender">Ver el repositorio</a>.</p>
+</div></footer>
+</body>
+</html>
