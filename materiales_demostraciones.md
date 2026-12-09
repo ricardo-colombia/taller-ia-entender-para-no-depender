@@ -192,10 +192,13 @@ Se mejora por versiones: pide, mira qué falló, agrega una frase que lo corrija
 - Si la usas a diario, los planes pagos individuales rondan los US$20 al mes (verifica el precio del día).
 - Lo que necesitas: un celular o computador, internet y un correo para crear la cuenta.
 
-### Las tres capas: modelo, agente y producto
+### Una forma útil de verlo: modelo, agente y producto
+Es una simplificación para entender qué se paga y qué se puede hacer gratis; no es una clasificación técnica oficial ni está completa.
+
 - **Modelo:** la red neuronal entrenada, un archivo con miles de millones de pesos. Entrenarlo cuesta millones, pero hay modelos abiertos que se descargan gratis (Llama, Qwen, Gemma, Mistral, DeepSeek, gpt-oss). Con Ollama (ollama.com) o LM Studio (lmstudio.ai) corren en tu computador, sin internet.
 - **Agente:** el modelo con instrucciones, herramientas (buscar, leer, calcular) y un ciclo que repite hasta terminar. Ejemplo completo en `ejemplos/agente_minimo.py` (unas 60 líneas).
-- **Producto:** la aplicación con marca (ChatGPT, Gemini, Copilot, Claude, Meta AI). Empaqueta modelo y agente y cobra por la comodidad.
+- **Producto:** la aplicación con marca (ChatGPT, Gemini, Copilot, Claude, Meta AI). Empaqueta modelo y agente, y aporta comodidad, modelos más capaces, seguridad y soporte. Casi todos tienen versión gratuita.
+- Un agente sencillo cabe en 60 líneas; uno confiable pide pruebas y cuidado con la seguridad. Un modelo abierto es gratis, pero necesita un computador que lo corra.
 - Pregunta para cualquier proveedor: «¿Qué modelo usa, qué agente le pusiste encima y qué hace tu producto que yo no pueda hacer?»
 
 ### Mejorar un proceso de tu empresa, sin consultor caro

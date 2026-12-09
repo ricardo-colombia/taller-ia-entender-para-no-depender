@@ -2,7 +2,7 @@
 
 **Verla en línea:** https://ricardo-colombia.github.io/taller-ia-entender-para-no-depender/ · [Descargar PDF](docs/ia_entender_para_no_depender.pdf) · Licencia [CC BY 4.0](LICENSE.md)
 
-Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas con experiencia laboral. Cubre qué es la IA, cómo funciona una red neuronal (la fórmula, la no linealidad y la retropropagación) y por qué puede aprender casi cualquier cosa sin conciencia. Distingue las tres capas de lo que usamos: **modelo, agente y producto**. Las dos primeras son sencillas y pueden ser gratis; los productos comerciales las empaquetan. El objetivo: que cualquiera construya sus propias herramientas, mejore los procesos de su empresa y no le pague a nadie por lo que es gratis.
+Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas con experiencia laboral. Cubre qué es la IA, cómo funciona una red neuronal (la fórmula, la no linealidad y la retropropagación) y por qué puede aprender casi cualquier cosa sin conciencia. La tesis: hoy hay herramientas gratuitas que resuelven muchísimos problemas, y la IA permite que personas que no programan le den instrucciones a una máquina en su propio idioma. Para muchas tareas no hace falta contratar consultores. Como ayuda para entender qué se paga, propone una forma simplificada de ver lo que usamos: **modelo, agente y producto** (una simplificación del autor, no una clasificación técnica oficial).
 
 ## Qué hay aquí
 
@@ -14,6 +14,7 @@ Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas c
 | `ejemplos/factura_ejemplo_estacion3.png` | Factura ficticia de la demostración 2. |
 | `ejemplos/red_neuronal_luz.py` | Reproduce los números de la neurona (diapositiva 10) y muestra por qué hacen falta capas y un filtro no lineal (diapositivas 11 a 13): `python3 ejemplos/red_neuronal_luz.py` |
 | `ejemplos/agente_minimo.py` | Un agente completo en unas 60 líneas: un modelo abierto gratuito en tu computador (con Ollama) y una calculadora como herramienta revisan la factura de la demostración 2. Su ejecución real aparece en la diapositiva 19. |
+| `ejemplos/cotizador.html` | Calculadora de cotizaciones construida con IA a partir de la instrucción de la diapositiva 26. Se abre con doble clic, sin internet ni instalación. |
 
 ## Estructura
 
