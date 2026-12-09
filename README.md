@@ -6,6 +6,11 @@ Materiales completos para un taller práctico de 2 horas sobre fundamentos de In
 - **Versión 1 (completa, 42 diapositivas):** explica cómo funciona la IA por dentro (neuronas, entrenamiento, modelos de lenguaje) antes de practicar.
 - **Versión 2 (sencilla, 27 diapositivas):** para quien quiere usar la IA y sacarle provecho. Deja una sola idea de funcionamiento, cuatro límites prácticos, instrucción de 4 partes, cómo mejorar la instrucción por versiones, revisión en 30 segundos, cuidado de datos, un cargo visto como lista de tareas, 4 demostraciones en vivo de 10 minutos pensadas para clase virtual (el público predice y corrige por el chat), una tarea opcional con caso propio, roles comunes con el método de cuatro pasos y dos diapositivas finales: las tres escuelas sobre el futuro de la IA y qué hacer para prepararse.
 
+## Versión 3 (recomendada para clase virtual de 2 horas)
+- **`taller_ia_v3_pedir_verificar_proteger.pptx`** (19 diapositivas) y **`guion_presentador_v3.md`**: rediseño desde cero tras el análisis adversario (`analisis_adversario_v3_rediseno.md`). Ritmo: un reto de verificación al inicio, una sola idea sobre cómo funciona, cuatro auditorías de 10 minutos donde todos ejecutan a la vez y comprueban contra la fuente (omisión, fiel no es legal, cuenta mal hecha, te da la razón), instrucción de cuatro partes armada con lo corregido, cuánto verificar según el costo del error, datos, «Tu caso» de 22 minutos y una salida con evaluación.
+- **`materiales_taller_v3.md`**: factura del reto, respuestas de respaldo (ejemplos construidos y rotulados) por auditoría, el ejercicio de salida con su clave y la hoja para llevar.
+- Las versiones 1 y 2 se conservan; la v1 queda como material para un módulo opcional «por dentro».
+
 ## Contenido del repositorio
 - **`taller_ia_v2_usar_y_aprovechar.pptx`** y **`guion_presentador_v2.md`**: presentación y guion de la versión 2 para clase virtual (46 min de lo básico, pausa de 5, 64 min de demostraciones, conversación y cierre, 5 de margen). Las hojas de trabajo quedan como práctica opcional para después.
 - **`guia_demostraciones_v2.md`** (y **`.pdf`**): hoja de apoyo para el presentador durante las cuatro demostraciones de la versión 2: qué preparar antes, la instrucción lista para copiar, la pregunta para el chat, lo que debe aparecer, una corrección de respaldo y qué hacer si algo falla.
