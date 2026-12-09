@@ -8,7 +8,7 @@ Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas c
 
 | Archivo | Para qué sirve |
 | :-- | :-- |
-| `taller_ia_entender_para_no_depender.pptx` | La presentación (41 diapositivas). Se entiende leyéndola: cada diapositiva dice su conclusión en el título. Las **notas del presentador** traen qué decir, qué preguntar y cómo pasar a la siguiente. La diapositiva 3 resume todo en una página y la 40 tiene las fuentes. |
+| `taller_ia_entender_para_no_depender.pptx` | La presentación (43 diapositivas). Se entiende leyéndola: cada diapositiva dice su conclusión en el título. Las **notas del presentador** traen qué decir, qué preguntar y cómo pasar a la siguiente. La diapositiva 3 resume todo en una página y la 40 tiene las fuentes. |
 | `materiales_demostraciones.md` | Los casos de las cuatro demostraciones, una respuesta de respaldo para cada una y la hoja para llevar. |
 | `docs/` | La página web publicada con GitHub Pages: las diapositivas en imágenes y el PDF. |
 | `ejemplos/factura_ejemplo_estacion3.png` | Factura ficticia de la demostración 2. |
@@ -20,12 +20,12 @@ Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas c
 
 1. **Qué es la IA** (5 min): definición e historia.
 2. **Cómo funciona** (30 min): aprender de ejemplos, una neurona, una red en capas, la fórmula con su filtro no lineal y la retropropagación. Por qué el mismo modelo y el mismo entrenamiento aprenden casi cualquier cosa. Modelos de lenguaje y costo. **Las tres capas** (modelo, agente y producto), los modelos abiertos que corren gratis en un computador y qué es un agente.
-3. **Qué hace bien y cómo pedirle** (20 min): seis tareas, ejemplos por oficio, demostración del acta, instrucción de cuatro partes, mejora por versiones, herramientas propias y **cómo mejorar un proceso de la empresa sin consultor caro**.
+3. **Qué hace bien y cómo pedirle** (20 min): seis tareas, ejemplos por oficio, demostración del acta, instrucción de cuatro partes, mejora por versiones, herramientas propias, **cómo mejorar un proceso de la empresa sin consultor caro** y casos reales de personas sin el título de experto que lo lograron con IA.
 4. **Pausa** (5 min, solo en vivo).
-5. **Qué tener en cuenta** (22 min): cuatro ideas y tres demostraciones (factura, contrato, reclamo), sesgos, cuánto revisar, datos y señales de estafa.
+5. **Qué tener en cuenta** (22 min): cuatro ideas y tres demostraciones (factura, contrato, reclamo), sesgos, cuánto revisar, datos, señales de estafa y **cómo prepararse para la transición**: oportunidades, riesgos y cuatro hábitos.
 6. **Cierre** (5 min): tres pasos para empezar sin ayuda y las tres ideas.
 
-En vivo, la demostración del reclamo (diapositiva 33) queda para quien lee. Si vas atrasado, salta el ejemplo con números de la retropropagación (diapositiva 13) y la demostración opcional de la diapositiva 18.
+En vivo, la demostración del reclamo (diapositiva 34) queda para quien lee. Si vas atrasado, salta el ejemplo con números de la retropropagación (diapositiva 13) y la demostración opcional de la diapositiva 18.
 
 ## Si la presentas en vivo
 
@@ -33,7 +33,7 @@ El presentador hace las demostraciones en pantalla y el público responde por el
 
 ## Antes de presentar o compartir
 
-- Verifica el precio de los planes pagos (diapositiva 16), los modelos abiertos y programas gratuitos que se nombran (diapositivas 17 y 18) y la ruta de consulta de la Superintendencia Financiera (diapositiva 37).
+- Verifica el precio de los planes pagos (diapositiva 16), los modelos abiertos y programas gratuitos que se nombran (diapositivas 17 y 18) y la ruta de consulta de la Superintendencia Financiera (diapositiva 38).
 - Las respuestas de `materiales_demostraciones.md` son **ejemplos construidos**, no salidas de un modelo real. La ejecución del agente en la diapositiva 19 sí es real (9 de diciembre de 2026, modelo gpt-oss:20b en un portátil).
 - Verifica en la fuente oficial lo que dicen las notas sobre la Ley 820 de 2003 y la regulación de la CRC. Las rutas de privacidad de cada herramienta cambian: revísalas el día anterior.
 - Las barras de la diapositiva 14 son ilustrativas; el gráfico de la diapositiva 10 viene del script de `ejemplos/`.
