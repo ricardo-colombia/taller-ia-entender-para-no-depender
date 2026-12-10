@@ -6,28 +6,27 @@ import math, random
 
 sig = lambda z: 1 / (1 + math.exp(-z))   # «qué tan prendida» queda la neurona (0 a 1)
 
-# --- Diapositivas 10 y 13: brillo y voltaje → estado del bombillo ----------
+# --- Diapositivas 10 y 13: brillo y voltaje → on / off ----------------------
 # x1 = brillo de la imagen (0 a 1) · x2 = voltaje medido (0 a 5 V) dividido por 5
 casos = [(0, 0), (1, 0), (0, 1), (1, 1)]
-nombres = ["apagado", "hay luz sin voltaje", "hay voltaje y no alumbra", "encendido"]
-metas = {"N1 ¿encendido?": [0, 0, 0, 1], "N2 ¿qué no cuadra?": [0.5, 0, 1, 0.5]}
-for nombre, meta in metas.items():
-    w1, w2, b, paso = -0.6, 0.3, 0.4, 0.5
-    print(f"Diapositivas 10 y 13: {nombre}")
-    for ronda in range(1001):
-        if ronda in (0, 50, 200, 1000):
-            salidas = [f"{sig(w1 * x1 + w2 * x2 + b):.2f}" for x1, x2 in casos]
-            print(f"  ronda {ronda:4}: w1 {w1:+.1f}  w2 {w2:+.1f}  b {b:+.1f}  →", salidas)
-        g1 = g2 = gb = 0
-        for (x1, x2), y in zip(casos, meta):
-            d = sig(w1 * x1 + w2 * x2 + b) - y
-            g1 += d * x1; g2 += d * x2; gb += d
-        w1 -= paso * g1; w2 -= paso * g2; b -= paso * gb
+meta = [0, 0, 0, 1]                      # on solo con brillo y voltaje
+w1, w2, b, paso = -0.6, 0.3, 0.4, 0.5
+print("Diapositivas 10 y 13: una neurona, dos entradas, on/off")
+for ronda in range(1001):
+    if ronda in (0, 50, 200, 1000):
+        salidas = [f"{sig(w1 * x1 + w2 * x2 + b):.2f}" for x1, x2 in casos]
+        print(f"  ronda {ronda:4}: w1 {w1:+.1f}  w2 {w2:+.1f}  b {b:+.1f}  →", salidas)
+    g1 = g2 = gb = 0
+    for (x1, x2), y in zip(casos, meta):
+        d = sig(w1 * x1 + w2 * x2 + b) - y
+        g1 += d * x1; g2 += d * x2; gb += d
+    w1 -= paso * g1; w2 -= paso * g2; b -= paso * gb
 
-# En la diapositiva 10 los pesos van redondeados: N1 = (8, 8, -12), N2 = (-6, 6, 0).
-print("\nCon los pesos redondeados (N1, N2):")
-for (x1, x2), nombre in zip(casos, nombres):
-    print(f"  brillo {x1}, voltaje {5 * x2} V: {sig(8*x1 + 8*x2 - 12):.2f}  {sig(-6*x1 + 6*x2):.2f}  {nombre}")
+# En la diapositiva 10 los pesos van redondeados: 8, 8 y -12.
+print("\nCon los pesos redondeados:")
+for x1, x2 in casos:
+    y = sig(8 * x1 + 8 * x2 - 12)
+    print(f"  brillo {x1}, voltaje {5 * x2} V: {y:.2f}  {'ON' if y > 0.5 else 'OFF'}")
 
 # --- Diapositiva 12: el pulsador (XOR) no cabe en una neurona -------------
 XOR = [((0, 0), 0), ((0, 1), 1), ((1, 0), 1), ((1, 1), 0)]  # (luz ahora, pulsación) → luz después

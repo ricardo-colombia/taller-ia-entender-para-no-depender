@@ -12,7 +12,7 @@ Guía práctica, para leer sola o presentar en 90 minutos, dirigida a personas c
 | `materiales_demostraciones.md` | Los casos de las cuatro demostraciones, una respuesta de respaldo para cada una y la hoja para llevar. |
 | `docs/` | La página web publicada con GitHub Pages: las diapositivas en imágenes y el PDF. |
 | `ejemplos/factura_ejemplo_estacion3.png` | Factura ficticia de la demostración 2. |
-| `ejemplos/red_neuronal_luz.py` | Reproduce las dos neuronas de brillo y voltaje (diapositivas 10 y 13) y muestra por qué hacen falta capas y un filtro no lineal (diapositiva 12): `python3 ejemplos/red_neuronal_luz.py` |
+| `ejemplos/red_neuronal_luz.py` | Reproduce la neurona de brillo y voltaje (diapositivas 10 y 13) y muestra por qué hacen falta capas y un filtro no lineal (diapositiva 12): `python3 ejemplos/red_neuronal_luz.py` |
 | `ejemplos/agente_minimo.py` | Un agente completo en unas 60 líneas: un modelo abierto gratuito en tu computador (con Ollama) y una calculadora como herramienta revisan la factura de la demostración 2. Su ejecución real aparece en la diapositiva 19. |
 | `ejemplos/cotizador.html` | Calculadora de cotizaciones construida con IA a partir de la instrucción de la diapositiva 26. Se abre con doble clic, sin internet ni instalación. |
 
